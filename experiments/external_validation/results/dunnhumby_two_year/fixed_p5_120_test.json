@@ -1,0 +1,57 @@
+{
+  "G": {
+    "coverage": 0.43013112267013437,
+    "reliable": 0.43013112267013437,
+    "macro_coverage": 0.4607006139532837,
+    "slots": 120,
+    "accepted": 120,
+    "hit_at_5": 0.20882704060723767,
+    "ndcg_at_5": 0.14483303945461232,
+    "hit_orders": 11720,
+    "eligible_orders": 56123
+  },
+  "greedy_G": {
+    "coverage": 0.45895643693107935,
+    "reliable": 0.45895643693107935,
+    "macro_coverage": 0.4921517621993243,
+    "slots": 120,
+    "accepted": 120,
+    "hit_at_5": 0.21565133724141616,
+    "ndcg_at_5": 0.15051408218148837,
+    "hit_orders": 12103,
+    "eligible_orders": 56123
+  },
+  "rfm": {
+    "coverage": 0.4340322930212397,
+    "reliable": 0.4340322930212397,
+    "macro_coverage": 0.46409260567578225,
+    "slots": 120,
+    "accepted": 120,
+    "hit_at_5": 0.20872013256597116,
+    "ndcg_at_5": 0.14484845967749885,
+    "hit_orders": 11714,
+    "eligible_orders": 56123
+  },
+  "rfm_form": {
+    "coverage": 0.4403581491114001,
+    "reliable": 0.4403581491114001,
+    "macro_coverage": 0.47032762822920976,
+    "slots": 120,
+    "accepted": 120,
+    "hit_at_5": 0.20882704060723767,
+    "ndcg_at_5": 0.14493272337082577,
+    "hit_orders": 11720,
+    "eligible_orders": 56123
+  },
+  "form": {
+    "coverage": 0.44010078023407023,
+    "reliable": 0.44010078023407023,
+    "macro_coverage": 0.4707171415506862,
+    "slots": 120,
+    "accepted": 120,
+    "hit_at_5": 0.21085829339130124,
+    "ndcg_at_5": 0.14670067797074987,
+    "hit_orders": 11834,
+    "eligible_orders": 56123
+  }
+}

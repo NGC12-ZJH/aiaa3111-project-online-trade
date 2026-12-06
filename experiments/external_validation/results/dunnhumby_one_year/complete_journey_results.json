@@ -1,0 +1,3272 @@
+{
+  "audit": {
+    "dates": [
+      "2017-01-01",
+      "2017-04-01",
+      "2017-07-01",
+      "2017-10-01",
+      "2018-01-01"
+    ],
+    "input_sha256": {
+      "transactions.rds": "1fa0700033f1e5d9bb6b09e2be063d8d68474d346e95c50f2833e09d083e0007",
+      "products.rda": "a80c6df33623b4af296ae9f317a6647e369db7e8ce7e7baed0e1bf44b9d979e5"
+    },
+    "code_sha256": "a725e2c26f864c5fc818678a7bd2a9f84797a619e7e34640d943b0e509bccc6b",
+    "input_lines": 1469307,
+    "profile": {
+      "raw_lines": 362683,
+      "retained_lines": 360249,
+      "orders": 37377,
+      "households": 2280,
+      "uncategorized_lines": 370
+    },
+    "discovery": {
+      "raw_lines": 365653,
+      "retained_lines": 362814,
+      "orders": 39277,
+      "households": 2301,
+      "uncategorized_lines": 479,
+      "profile_orders": 38667
+    },
+    "validation": {
+      "raw_lines": 366845,
+      "retained_lines": 363790,
+      "orders": 39689,
+      "households": 2320,
+      "uncategorized_lines": 724,
+      "profile_orders": 38595
+    },
+    "cluster_sizes": [
+      270,
+      896,
+      1114
+    ],
+    "test": {
+      "raw_lines": 373592,
+      "retained_lines": 370654,
+      "orders": 38940,
+      "households": 2327,
+      "uncategorized_lines": 617,
+      "profile_orders": 37924,
+      "profile_households": 2179
+    }
+  },
+  "levels": {
+    "category": {
+      "freeze_sha256": "8282b6053d368c4c33f5050128659e05830c002b1bf436b1c5074d0768b5ebcf",
+      "selection": {
+        "config": 0,
+        "budget": 120,
+        "G": 0.45827179686487884,
+        "L": 0.45982640238372846,
+        "A1_median": 0.4580126959450706,
+        "objective": 39.90490996243036
+      },
+      "comparisons": {
+        "coverage": {
+          "G": 0.45970889146714483,
+          "L": 0.4613701086383293,
+          "A1_median": 0.4594583904651408,
+          "L_minus_G": 0.0016612171711844481,
+          "L_minus_A1": 0.0019117181731884703,
+          "A1_ge_L": 1,
+          "descriptive_upper_tail": 0.019801980198019802,
+          "L_minus_G_95_ci": [
+            0.000671218645958763,
+            0.00270284706776907
+          ]
+        },
+        "macro_coverage": {
+          "G": 0.49155366938011724,
+          "L": 0.49328060944412555,
+          "A1_median": 0.4915574822798675,
+          "L_minus_G": 0.0017269400640083088,
+          "L_minus_A1": 0.0017231271642580426,
+          "A1_ge_L": 5,
+          "descriptive_upper_tail": 0.0594059405940594
+        },
+        "hit_at_5": {
+          "G": 0.20408092324805338,
+          "L": 0.20599276974416017,
+          "A1_median": 0.2041678253615128,
+          "L_minus_G": 0.0019118464961067894,
+          "L_minus_A1": 0.001824944382647381,
+          "A1_ge_L": 6,
+          "descriptive_upper_tail": 0.06930693069306931,
+          "L_minus_G_95_ci": [
+            0.0012473936852985595,
+            0.002545087198895159
+          ],
+          "popularity": 0.20300333704115683,
+          "eligible_orders": 28768
+        }
+      },
+      "systems": {
+        "G": {
+          "coverage": 0.45970889146714483,
+          "macro_coverage": 0.49155366938011724,
+          "hit_at_5": 0.20408092324805338,
+          "estimable_rules": 120,
+          "mean_confidence": 0.463991355624627,
+          "mean_lift": 2.209831348140957,
+          "mean_confidence_change": 0.006441301379983221,
+          "new_coverage": 0.5039370078740157
+        },
+        "L": {
+          "coverage": 0.4613701086383293,
+          "macro_coverage": 0.49328060944412555,
+          "hit_at_5": 0.20599276974416017,
+          "estimable_rules": 120,
+          "mean_confidence": 0.4675806296565163,
+          "mean_lift": 2.287716015361134,
+          "mean_confidence_change": 0.005826291683038591,
+          "new_coverage": 0.49901574803149606
+        },
+        "A1_1000": {
+          "coverage": 0.4587332559856555,
+          "macro_coverage": 0.4917636542992805,
+          "hit_at_5": 0.20421996662958844,
+          "estimable_rules": 120,
+          "mean_confidence": 0.4641541016916605,
+          "mean_lift": 2.226020760195635,
+          "mean_confidence_change": 0.00694215923375031,
+          "new_coverage": 0.49901574803149606
+        },
+        "A1_1001": {
+          "coverage": 0.4591287838835566,
+          "macro_coverage": 0.49104859028005676,
+          "hit_at_5": 0.20387235817575083,
+          "estimable_rules": 120,
+          "mean_confidence": 0.4626999019663226,
+          "mean_lift": 2.2184312508560575,
+          "mean_confidence_change": 0.0062649512093991885,
+          "new_coverage": 0.5029527559055118
+        },
+        "A1_1002": {
+          "coverage": 0.4612910030587491,
+          "macro_coverage": 0.49409469914047865,
+          "hit_at_5": 0.2062360956618465,
+          "estimable_rules": 120,
+          "mean_confidence": 0.46696238849968963,
+          "mean_lift": 2.2974749930135085,
+          "mean_confidence_change": 0.005032089709057579,
+          "new_coverage": 0.5039370078740157
+        },
+        "A1_1003": {
+          "coverage": 0.45986710262630526,
+          "macro_coverage": 0.49184753450295055,
+          "hit_at_5": 0.20421996662958844,
+          "estimable_rules": 120,
+          "mean_confidence": 0.4638637085649881,
+          "mean_lift": 2.2217942897115455,
+          "mean_confidence_change": 0.005715038551055706,
+          "new_coverage": 0.5029527559055118
+        },
+        "A1_1004": {
+          "coverage": 0.458785993038709,
+          "macro_coverage": 0.49056909687565486,
+          "hit_at_5": 0.20387235817575083,
+          "estimable_rules": 120,
+          "mean_confidence": 0.46775355264865437,
+          "mean_lift": 2.204621427573923,
+          "mean_confidence_change": 0.006356402891844013,
+          "new_coverage": 0.5029527559055118
+        },
+        "A1_1005": {
+          "coverage": 0.4582322539816475,
+          "macro_coverage": 0.49085000235784226,
+          "hit_at_5": 0.20401140155728587,
+          "estimable_rules": 120,
+          "mean_confidence": 0.46411909390608913,
+          "mean_lift": 2.239058925419599,
+          "mean_confidence_change": 0.006538777002173079,
+          "new_coverage": 0.49803149606299213
+        },
+        "A1_1006": {
+          "coverage": 0.4577312519776395,
+          "macro_coverage": 0.48987733198446576,
+          "hit_at_5": 0.20387235817575083,
+          "estimable_rules": 120,
+          "mean_confidence": 0.4649049901875246,
+          "mean_lift": 2.2258556498137847,
+          "mean_confidence_change": 0.006314737084848321,
+          "new_coverage": 0.5
+        },
+        "A1_1007": {
+          "coverage": 0.4581004113490138,
+          "macro_coverage": 0.49066201689672034,
+          "hit_at_5": 0.20421996662958844,
+          "estimable_rules": 120,
+          "mean_confidence": 0.466972920179212,
+          "mean_lift": 2.2401620307088494,
+          "mean_confidence_change": 0.005785934156885013,
+          "new_coverage": 0.4970472440944882
+        },
+        "A1_1008": {
+          "coverage": 0.4580213057694336,
+          "macro_coverage": 0.48999702866491635,
+          "hit_at_5": 0.20401140155728587,
+          "estimable_rules": 120,
+          "mean_confidence": 0.4631195636576792,
+          "mean_lift": 2.232503049326721,
+          "mean_confidence_change": 0.006136131968234956,
+          "new_coverage": 0.5009842519685039
+        },
+        "A1_1009": {
+          "coverage": 0.4589442041978694,
+          "macro_coverage": 0.4910099572341361,
+          "hit_at_5": 0.20387235817575083,
+          "estimable_rules": 120,
+          "mean_confidence": 0.46434726940147314,
+          "mean_lift": 2.22061631842092,
+          "mean_confidence_change": 0.006682368174056463,
+          "new_coverage": 0.5019685039370079
+        },
+        "A1_1010": {
+          "coverage": 0.46013078789157263,
+          "macro_coverage": 0.4918741435259783,
+          "hit_at_5": 0.20380283648498332,
+          "estimable_rules": 120,
+          "mean_confidence": 0.46211747094523226,
+          "mean_lift": 2.2181096068435004,
+          "mean_confidence_change": 0.005625299197250092,
+          "new_coverage": 0.5029527559055118
+        },
+        "A1_1011": {
+          "coverage": 0.45991983967935873,
+          "macro_coverage": 0.4913651828550488,
+          "hit_at_5": 0.20408092324805338,
+          "estimable_rules": 120,
+          "mean_confidence": 0.4634981580712907,
+          "mean_lift": 2.224811436221757,
+          "mean_confidence_change": 0.005546991276763087,
+          "new_coverage": 0.5049212598425197
+        },
+        "A1_1012": {
+          "coverage": 0.45944520620187745,
+          "macro_coverage": 0.49143597533093825,
+          "hit_at_5": 0.20408092324805338,
+          "estimable_rules": 120,
+          "mean_confidence": 0.4627742933499004,
+          "mean_lift": 2.2192786012298713,
+          "mean_confidence_change": 0.006334128737129176,
+          "new_coverage": 0.5049212598425197
+        },
+        "A1_1013": {
+          "coverage": 0.4583113595612277,
+          "macro_coverage": 0.4910017603824452,
+          "hit_at_5": 0.2039766407119021,
+          "estimable_rules": 120,
+          "mean_confidence": 0.46613074354911743,
+          "mean_lift": 2.2383987445758606,
+          "mean_confidence_change": 0.006644209403991005,
+          "new_coverage": 0.49901574803149606
+        },
+        "A1_1014": {
+          "coverage": 0.45928699504271703,
+          "macro_coverage": 0.4918295701714723,
+          "hit_at_5": 0.20428948832035596,
+          "estimable_rules": 120,
+          "mean_confidence": 0.46887156630723315,
+          "mean_lift": 2.234723396130183,
+          "mean_confidence_change": 0.005606268589704921,
+          "new_coverage": 0.5029527559055118
+        },
+        "A1_1015": {
+          "coverage": 0.45965615441409136,
+          "macro_coverage": 0.49143397746552675,
+          "hit_at_5": 0.2055408787541713,
+          "estimable_rules": 120,
+          "mean_confidence": 0.4645798323979795,
+          "mean_lift": 2.2166292908661593,
+          "mean_confidence_change": 0.007182007802421273,
+          "new_coverage": 0.5
+        },
+        "A1_1016": {
+          "coverage": 0.458785993038709,
+          "macro_coverage": 0.4907646198002857,
+          "hit_at_5": 0.2039071190211346,
+          "estimable_rules": 120,
+          "mean_confidence": 0.46539528247259543,
+          "mean_lift": 2.227329502280391,
+          "mean_confidence_change": 0.006014821793611119,
+          "new_coverage": 0.5
+        },
+        "A1_1017": {
+          "coverage": 0.45968252294061807,
+          "macro_coverage": 0.4916556505745396,
+          "hit_at_5": 0.20435901001112347,
+          "estimable_rules": 120,
+          "mean_confidence": 0.46629614714768874,
+          "mean_lift": 2.212764852040633,
+          "mean_confidence_change": 0.006418916923803918,
+          "new_coverage": 0.5039370078740157
+        },
+        "A1_1018": {
+          "coverage": 0.45860141335302185,
+          "macro_coverage": 0.490760989571317,
+          "hit_at_5": 0.20421996662958844,
+          "estimable_rules": 120,
+          "mean_confidence": 0.46370571677642386,
+          "mean_lift": 2.2156439380582347,
+          "mean_confidence_change": 0.0060890186665105706,
+          "new_coverage": 0.4970472440944882
+        },
+        "A1_1019": {
+          "coverage": 0.45910241535702984,
+          "macro_coverage": 0.49140849228834654,
+          "hit_at_5": 0.20408092324805338,
+          "estimable_rules": 120,
+          "mean_confidence": 0.46382668310726965,
+          "mean_lift": 2.2204830148210566,
+          "mean_confidence_change": 0.006373853351335488,
+          "new_coverage": 0.5039370078740157
+        },
+        "A1_1020": {
+          "coverage": 0.45986710262630526,
+          "macro_coverage": 0.49267590796444233,
+          "hit_at_5": 0.2044980533926585,
+          "estimable_rules": 120,
+          "mean_confidence": 0.4639614600427925,
+          "mean_lift": 2.2401533439851318,
+          "mean_confidence_change": 0.00641846775929474,
+          "new_coverage": 0.5
+        },
+        "A1_1021": {
+          "coverage": 0.45923425798966355,
+          "macro_coverage": 0.491230605941449,
+          "hit_at_5": 0.2039766407119021,
+          "estimable_rules": 120,
+          "mean_confidence": 0.4649250604018756,
+          "mean_lift": 2.230805043613162,
+          "mean_confidence_change": 0.006168555136118207,
+          "new_coverage": 0.5049212598425197
+        },
+        "A1_1022": {
+          "coverage": 0.46039447315684,
+          "macro_coverage": 0.4920535062368187,
+          "hit_at_5": 0.20408092324805338,
+          "estimable_rules": 120,
+          "mean_confidence": 0.4648312786121406,
+          "mean_lift": 2.2209840873122473,
+          "mean_confidence_change": 0.006241912333637125,
+          "new_coverage": 0.5029527559055118
+        },
+        "A1_1023": {
+          "coverage": 0.4612910030587491,
+          "macro_coverage": 0.49376343549590296,
+          "hit_at_5": 0.20453281423804226,
+          "estimable_rules": 120,
+          "mean_confidence": 0.4649653304106655,
+          "mean_lift": 2.231226545645212,
+          "mean_confidence_change": 0.0068053945171710145,
+          "new_coverage": 0.5029527559055118
+        },
+        "A1_1024": {
+          "coverage": 0.4598407340997785,
+          "macro_coverage": 0.4925654733892352,
+          "hit_at_5": 0.20401140155728587,
+          "estimable_rules": 120,
+          "mean_confidence": 0.4634901243666497,
+          "mean_lift": 2.2161524702905058,
+          "mean_confidence_change": 0.006334502453659461,
+          "new_coverage": 0.5019685039370079
+        },
+        "A1_1025": {
+          "coverage": 0.4604208416833667,
+          "macro_coverage": 0.4926365499044651,
+          "hit_at_5": 0.20421996662958844,
+          "estimable_rules": 120,
+          "mean_confidence": 0.4653168730066056,
+          "mean_lift": 2.213069824604825,
+          "mean_confidence_change": 0.005773090634432559,
+          "new_coverage": 0.5019685039370079
+        },
+        "A1_1026": {
+          "coverage": 0.4591551524100833,
+          "macro_coverage": 0.49064877641335736,
+          "hit_at_5": 0.20387235817575083,
+          "estimable_rules": 120,
+          "mean_confidence": 0.4630700260258594,
+          "mean_lift": 2.218308026751422,
+          "mean_confidence_change": 0.006235009598094089,
+          "new_coverage": 0.5019685039370079
+        },
+        "A1_1027": {
+          "coverage": 0.45926062651619026,
+          "macro_coverage": 0.49171948723721276,
+          "hit_at_5": 0.20421996662958844,
+          "estimable_rules": 120,
+          "mean_confidence": 0.4644834146210394,
+          "mean_lift": 2.250786643761649,
+          "mean_confidence_change": 0.006523394336390809,
+          "new_coverage": 0.5029527559055118
+        },
+        "A1_1028": {
+          "coverage": 0.4596034173610379,
+          "macro_coverage": 0.49163572214998175,
+          "hit_at_5": 0.20408092324805338,
+          "estimable_rules": 120,
+          "mean_confidence": 0.46529517123994335,
+          "mean_lift": 2.2164761272125793,
+          "mean_confidence_change": 0.005901093328344321,
+          "new_coverage": 0.5029527559055118
+        },
+        "A1_1029": {
+          "coverage": 0.4589442041978694,
+          "macro_coverage": 0.4908442630369718,
+          "hit_at_5": 0.20383759733036708,
+          "estimable_rules": 120,
+          "mean_confidence": 0.46553173281523463,
+          "mean_lift": 2.23518597671137,
+          "mean_confidence_change": 0.007435892008803765,
+          "new_coverage": 0.4950787401574803
+        },
+        "A1_1030": {
+          "coverage": 0.458785993038709,
+          "macro_coverage": 0.4914756345235128,
+          "hit_at_5": 0.20421996662958844,
+          "estimable_rules": 120,
+          "mean_confidence": 0.46597931890312055,
+          "mean_lift": 2.233639420675167,
+          "mean_confidence_change": 0.006651833565027413,
+          "new_coverage": 0.5039370078740157
+        },
+        "A1_1031": {
+          "coverage": 0.4606317898955806,
+          "macro_coverage": 0.49234822495443153,
+          "hit_at_5": 0.20408092324805338,
+          "estimable_rules": 120,
+          "mean_confidence": 0.4642764413740721,
+          "mean_lift": 2.208418615788109,
+          "mean_confidence_change": 0.005784479756892403,
+          "new_coverage": 0.5009842519685039
+        },
+        "A1_1032": {
+          "coverage": 0.4602362619976796,
+          "macro_coverage": 0.4920130626229023,
+          "hit_at_5": 0.2059580088987764,
+          "estimable_rules": 120,
+          "mean_confidence": 0.4666254926823116,
+          "mean_lift": 2.2992892349651166,
+          "mean_confidence_change": 0.006119763240754128,
+          "new_coverage": 0.49901574803149606
+        },
+        "A1_1033": {
+          "coverage": 0.4583640966142812,
+          "macro_coverage": 0.48997118214141455,
+          "hit_at_5": 0.20380283648498332,
+          "estimable_rules": 120,
+          "mean_confidence": 0.4656070640251212,
+          "mean_lift": 2.221248907865321,
+          "mean_confidence_change": 0.005260132819524186,
+          "new_coverage": 0.5029527559055118
+        },
+        "A1_1034": {
+          "coverage": 0.4596297858875646,
+          "macro_coverage": 0.4917305119210074,
+          "hit_at_5": 0.20380283648498332,
+          "estimable_rules": 120,
+          "mean_confidence": 0.4627996740974262,
+          "mean_lift": 2.2191376732452865,
+          "mean_confidence_change": 0.006327171342811829,
+          "new_coverage": 0.5059055118110236
+        },
+        "A1_1035": {
+          "coverage": 0.4602626305242063,
+          "macro_coverage": 0.49274975153315814,
+          "hit_at_5": 0.20421996662958844,
+          "estimable_rules": 120,
+          "mean_confidence": 0.4616787810026655,
+          "mean_lift": 2.224272699418732,
+          "mean_confidence_change": 0.005963436250622675,
+          "new_coverage": 0.5039370078740157
+        },
+        "A1_1036": {
+          "coverage": 0.459392469148824,
+          "macro_coverage": 0.49213921724266707,
+          "hit_at_5": 0.20453281423804226,
+          "estimable_rules": 120,
+          "mean_confidence": 0.4638907470973524,
+          "mean_lift": 2.2398435136406216,
+          "mean_confidence_change": 0.005982089308804467,
+          "new_coverage": 0.5009842519685039
+        },
+        "A1_1037": {
+          "coverage": 0.4598143655732518,
+          "macro_coverage": 0.49279957024373516,
+          "hit_at_5": 0.20418520578420468,
+          "estimable_rules": 120,
+          "mean_confidence": 0.4638400026014283,
+          "mean_lift": 2.2257803437667647,
+          "mean_confidence_change": 0.006648327960353349,
+          "new_coverage": 0.5009842519685039
+        },
+        "A1_1038": {
+          "coverage": 0.459392469148824,
+          "macro_coverage": 0.491552692008266,
+          "hit_at_5": 0.20408092324805338,
+          "estimable_rules": 120,
+          "mean_confidence": 0.46291743139047903,
+          "mean_lift": 2.2293149012920206,
+          "mean_confidence_change": 0.006401117312336609,
+          "new_coverage": 0.5029527559055118
+        },
+        "A1_1039": {
+          "coverage": 0.45904967830397636,
+          "macro_coverage": 0.4915475482301742,
+          "hit_at_5": 0.20421996662958844,
+          "estimable_rules": 120,
+          "mean_confidence": 0.4657824421923194,
+          "mean_lift": 2.228880891974625,
+          "mean_confidence_change": 0.006201669325507967,
+          "new_coverage": 0.5019685039370079
+        },
+        "A1_1040": {
+          "coverage": 0.45994620820588544,
+          "macro_coverage": 0.4919593400592639,
+          "hit_at_5": 0.20404616240266962,
+          "estimable_rules": 120,
+          "mean_confidence": 0.4643370426700921,
+          "mean_lift": 2.202855795498895,
+          "mean_confidence_change": 0.006315875357308386,
+          "new_coverage": 0.5029527559055118
+        },
+        "A1_1041": {
+          "coverage": 0.4602626305242063,
+          "macro_coverage": 0.4929890440102279,
+          "hit_at_5": 0.20418520578420468,
+          "estimable_rules": 120,
+          "mean_confidence": 0.461854350785515,
+          "mean_lift": 2.221806177913136,
+          "mean_confidence_change": 0.005698070619352822,
+          "new_coverage": 0.5029527559055118
+        },
+        "A1_1042": {
+          "coverage": 0.4583113595612277,
+          "macro_coverage": 0.4909720879119624,
+          "hit_at_5": 0.20401140155728587,
+          "estimable_rules": 120,
+          "mean_confidence": 0.4657713520839927,
+          "mean_lift": 2.254787571291557,
+          "mean_confidence_change": 0.006882553426587863,
+          "new_coverage": 0.49803149606299213
+        },
+        "A1_1043": {
+          "coverage": 0.45775762050416624,
+          "macro_coverage": 0.49053985154046525,
+          "hit_at_5": 0.20421996662958844,
+          "estimable_rules": 120,
+          "mean_confidence": 0.4692870974881803,
+          "mean_lift": 2.249123853033652,
+          "mean_confidence_change": 0.00602785976801405,
+          "new_coverage": 0.4970472440944882
+        },
+        "A1_1044": {
+          "coverage": 0.4587332559856555,
+          "macro_coverage": 0.4905437182405342,
+          "hit_at_5": 0.20359427141268074,
+          "estimable_rules": 120,
+          "mean_confidence": 0.46236775094697385,
+          "mean_lift": 2.230350901596836,
+          "mean_confidence_change": 0.005406990759198529,
+          "new_coverage": 0.5019685039370079
+        },
+        "A1_1045": {
+          "coverage": 0.45904967830397636,
+          "macro_coverage": 0.49043531056142525,
+          "hit_at_5": 0.20387235817575083,
+          "estimable_rules": 120,
+          "mean_confidence": 0.46220437818691756,
+          "mean_lift": 2.2146262825684166,
+          "mean_confidence_change": 0.007115624183604648,
+          "new_coverage": 0.5
+        },
+        "A1_1046": {
+          "coverage": 0.45904967830397636,
+          "macro_coverage": 0.4913182106344275,
+          "hit_at_5": 0.20435901001112347,
+          "estimable_rules": 120,
+          "mean_confidence": 0.4668193236744596,
+          "mean_lift": 2.2439496970691493,
+          "mean_confidence_change": 0.006742877498344294,
+          "new_coverage": 0.4970472440944882
+        },
+        "A1_1047": {
+          "coverage": 0.4604472102098935,
+          "macro_coverage": 0.49257867291340107,
+          "hit_at_5": 0.20404616240266962,
+          "estimable_rules": 120,
+          "mean_confidence": 0.46374851963753977,
+          "mean_lift": 2.226838401086012,
+          "mean_confidence_change": 0.006776596685263547,
+          "new_coverage": 0.5019685039370079
+        },
+        "A1_1048": {
+          "coverage": 0.4589178356713427,
+          "macro_coverage": 0.4904978801225363,
+          "hit_at_5": 0.20408092324805338,
+          "estimable_rules": 120,
+          "mean_confidence": 0.46368428194061423,
+          "mean_lift": 2.2085378417731922,
+          "mean_confidence_change": 0.0066760452800783375,
+          "new_coverage": 0.5009842519685039
+        },
+        "A1_1049": {
+          "coverage": 0.4595506803079844,
+          "macro_coverage": 0.4919278421312225,
+          "hit_at_5": 0.20421996662958844,
+          "estimable_rules": 120,
+          "mean_confidence": 0.4654740665798117,
+          "mean_lift": 2.2383167343790076,
+          "mean_confidence_change": 0.006695519935738009,
+          "new_coverage": 0.5
+        },
+        "A1_1050": {
+          "coverage": 0.45868051893260203,
+          "macro_coverage": 0.4902519248172373,
+          "hit_at_5": 0.20408092324805338,
+          "estimable_rules": 120,
+          "mean_confidence": 0.46490886400987363,
+          "mean_lift": 2.213584116682633,
+          "mean_confidence_change": 0.006356511685568769,
+          "new_coverage": 0.5009842519685039
+        },
+        "A1_1051": {
+          "coverage": 0.4608163695812678,
+          "macro_coverage": 0.4932336261222386,
+          "hit_at_5": 0.20446329254727474,
+          "estimable_rules": 120,
+          "mean_confidence": 0.4652745141072134,
+          "mean_lift": 2.2358613323367917,
+          "mean_confidence_change": 0.006176058523997145,
+          "new_coverage": 0.5019685039370079
+        },
+        "A1_1052": {
+          "coverage": 0.4595770488345111,
+          "macro_coverage": 0.49224313394271774,
+          "hit_at_5": 0.20421996662958844,
+          "estimable_rules": 120,
+          "mean_confidence": 0.4638605507835569,
+          "mean_lift": 2.2210819123059196,
+          "mean_confidence_change": 0.006997557740547656,
+          "new_coverage": 0.5029527559055118
+        },
+        "A1_1053": {
+          "coverage": 0.4598407340997785,
+          "macro_coverage": 0.4921601216578643,
+          "hit_at_5": 0.2044980533926585,
+          "estimable_rules": 120,
+          "mean_confidence": 0.46542075072445954,
+          "mean_lift": 2.2442829108310893,
+          "mean_confidence_change": 0.006630197474797776,
+          "new_coverage": 0.4970472440944882
+        },
+        "A1_1054": {
+          "coverage": 0.4585750448264951,
+          "macro_coverage": 0.49058519837817777,
+          "hit_at_5": 0.20418520578420468,
+          "estimable_rules": 120,
+          "mean_confidence": 0.4666149864822454,
+          "mean_lift": 2.243149086772434,
+          "mean_confidence_change": 0.006990934098996162,
+          "new_coverage": 0.49901574803149606
+        },
+        "A1_1055": {
+          "coverage": 0.46034173610378654,
+          "macro_coverage": 0.49276678050946093,
+          "hit_at_5": 0.20421996662958844,
+          "estimable_rules": 120,
+          "mean_confidence": 0.4626896101912375,
+          "mean_lift": 2.2193824373690645,
+          "mean_confidence_change": 0.005855686823345131,
+          "new_coverage": 0.4970472440944882
+        },
+        "A1_1056": {
+          "coverage": 0.4572566185001582,
+          "macro_coverage": 0.48887039066095,
+          "hit_at_5": 0.20404616240266962,
+          "estimable_rules": 120,
+          "mean_confidence": 0.4649710999589855,
+          "mean_lift": 2.2273189783147576,
+          "mean_confidence_change": 0.006033809525887093,
+          "new_coverage": 0.4970472440944882
+        },
+        "A1_1057": {
+          "coverage": 0.4608427381077945,
+          "macro_coverage": 0.493813476384762,
+          "hit_at_5": 0.20658370411568408,
+          "estimable_rules": 120,
+          "mean_confidence": 0.468314001556713,
+          "mean_lift": 2.322465486427938,
+          "mean_confidence_change": 0.006621676994467213,
+          "new_coverage": 0.49606299212598426
+        },
+        "A1_1058": {
+          "coverage": 0.4613173715852758,
+          "macro_coverage": 0.49353198925022335,
+          "hit_at_5": 0.2044980533926585,
+          "estimable_rules": 120,
+          "mean_confidence": 0.4631757298537173,
+          "mean_lift": 2.23912538059763,
+          "mean_confidence_change": 0.0057724867220855375,
+          "new_coverage": 0.5039370078740157
+        },
+        "A1_1059": {
+          "coverage": 0.4591551524100833,
+          "macro_coverage": 0.4915467061058585,
+          "hit_at_5": 0.20453281423804226,
+          "estimable_rules": 120,
+          "mean_confidence": 0.46677247298682284,
+          "mean_lift": 2.246368274031798,
+          "mean_confidence_change": 0.006558614285522032,
+          "new_coverage": 0.4950787401574803
+        },
+        "A1_1060": {
+          "coverage": 0.4585223077734416,
+          "macro_coverage": 0.491562272551469,
+          "hit_at_5": 0.20435901001112347,
+          "estimable_rules": 120,
+          "mean_confidence": 0.4699694814732908,
+          "mean_lift": 2.2302714861275392,
+          "mean_confidence_change": 0.007009527395106822,
+          "new_coverage": 0.5009842519685039
+        },
+        "A1_1061": {
+          "coverage": 0.45926062651619026,
+          "macro_coverage": 0.4906095596766774,
+          "hit_at_5": 0.20380283648498332,
+          "estimable_rules": 120,
+          "mean_confidence": 0.4665633863660916,
+          "mean_lift": 2.2214575775127927,
+          "mean_confidence_change": 0.006441390881364319,
+          "new_coverage": 0.5009842519685039
+        },
+        "A1_1062": {
+          "coverage": 0.4585750448264951,
+          "macro_coverage": 0.49093954025375114,
+          "hit_at_5": 0.20421996662958844,
+          "estimable_rules": 120,
+          "mean_confidence": 0.4649621300992963,
+          "mean_lift": 2.228481873451964,
+          "mean_confidence_change": 0.006584661467091872,
+          "new_coverage": 0.5
+        },
+        "A1_1063": {
+          "coverage": 0.4606317898955806,
+          "macro_coverage": 0.4926122242540889,
+          "hit_at_5": 0.20408092324805338,
+          "estimable_rules": 120,
+          "mean_confidence": 0.462458495008333,
+          "mean_lift": 2.207622603087145,
+          "mean_confidence_change": 0.0056097904341445275,
+          "new_coverage": 0.5049212598425197
+        },
+        "A1_1064": {
+          "coverage": 0.4599725767324122,
+          "macro_coverage": 0.49215151929686124,
+          "hit_at_5": 0.20421996662958844,
+          "estimable_rules": 120,
+          "mean_confidence": 0.4635064510851557,
+          "mean_lift": 2.223995380212478,
+          "mean_confidence_change": 0.005455712768189466,
+          "new_coverage": 0.5068897637795275
+        },
+        "A1_1065": {
+          "coverage": 0.4591815209366101,
+          "macro_coverage": 0.4915171794154431,
+          "hit_at_5": 0.20421996662958844,
+          "estimable_rules": 120,
+          "mean_confidence": 0.46450457322001226,
+          "mean_lift": 2.232660336146577,
+          "mean_confidence_change": 0.005674580328041014,
+          "new_coverage": 0.5029527559055118
+        },
+        "A1_1066": {
+          "coverage": 0.45854867629996837,
+          "macro_coverage": 0.4903811362707048,
+          "hit_at_5": 0.20387235817575083,
+          "estimable_rules": 120,
+          "mean_confidence": 0.4633386538443646,
+          "mean_lift": 2.217435840837219,
+          "mean_confidence_change": 0.006647963392099554,
+          "new_coverage": 0.5029527559055118
+        },
+        "A1_1067": {
+          "coverage": 0.45839046514080795,
+          "macro_coverage": 0.4900834602494123,
+          "hit_at_5": 0.20408092324805338,
+          "estimable_rules": 120,
+          "mean_confidence": 0.4666843170230835,
+          "mean_lift": 2.2313911747374715,
+          "mean_confidence_change": 0.006294372841468965,
+          "new_coverage": 0.5019685039370079
+        },
+        "A1_1068": {
+          "coverage": 0.4589969412509229,
+          "macro_coverage": 0.4903891403048967,
+          "hit_at_5": 0.20380283648498332,
+          "estimable_rules": 120,
+          "mean_confidence": 0.4637228910164612,
+          "mean_lift": 2.221264532688041,
+          "mean_confidence_change": 0.005490778483350437,
+          "new_coverage": 0.5019685039370079
+        },
+        "A1_1069": {
+          "coverage": 0.4588650986182892,
+          "macro_coverage": 0.4911154069857554,
+          "hit_at_5": 0.20418520578420468,
+          "estimable_rules": 120,
+          "mean_confidence": 0.4666272118019982,
+          "mean_lift": 2.2427428622009624,
+          "mean_confidence_change": 0.006390732072633822,
+          "new_coverage": 0.49901574803149606
+        },
+        "A1_1070": {
+          "coverage": 0.46100094926695495,
+          "macro_coverage": 0.49256366070095986,
+          "hit_at_5": 0.2059580088987764,
+          "estimable_rules": 120,
+          "mean_confidence": 0.4656368828119939,
+          "mean_lift": 2.2834556941111175,
+          "mean_confidence_change": 0.005799543524115129,
+          "new_coverage": 0.5039370078740157
+        },
+        "A1_1071": {
+          "coverage": 0.45965615441409136,
+          "macro_coverage": 0.49222615206057246,
+          "hit_at_5": 0.20421996662958844,
+          "estimable_rules": 120,
+          "mean_confidence": 0.4638640703034299,
+          "mean_lift": 2.2246697813209955,
+          "mean_confidence_change": 0.006452869279377988,
+          "new_coverage": 0.5019685039370079
+        },
+        "A1_1072": {
+          "coverage": 0.459392469148824,
+          "macro_coverage": 0.4915684206500695,
+          "hit_at_5": 0.20408092324805338,
+          "estimable_rules": 120,
+          "mean_confidence": 0.46445603641324706,
+          "mean_lift": 2.2380661154358807,
+          "mean_confidence_change": 0.006794210383449068,
+          "new_coverage": 0.49803149606299213
+        },
+        "A1_1073": {
+          "coverage": 0.45817951692859404,
+          "macro_coverage": 0.4906335242736868,
+          "hit_at_5": 0.20408092324805338,
+          "estimable_rules": 120,
+          "mean_confidence": 0.4656817932066216,
+          "mean_lift": 2.2269096324918327,
+          "mean_confidence_change": 0.006641610483371283,
+          "new_coverage": 0.49901574803149606
+        },
+        "A1_1074": {
+          "coverage": 0.4596297858875646,
+          "macro_coverage": 0.4910904167088158,
+          "hit_at_5": 0.20408092324805338,
+          "estimable_rules": 120,
+          "mean_confidence": 0.46450535694145145,
+          "mean_lift": 2.217363289949922,
+          "mean_confidence_change": 0.006395813573410357,
+          "new_coverage": 0.5059055118110236
+        },
+        "A1_1075": {
+          "coverage": 0.46015715641809934,
+          "macro_coverage": 0.49258143829618345,
+          "hit_at_5": 0.20421996662958844,
+          "estimable_rules": 120,
+          "mean_confidence": 0.46375191384089465,
+          "mean_lift": 2.2243934720218967,
+          "mean_confidence_change": 0.006445326426100876,
+          "new_coverage": 0.49803149606299213
+        },
+        "A1_1076": {
+          "coverage": 0.45904967830397636,
+          "macro_coverage": 0.49106380766600527,
+          "hit_at_5": 0.20408092324805338,
+          "estimable_rules": 120,
+          "mean_confidence": 0.4629515030784577,
+          "mean_lift": 2.212397336452727,
+          "mean_confidence_change": 0.006129462867753645,
+          "new_coverage": 0.5009842519685039
+        },
+        "A1_1077": {
+          "coverage": 0.45947157472840416,
+          "macro_coverage": 0.49165277924136785,
+          "hit_at_5": 0.20404616240266962,
+          "estimable_rules": 120,
+          "mean_confidence": 0.46436398546204644,
+          "mean_lift": 2.2134164938810628,
+          "mean_confidence_change": 0.00688373441069613,
+          "new_coverage": 0.5019685039370079
+        },
+        "A1_1078": {
+          "coverage": 0.4596034173610379,
+          "macro_coverage": 0.49201189995095046,
+          "hit_at_5": 0.20408092324805338,
+          "estimable_rules": 120,
+          "mean_confidence": 0.46352865309635927,
+          "mean_lift": 2.2350003404757883,
+          "mean_confidence_change": 0.006933659822586041,
+          "new_coverage": 0.49606299212598426
+        },
+        "A1_1079": {
+          "coverage": 0.46147558274443623,
+          "macro_coverage": 0.4944066415717172,
+          "hit_at_5": 0.20634037819799778,
+          "estimable_rules": 120,
+          "mean_confidence": 0.4655153935092314,
+          "mean_lift": 2.2956139821394683,
+          "mean_confidence_change": 0.0057601362819272505,
+          "new_coverage": 0.5009842519685039
+        },
+        "A1_1080": {
+          "coverage": 0.45991983967935873,
+          "macro_coverage": 0.4924756540612951,
+          "hit_at_5": 0.20435901001112347,
+          "estimable_rules": 120,
+          "mean_confidence": 0.4641573634495439,
+          "mean_lift": 2.2208011365475233,
+          "mean_confidence_change": 0.005711886733608314,
+          "new_coverage": 0.5059055118110236
+        },
+        "A1_1081": {
+          "coverage": 0.45952431178145764,
+          "macro_coverage": 0.4917557709906638,
+          "hit_at_5": 0.2039766407119021,
+          "estimable_rules": 120,
+          "mean_confidence": 0.4636072334010079,
+          "mean_lift": 2.2404323641828716,
+          "mean_confidence_change": 0.005659640651377168,
+          "new_coverage": 0.5019685039370079
+        },
+        "A1_1082": {
+          "coverage": 0.4612382660056956,
+          "macro_coverage": 0.49317569841433995,
+          "hit_at_5": 0.20620133481646274,
+          "estimable_rules": 120,
+          "mean_confidence": 0.4657543934619102,
+          "mean_lift": 2.2717442806865322,
+          "mean_confidence_change": 0.005616229916563539,
+          "new_coverage": 0.5029527559055118
+        },
+        "A1_1083": {
+          "coverage": 0.4591551524100833,
+          "macro_coverage": 0.4909070851898379,
+          "hit_at_5": 0.20380283648498332,
+          "estimable_rules": 120,
+          "mean_confidence": 0.4645666551958207,
+          "mean_lift": 2.212543264161307,
+          "mean_confidence_change": 0.00645825261800075,
+          "new_coverage": 0.5019685039370079
+        },
+        "A1_1084": {
+          "coverage": 0.4604735787364202,
+          "macro_coverage": 0.49309427741450246,
+          "hit_at_5": 0.20421996662958844,
+          "estimable_rules": 120,
+          "mean_confidence": 0.46496873804692246,
+          "mean_lift": 2.219147228712361,
+          "mean_confidence_change": 0.00606256901491323,
+          "new_coverage": 0.5029527559055118
+        },
+        "A1_1085": {
+          "coverage": 0.4584432021938614,
+          "macro_coverage": 0.4907002962666429,
+          "hit_at_5": 0.20411568409343714,
+          "estimable_rules": 120,
+          "mean_confidence": 0.4645048027647738,
+          "mean_lift": 2.2412450545039775,
+          "mean_confidence_change": 0.006401780352766932,
+          "new_coverage": 0.4970472440944882
+        },
+        "A1_1086": {
+          "coverage": 0.45965615441409136,
+          "macro_coverage": 0.491762909476403,
+          "hit_at_5": 0.20421996662958844,
+          "estimable_rules": 120,
+          "mean_confidence": 0.4652723852138024,
+          "mean_lift": 2.234493911159783,
+          "mean_confidence_change": 0.006262818940491688,
+          "new_coverage": 0.5009842519685039
+        },
+        "A1_1087": {
+          "coverage": 0.46057905284252715,
+          "macro_coverage": 0.4929626009999574,
+          "hit_at_5": 0.20453281423804226,
+          "estimable_rules": 120,
+          "mean_confidence": 0.4621687952551826,
+          "mean_lift": 2.227647872329268,
+          "mean_confidence_change": 0.006157521147180063,
+          "new_coverage": 0.5
+        },
+        "A1_1088": {
+          "coverage": 0.45991983967935873,
+          "macro_coverage": 0.4926997997303298,
+          "hit_at_5": 0.20421996662958844,
+          "estimable_rules": 120,
+          "mean_confidence": 0.4636543925852695,
+          "mean_lift": 2.232135007588883,
+          "mean_confidence_change": 0.0066174134233272135,
+          "new_coverage": 0.5039370078740157
+        },
+        "A1_1089": {
+          "coverage": 0.46036810463031325,
+          "macro_coverage": 0.49193714257385696,
+          "hit_at_5": 0.20404616240266962,
+          "estimable_rules": 120,
+          "mean_confidence": 0.4626236622200429,
+          "mean_lift": 2.2082908844631057,
+          "mean_confidence_change": 0.005847833609975795,
+          "new_coverage": 0.5029527559055118
+        },
+        "A1_1090": {
+          "coverage": 0.45949794325493093,
+          "macro_coverage": 0.4915501811906652,
+          "hit_at_5": 0.20394187986651835,
+          "estimable_rules": 120,
+          "mean_confidence": 0.4635599068896446,
+          "mean_lift": 2.2365169805849363,
+          "mean_confidence_change": 0.006168027626655997,
+          "new_coverage": 0.5019685039370079
+        },
+        "A1_1091": {
+          "coverage": 0.45862778187954856,
+          "macro_coverage": 0.49029596125964414,
+          "hit_at_5": 0.20408092324805338,
+          "estimable_rules": 120,
+          "mean_confidence": 0.46562868645731675,
+          "mean_lift": 2.2267406589760976,
+          "mean_confidence_change": 0.006358406091345571,
+          "new_coverage": 0.5019685039370079
+        },
+        "A1_1092": {
+          "coverage": 0.4595506803079844,
+          "macro_coverage": 0.49132577761889445,
+          "hit_at_5": 0.20408092324805338,
+          "estimable_rules": 120,
+          "mean_confidence": 0.46266984916393716,
+          "mean_lift": 2.2053766143415703,
+          "mean_confidence_change": 0.006335994885257418,
+          "new_coverage": 0.5029527559055118
+        },
+        "A1_1093": {
+          "coverage": 0.45812677987554057,
+          "macro_coverage": 0.49066729165578493,
+          "hit_at_5": 0.20421996662958844,
+          "estimable_rules": 120,
+          "mean_confidence": 0.46547290437909294,
+          "mean_lift": 2.2337937998159245,
+          "mean_confidence_change": 0.00656983861981346,
+          "new_coverage": 0.49803149606299213
+        },
+        "A1_1094": {
+          "coverage": 0.45833772808775447,
+          "macro_coverage": 0.49133811336077315,
+          "hit_at_5": 0.20609705228031144,
+          "estimable_rules": 120,
+          "mean_confidence": 0.46918929234270834,
+          "mean_lift": 2.3292477044016073,
+          "mean_confidence_change": 0.0053048317394082615,
+          "new_coverage": 0.4970472440944882
+        },
+        "A1_1095": {
+          "coverage": 0.458284991034701,
+          "macro_coverage": 0.4908839696425629,
+          "hit_at_5": 0.20401140155728587,
+          "estimable_rules": 120,
+          "mean_confidence": 0.4635062079474316,
+          "mean_lift": 2.233644706637606,
+          "mean_confidence_change": 0.006716024151071614,
+          "new_coverage": 0.49803149606299213
+        },
+        "A1_1096": {
+          "coverage": 0.46007805083851916,
+          "macro_coverage": 0.4925709164548277,
+          "hit_at_5": 0.20421996662958844,
+          "estimable_rules": 120,
+          "mean_confidence": 0.46657879814698444,
+          "mean_lift": 2.2383251439593597,
+          "mean_confidence_change": 0.006819921166864831,
+          "new_coverage": 0.49901574803149606
+        },
+        "A1_1097": {
+          "coverage": 0.45965615441409136,
+          "macro_coverage": 0.4913826708747296,
+          "hit_at_5": 0.20415044493882092,
+          "estimable_rules": 120,
+          "mean_confidence": 0.46157791685708804,
+          "mean_lift": 2.226408740230445,
+          "mean_confidence_change": 0.0063288806401527896,
+          "new_coverage": 0.5019685039370079
+        },
+        "A1_1098": {
+          "coverage": 0.4601835249446261,
+          "macro_coverage": 0.4918502425493658,
+          "hit_at_5": 0.2059580088987764,
+          "estimable_rules": 120,
+          "mean_confidence": 0.46647099615049914,
+          "mean_lift": 2.283316248230328,
+          "mean_confidence_change": 0.0060777027823789775,
+          "new_coverage": 0.49803149606299213
+        },
+        "A1_1099": {
+          "coverage": 0.46049994726294696,
+          "macro_coverage": 0.4925850150281512,
+          "hit_at_5": 0.20620133481646274,
+          "estimable_rules": 120,
+          "mean_confidence": 0.4661206901888838,
+          "mean_lift": 2.2813824063435493,
+          "mean_confidence_change": 0.006176973953687992,
+          "new_coverage": 0.5009842519685039
+        }
+      }
+    },
+    "sku": {
+      "freeze_sha256": "7f4ef5a3e309ee254fe431a197ea0efffc6c64dd1cd0f87e8baab4a87a742eb6",
+      "selection": {
+        "config": 0,
+        "budget": 110,
+        "G": 0.1443451224251846,
+        "L": 0.14683249125534395,
+        "A1_median": 0.14465604352895453,
+        "objective": 9.058880684026427
+      },
+      "comparisons": {
+        "coverage": {
+          "G": 0.12699082375276868,
+          "L": 0.12820377597299862,
+          "A1_median": 0.12625250501002003,
+          "L_minus_G": 0.0012129522202299348,
+          "L_minus_A1": 0.0019512709629785907,
+          "A1_ge_L": 13,
+          "descriptive_upper_tail": 0.13861386138613863,
+          "L_minus_G_95_ci": [
+            -5.3558515165618184e-05,
+            0.0025157506012307624
+          ]
+        },
+        "macro_coverage": {
+          "G": 0.14185068240012164,
+          "L": 0.14403553727516413,
+          "A1_median": 0.14143846326889736,
+          "L_minus_G": 0.0021848548750424968,
+          "L_minus_A1": 0.0025970740062667697,
+          "A1_ge_L": 8,
+          "descriptive_upper_tail": 0.0891089108910891
+        },
+        "hit_at_5": {
+          "G": 0.028627805090130763,
+          "L": 0.028728136182736362,
+          "A1_median": 0.028661248787665964,
+          "L_minus_G": 0.00010033109260559891,
+          "L_minus_A1": 6.688739507039812e-05,
+          "A1_ge_L": 33,
+          "descriptive_upper_tail": 0.33663366336633666,
+          "L_minus_G_95_ci": [
+            -0.00026355756602567467,
+            0.0004679264559912395
+          ],
+          "popularity": 0.02772482525668038,
+          "eligible_orders": 29901
+        }
+      },
+      "systems": {
+        "G": {
+          "coverage": 0.12699082375276868,
+          "macro_coverage": 0.14185068240012164,
+          "hit_at_5": 0.028627805090130763,
+          "estimable_rules": 109,
+          "mean_confidence": 0.23262653279253007,
+          "mean_lift": 4.70914565753641,
+          "mean_confidence_change": -0.02659550613629075,
+          "new_coverage": 0.13484251968503938
+        },
+        "L": {
+          "coverage": 0.12820377597299862,
+          "macro_coverage": 0.14403553727516413,
+          "hit_at_5": 0.028728136182736362,
+          "estimable_rules": 110,
+          "mean_confidence": 0.22640073124454704,
+          "mean_lift": 4.287977964912769,
+          "mean_confidence_change": -0.02671837347097481,
+          "new_coverage": 0.1328740157480315
+        },
+        "A1_1000": {
+          "coverage": 0.12738635165066975,
+          "macro_coverage": 0.1425611688458084,
+          "hit_at_5": 0.028728136182736362,
+          "estimable_rules": 110,
+          "mean_confidence": 0.23526262375692547,
+          "mean_lift": 4.62274054967956,
+          "mean_confidence_change": -0.028304041174174076,
+          "new_coverage": 0.13188976377952755
+        },
+        "A1_1001": {
+          "coverage": 0.12527686952853073,
+          "macro_coverage": 0.13992743501208588,
+          "hit_at_5": 0.028694692485201165,
+          "estimable_rules": 110,
+          "mean_confidence": 0.22577082681247312,
+          "mean_lift": 4.32443771603718,
+          "mean_confidence_change": -0.036519857602936315,
+          "new_coverage": 0.13188976377952755
+        },
+        "A1_1002": {
+          "coverage": 0.12725450901803606,
+          "macro_coverage": 0.14258879716750453,
+          "hit_at_5": 0.028728136182736362,
+          "estimable_rules": 110,
+          "mean_confidence": 0.23515416230022093,
+          "mean_lift": 5.899693667941846,
+          "mean_confidence_change": -0.028790045386523973,
+          "new_coverage": 0.12992125984251968
+        },
+        "A1_1003": {
+          "coverage": 0.12569876595295854,
+          "macro_coverage": 0.14178518059237047,
+          "hit_at_5": 0.02822648071970837,
+          "estimable_rules": 109,
+          "mean_confidence": 0.22932056640660334,
+          "mean_lift": 4.037386144671046,
+          "mean_confidence_change": -0.026709672045623464,
+          "new_coverage": 0.12696850393700787
+        },
+        "A1_1004": {
+          "coverage": 0.12543508068769116,
+          "macro_coverage": 0.14031504872272257,
+          "hit_at_5": 0.028527473997525168,
+          "estimable_rules": 110,
+          "mean_confidence": 0.2257414619753535,
+          "mean_lift": 4.174827772304443,
+          "mean_confidence_change": -0.0260374295183626,
+          "new_coverage": 0.1279527559055118
+        },
+        "A1_1005": {
+          "coverage": 0.12675350701402804,
+          "macro_coverage": 0.1415415732110543,
+          "hit_at_5": 0.02842714290491957,
+          "estimable_rules": 110,
+          "mean_confidence": 0.2284775589967358,
+          "mean_lift": 4.38330256226458,
+          "mean_confidence_change": -0.026043650506104854,
+          "new_coverage": 0.12598425196850394
+        },
+        "A1_1006": {
+          "coverage": 0.12459128783883557,
+          "macro_coverage": 0.13916644829313113,
+          "hit_at_5": 0.028761579880271563,
+          "estimable_rules": 109,
+          "mean_confidence": 0.2286729272169612,
+          "mean_lift": 4.288265267722536,
+          "mean_confidence_change": -0.029229647248005124,
+          "new_coverage": 0.12401574803149606
+        },
+        "A1_1007": {
+          "coverage": 0.1258833456386457,
+          "macro_coverage": 0.14102004249418867,
+          "hit_at_5": 0.028694692485201165,
+          "estimable_rules": 109,
+          "mean_confidence": 0.23051311572295322,
+          "mean_lift": 5.96422859818929,
+          "mean_confidence_change": -0.0322430996660411,
+          "new_coverage": 0.12598425196850394
+        },
+        "A1_1008": {
+          "coverage": 0.12598881974475265,
+          "macro_coverage": 0.14083153147454144,
+          "hit_at_5": 0.028861910972877162,
+          "estimable_rules": 110,
+          "mean_confidence": 0.2272733570427636,
+          "mean_lift": 4.544148804229398,
+          "mean_confidence_change": -0.028359583052904824,
+          "new_coverage": 0.12598425196850394
+        },
+        "A1_1009": {
+          "coverage": 0.12414302288788102,
+          "macro_coverage": 0.1388095274558437,
+          "hit_at_5": 0.028460586602454766,
+          "estimable_rules": 109,
+          "mean_confidence": 0.23283519659663512,
+          "mean_lift": 4.29561049115763,
+          "mean_confidence_change": -0.02766639253802116,
+          "new_coverage": 0.1309055118110236
+        },
+        "A1_1010": {
+          "coverage": 0.12387933762261365,
+          "macro_coverage": 0.1386161168203848,
+          "hit_at_5": 0.028527473997525168,
+          "estimable_rules": 109,
+          "mean_confidence": 0.23192142270771665,
+          "mean_lift": 4.307569289764364,
+          "mean_confidence_change": -0.028728634535764724,
+          "new_coverage": 0.12696850393700787
+        },
+        "A1_1011": {
+          "coverage": 0.1297331505115494,
+          "macro_coverage": 0.1451721822207997,
+          "hit_at_5": 0.02889535467041236,
+          "estimable_rules": 109,
+          "mean_confidence": 0.23296103787360817,
+          "mean_lift": 5.8711414490404135,
+          "mean_confidence_change": -0.024197052269745126,
+          "new_coverage": 0.1309055118110236
+        },
+        "A1_1012": {
+          "coverage": 0.12583060858559222,
+          "macro_coverage": 0.14165064324757812,
+          "hit_at_5": 0.028694692485201165,
+          "estimable_rules": 108,
+          "mean_confidence": 0.23388203893386053,
+          "mean_lift": 4.4044932927586045,
+          "mean_confidence_change": -0.030005230469378568,
+          "new_coverage": 0.12893700787401574
+        },
+        "A1_1013": {
+          "coverage": 0.12865204092395316,
+          "macro_coverage": 0.14433553197177085,
+          "hit_at_5": 0.029129460553158758,
+          "estimable_rules": 110,
+          "mean_confidence": 0.23614973554200755,
+          "mean_lift": 4.578839940973591,
+          "mean_confidence_change": -0.02562185276836206,
+          "new_coverage": 0.1328740157480315
+        },
+        "A1_1014": {
+          "coverage": 0.125751503006012,
+          "macro_coverage": 0.1412325572607883,
+          "hit_at_5": 0.02892879836794756,
+          "estimable_rules": 109,
+          "mean_confidence": 0.22865258545699482,
+          "mean_lift": 4.375346542384405,
+          "mean_confidence_change": -0.02707111925238077,
+          "new_coverage": 0.13188976377952755
+        },
+        "A1_1015": {
+          "coverage": 0.12604155679780613,
+          "macro_coverage": 0.1410539345209588,
+          "hit_at_5": 0.028661248787665964,
+          "estimable_rules": 109,
+          "mean_confidence": 0.23957759462777148,
+          "mean_lift": 4.359520886774187,
+          "mean_confidence_change": -0.02438371295596812,
+          "new_coverage": 0.12992125984251968
+        },
+        "A1_1016": {
+          "coverage": 0.12459128783883557,
+          "macro_coverage": 0.1397366942878796,
+          "hit_at_5": 0.028594361392595566,
+          "estimable_rules": 110,
+          "mean_confidence": 0.23590603827618864,
+          "mean_lift": 4.406732860713925,
+          "mean_confidence_change": -0.02711581196623959,
+          "new_coverage": 0.1279527559055118
+        },
+        "A1_1017": {
+          "coverage": 0.12538234363463768,
+          "macro_coverage": 0.14038369035935244,
+          "hit_at_5": 0.028527473997525168,
+          "estimable_rules": 109,
+          "mean_confidence": 0.22522363496880388,
+          "mean_lift": 4.354695617830249,
+          "mean_confidence_change": -0.028395899481660943,
+          "new_coverage": 0.1309055118110236
+        },
+        "A1_1018": {
+          "coverage": 0.12807193334036493,
+          "macro_coverage": 0.1423356577148793,
+          "hit_at_5": 0.028761579880271563,
+          "estimable_rules": 110,
+          "mean_confidence": 0.23266183545222785,
+          "mean_lift": 4.44359262760615,
+          "mean_confidence_change": -0.026701605515183517,
+          "new_coverage": 0.12992125984251968
+        },
+        "A1_1019": {
+          "coverage": 0.12606792532433286,
+          "macro_coverage": 0.14149007948286962,
+          "hit_at_5": 0.028795023577806764,
+          "estimable_rules": 109,
+          "mean_confidence": 0.2367592904268527,
+          "mean_lift": 4.3500088398322285,
+          "mean_confidence_change": -0.025629835438234893,
+          "new_coverage": 0.12893700787401574
+        },
+        "A1_1020": {
+          "coverage": 0.12775551102204408,
+          "macro_coverage": 0.1427734430891614,
+          "hit_at_5": 0.029296679040834755,
+          "estimable_rules": 109,
+          "mean_confidence": 0.23144738980341675,
+          "mean_lift": 4.661013751646756,
+          "mean_confidence_change": -0.028137813406511836,
+          "new_coverage": 0.12992125984251968
+        },
+        "A1_1021": {
+          "coverage": 0.13031325809513764,
+          "macro_coverage": 0.14570359217830525,
+          "hit_at_5": 0.028761579880271563,
+          "estimable_rules": 109,
+          "mean_confidence": 0.2301572132308156,
+          "mean_lift": 4.674304136725175,
+          "mean_confidence_change": -0.026538070256391013,
+          "new_coverage": 0.13484251968503938
+        },
+        "A1_1022": {
+          "coverage": 0.1260151882712794,
+          "macro_coverage": 0.14085434492685264,
+          "hit_at_5": 0.028761579880271563,
+          "estimable_rules": 109,
+          "mean_confidence": 0.23226650838463497,
+          "mean_lift": 4.397980154678923,
+          "mean_confidence_change": -0.028722405950479396,
+          "new_coverage": 0.12893700787401574
+        },
+        "A1_1023": {
+          "coverage": 0.1265161902752874,
+          "macro_coverage": 0.14155626422012368,
+          "hit_at_5": 0.028527473997525168,
+          "estimable_rules": 110,
+          "mean_confidence": 0.22711553845867424,
+          "mean_lift": 4.038612172746069,
+          "mean_confidence_change": -0.026251237272054275,
+          "new_coverage": 0.13188976377952755
+        },
+        "A1_1024": {
+          "coverage": 0.12561966037337832,
+          "macro_coverage": 0.13998760381202016,
+          "hit_at_5": 0.028360255509849167,
+          "estimable_rules": 109,
+          "mean_confidence": 0.23874581491394542,
+          "mean_lift": 4.414171793837537,
+          "mean_confidence_change": -0.02155444151947784,
+          "new_coverage": 0.12696850393700787
+        },
+        "A1_1025": {
+          "coverage": 0.126858981120135,
+          "macro_coverage": 0.14186208267334005,
+          "hit_at_5": 0.028527473997525168,
+          "estimable_rules": 110,
+          "mean_confidence": 0.22884380706940005,
+          "mean_lift": 4.433678722992308,
+          "mean_confidence_change": -0.028110661029603405,
+          "new_coverage": 0.12893700787401574
+        },
+        "A1_1026": {
+          "coverage": 0.1283356186056323,
+          "macro_coverage": 0.14342706825598878,
+          "hit_at_5": 0.028527473997525168,
+          "estimable_rules": 109,
+          "mean_confidence": 0.22482358911174544,
+          "mean_lift": 4.701650705005123,
+          "mean_confidence_change": -0.028422480775464717,
+          "new_coverage": 0.1309055118110236
+        },
+        "A1_1027": {
+          "coverage": 0.1270699293323489,
+          "macro_coverage": 0.14227460700287053,
+          "hit_at_5": 0.028694692485201165,
+          "estimable_rules": 110,
+          "mean_confidence": 0.23552149143750611,
+          "mean_lift": 4.636110627403394,
+          "mean_confidence_change": -0.02775834782056137,
+          "new_coverage": 0.1279527559055118
+        },
+        "A1_1028": {
+          "coverage": 0.12688534964666173,
+          "macro_coverage": 0.14229330589006825,
+          "hit_at_5": 0.028594361392595566,
+          "estimable_rules": 109,
+          "mean_confidence": 0.22848264509459432,
+          "mean_lift": 4.2946902795629,
+          "mean_confidence_change": -0.02930295154974682,
+          "new_coverage": 0.13484251968503938
+        },
+        "A1_1029": {
+          "coverage": 0.12614703090391308,
+          "macro_coverage": 0.14104653546716378,
+          "hit_at_5": 0.028661248787665964,
+          "estimable_rules": 109,
+          "mean_confidence": 0.23543002417141884,
+          "mean_lift": 4.113569401713888,
+          "mean_confidence_change": -0.02519752298664285,
+          "new_coverage": 0.12696850393700787
+        },
+        "A1_1030": {
+          "coverage": 0.12509228984284357,
+          "macro_coverage": 0.13996695632955783,
+          "hit_at_5": 0.028728136182736362,
+          "estimable_rules": 110,
+          "mean_confidence": 0.23292187107378698,
+          "mean_lift": 4.3039358369456275,
+          "mean_confidence_change": -0.02780444168263901,
+          "new_coverage": 0.13188976377952755
+        },
+        "A1_1031": {
+          "coverage": 0.12962767640544245,
+          "macro_coverage": 0.14539099945246559,
+          "hit_at_5": 0.028761579880271563,
+          "estimable_rules": 110,
+          "mean_confidence": 0.23028461963767197,
+          "mean_lift": 4.6008253705533,
+          "mean_confidence_change": -0.029366779064718268,
+          "new_coverage": 0.1328740157480315
+        },
+        "A1_1032": {
+          "coverage": 0.12933762261364834,
+          "macro_coverage": 0.14469505910038868,
+          "hit_at_5": 0.028795023577806764,
+          "estimable_rules": 109,
+          "mean_confidence": 0.23281925489648136,
+          "mean_lift": 4.57078883126174,
+          "mean_confidence_change": -0.027186643438441495,
+          "new_coverage": 0.1279527559055118
+        },
+        "A1_1033": {
+          "coverage": 0.12717540343845585,
+          "macro_coverage": 0.14319993034709638,
+          "hit_at_5": 0.028661248787665964,
+          "estimable_rules": 110,
+          "mean_confidence": 0.22779957521049804,
+          "mean_lift": 4.196859388124561,
+          "mean_confidence_change": -0.026214434897651847,
+          "new_coverage": 0.13188976377952755
+        },
+        "A1_1034": {
+          "coverage": 0.12625250501002003,
+          "macro_coverage": 0.14132510711658378,
+          "hit_at_5": 0.028661248787665964,
+          "estimable_rules": 109,
+          "mean_confidence": 0.23646308294154766,
+          "mean_lift": 4.6347587738548714,
+          "mean_confidence_change": -0.028634519470010857,
+          "new_coverage": 0.12598425196850394
+        },
+        "A1_1035": {
+          "coverage": 0.12517139542242378,
+          "macro_coverage": 0.1395379623562628,
+          "hit_at_5": 0.029096016855623557,
+          "estimable_rules": 109,
+          "mean_confidence": 0.2322407381320845,
+          "mean_lift": 4.384666846078478,
+          "mean_confidence_change": -0.026177819022884786,
+          "new_coverage": 0.12598425196850394
+        },
+        "A1_1036": {
+          "coverage": 0.12422212846746124,
+          "macro_coverage": 0.13921311090963417,
+          "hit_at_5": 0.028728136182736362,
+          "estimable_rules": 109,
+          "mean_confidence": 0.2328186358786661,
+          "mean_lift": 4.06858916187596,
+          "mean_confidence_change": -0.025976484171556208,
+          "new_coverage": 0.12598425196850394
+        },
+        "A1_1037": {
+          "coverage": 0.12548781774074463,
+          "macro_coverage": 0.14035778771358826,
+          "hit_at_5": 0.028527473997525168,
+          "estimable_rules": 110,
+          "mean_confidence": 0.23107311826446286,
+          "mean_lift": 4.21072300634722,
+          "mean_confidence_change": -0.02621867990695096,
+          "new_coverage": 0.12106299212598425
+        },
+        "A1_1038": {
+          "coverage": 0.12809830186689167,
+          "macro_coverage": 0.14375465188452655,
+          "hit_at_5": 0.028627805090130763,
+          "estimable_rules": 110,
+          "mean_confidence": 0.22590304921061308,
+          "mean_lift": 4.073223422175691,
+          "mean_confidence_change": -0.0269505045080938,
+          "new_coverage": 0.1328740157480315
+        },
+        "A1_1039": {
+          "coverage": 0.1260942938508596,
+          "macro_coverage": 0.14071943371178866,
+          "hit_at_5": 0.028627805090130763,
+          "estimable_rules": 110,
+          "mean_confidence": 0.23381683067446518,
+          "mean_lift": 4.654670041939605,
+          "mean_confidence_change": -0.027612437680861558,
+          "new_coverage": 0.12696850393700787
+        },
+        "A1_1040": {
+          "coverage": 0.12445944520620188,
+          "macro_coverage": 0.13985843481077728,
+          "hit_at_5": 0.028560917695060365,
+          "estimable_rules": 109,
+          "mean_confidence": 0.23179238503338662,
+          "mean_lift": 4.1460889694805125,
+          "mean_confidence_change": -0.02944019468626488,
+          "new_coverage": 0.13188976377952755
+        },
+        "A1_1041": {
+          "coverage": 0.1279137221812045,
+          "macro_coverage": 0.14318640038345004,
+          "hit_at_5": 0.028728136182736362,
+          "estimable_rules": 109,
+          "mean_confidence": 0.2322725415804444,
+          "mean_lift": 4.629839150015485,
+          "mean_confidence_change": -0.02631876423127251,
+          "new_coverage": 0.12992125984251968
+        },
+        "A1_1042": {
+          "coverage": 0.12677987554055478,
+          "macro_coverage": 0.1416682972348325,
+          "hit_at_5": 0.02889535467041236,
+          "estimable_rules": 109,
+          "mean_confidence": 0.2302020508549796,
+          "mean_lift": 4.574966570542536,
+          "mean_confidence_change": -0.028788923041207466,
+          "new_coverage": 0.1279527559055118
+        },
+        "A1_1043": {
+          "coverage": 0.12780824807509755,
+          "macro_coverage": 0.14300946318848623,
+          "hit_at_5": 0.02882846727534196,
+          "estimable_rules": 109,
+          "mean_confidence": 0.23853063302161165,
+          "mean_lift": 4.649418664359271,
+          "mean_confidence_change": -0.023832122587774854,
+          "new_coverage": 0.12893700787401574
+        },
+        "A1_1044": {
+          "coverage": 0.12844109271173926,
+          "macro_coverage": 0.14350923170078225,
+          "hit_at_5": 0.028594361392595566,
+          "estimable_rules": 109,
+          "mean_confidence": 0.236870779799202,
+          "mean_lift": 4.7363823716039,
+          "mean_confidence_change": -0.025431075953575116,
+          "new_coverage": 0.1309055118110236
+        },
+        "A1_1045": {
+          "coverage": 0.12746545723024996,
+          "macro_coverage": 0.14280410401245,
+          "hit_at_5": 0.028694692485201165,
+          "estimable_rules": 109,
+          "mean_confidence": 0.22918331404910364,
+          "mean_lift": 4.663278325459098,
+          "mean_confidence_change": -0.028871238253957807,
+          "new_coverage": 0.13188976377952755
+        },
+        "A1_1046": {
+          "coverage": 0.12920577998101465,
+          "macro_coverage": 0.14524376709256556,
+          "hit_at_5": 0.028694692485201165,
+          "estimable_rules": 109,
+          "mean_confidence": 0.22624222176792508,
+          "mean_lift": 4.21755301800847,
+          "mean_confidence_change": -0.02890255151104324,
+          "new_coverage": 0.13188976377952755
+        },
+        "A1_1047": {
+          "coverage": 0.12807193334036493,
+          "macro_coverage": 0.1432318367464129,
+          "hit_at_5": 0.02889535467041236,
+          "estimable_rules": 110,
+          "mean_confidence": 0.23328309581694442,
+          "mean_lift": 4.60232895646033,
+          "mean_confidence_change": -0.02567296251610528,
+          "new_coverage": 0.13582677165354332
+        },
+        "A1_1048": {
+          "coverage": 0.12670076996097457,
+          "macro_coverage": 0.1419433610315702,
+          "hit_at_5": 0.028694692485201165,
+          "estimable_rules": 110,
+          "mean_confidence": 0.22997153399739007,
+          "mean_lift": 4.133435946548313,
+          "mean_confidence_change": -0.027057593306562853,
+          "new_coverage": 0.1279527559055118
+        },
+        "A1_1049": {
+          "coverage": 0.1251186583693703,
+          "macro_coverage": 0.1395901743492313,
+          "hit_at_5": 0.028494030299989967,
+          "estimable_rules": 109,
+          "mean_confidence": 0.23342413408737211,
+          "mean_lift": 4.322844016789718,
+          "mean_confidence_change": -0.027264665316918353,
+          "new_coverage": 0.12992125984251968
+        },
+        "A1_1050": {
+          "coverage": 0.12372112646345322,
+          "macro_coverage": 0.13810490762853056,
+          "hit_at_5": 0.02829336811477877,
+          "estimable_rules": 109,
+          "mean_confidence": 0.23085308981866484,
+          "mean_lift": 4.209686449010014,
+          "mean_confidence_change": -0.028409394935924544,
+          "new_coverage": 0.12893700787401574
+        },
+        "A1_1051": {
+          "coverage": 0.12862567239742642,
+          "macro_coverage": 0.14365460321824675,
+          "hit_at_5": 0.02889535467041236,
+          "estimable_rules": 109,
+          "mean_confidence": 0.22459314855053145,
+          "mean_lift": 4.263248658372454,
+          "mean_confidence_change": -0.02790303666394622,
+          "new_coverage": 0.13188976377952755
+        },
+        "A1_1052": {
+          "coverage": 0.127359983124143,
+          "macro_coverage": 0.14286796293897983,
+          "hit_at_5": 0.028795023577806764,
+          "estimable_rules": 109,
+          "mean_confidence": 0.24086997939329718,
+          "mean_lift": 4.62223402953555,
+          "mean_confidence_change": -0.02283647767464517,
+          "new_coverage": 0.12992125984251968
+        },
+        "A1_1053": {
+          "coverage": 0.12535597510811095,
+          "macro_coverage": 0.1399287848924262,
+          "hit_at_5": 0.028594361392595566,
+          "estimable_rules": 109,
+          "mean_confidence": 0.22868694470485051,
+          "mean_lift": 4.028840608196938,
+          "mean_confidence_change": -0.025259644410525743,
+          "new_coverage": 0.12992125984251968
+        },
+        "A1_1054": {
+          "coverage": 0.12823014449952536,
+          "macro_coverage": 0.14351801400402206,
+          "hit_at_5": 0.028627805090130763,
+          "estimable_rules": 109,
+          "mean_confidence": 0.2283040472724015,
+          "mean_lift": 4.417036272109017,
+          "mean_confidence_change": -0.02647092786515618,
+          "new_coverage": 0.1309055118110236
+        },
+        "A1_1055": {
+          "coverage": 0.12823014449952536,
+          "macro_coverage": 0.14337160086789044,
+          "hit_at_5": 0.028594361392595566,
+          "estimable_rules": 109,
+          "mean_confidence": 0.23040550262278914,
+          "mean_lift": 4.427601461292617,
+          "mean_confidence_change": -0.02654760637576786,
+          "new_coverage": 0.12598425196850394
+        },
+        "A1_1056": {
+          "coverage": 0.12683261259360826,
+          "macro_coverage": 0.1420471587222124,
+          "hit_at_5": 0.02882846727534196,
+          "estimable_rules": 109,
+          "mean_confidence": 0.23165759893658788,
+          "mean_lift": 7.121291793627492,
+          "mean_confidence_change": -0.027850127175758306,
+          "new_coverage": 0.125
+        },
+        "A1_1057": {
+          "coverage": 0.12451218225925535,
+          "macro_coverage": 0.13912892897460347,
+          "hit_at_5": 0.02892879836794756,
+          "estimable_rules": 109,
+          "mean_confidence": 0.22905159710588321,
+          "mean_lift": 4.3751423460502705,
+          "mean_confidence_change": -0.027795360817434965,
+          "new_coverage": 0.1279527559055118
+        },
+        "A1_1058": {
+          "coverage": 0.12625250501002003,
+          "macro_coverage": 0.14091525521795678,
+          "hit_at_5": 0.02842714290491957,
+          "estimable_rules": 110,
+          "mean_confidence": 0.2290027917706491,
+          "mean_lift": 4.324098773290626,
+          "mean_confidence_change": -0.030073896530402426,
+          "new_coverage": 0.1279527559055118
+        },
+        "A1_1059": {
+          "coverage": 0.1263052420630735,
+          "macro_coverage": 0.141668367619406,
+          "hit_at_5": 0.028360255509849167,
+          "estimable_rules": 109,
+          "mean_confidence": 0.22999875030861244,
+          "mean_lift": 4.190005075794583,
+          "mean_confidence_change": -0.029562062094487456,
+          "new_coverage": 0.13188976377952755
+        },
+        "A1_1060": {
+          "coverage": 0.12619976795696655,
+          "macro_coverage": 0.14088386517403106,
+          "hit_at_5": 0.028728136182736362,
+          "estimable_rules": 109,
+          "mean_confidence": 0.2281956145798979,
+          "mean_lift": 4.376168599182781,
+          "mean_confidence_change": -0.028475570660921903,
+          "new_coverage": 0.12893700787401574
+        },
+        "A1_1061": {
+          "coverage": 0.12662166438139436,
+          "macro_coverage": 0.14118414969454254,
+          "hit_at_5": 0.028761579880271563,
+          "estimable_rules": 109,
+          "mean_confidence": 0.2299266336846309,
+          "mean_lift": 4.396391626855625,
+          "mean_confidence_change": -0.035933100794230136,
+          "new_coverage": 0.12893700787401574
+        },
+        "A1_1062": {
+          "coverage": 0.12617339943043981,
+          "macro_coverage": 0.14043643329976666,
+          "hit_at_5": 0.028494030299989967,
+          "estimable_rules": 109,
+          "mean_confidence": 0.23569926508758193,
+          "mean_lift": 4.655791112578995,
+          "mean_confidence_change": -0.02599761731925046,
+          "new_coverage": 0.12696850393700787
+        },
+        "A1_1063": {
+          "coverage": 0.1291003058749077,
+          "macro_coverage": 0.14475601506850003,
+          "hit_at_5": 0.028661248787665964,
+          "estimable_rules": 109,
+          "mean_confidence": 0.2271716253076079,
+          "mean_lift": 4.345492719598617,
+          "mean_confidence_change": -0.02484007766801087,
+          "new_coverage": 0.13188976377952755
+        },
+        "A1_1064": {
+          "coverage": 0.12411665436135429,
+          "macro_coverage": 0.1392490299419739,
+          "hit_at_5": 0.028661248787665964,
+          "estimable_rules": 109,
+          "mean_confidence": 0.23203349965795222,
+          "mean_lift": 4.296442073440147,
+          "mean_confidence_change": -0.02794355143498391,
+          "new_coverage": 0.12992125984251968
+        },
+        "A1_1065": {
+          "coverage": 0.1250395527897901,
+          "macro_coverage": 0.1406387347796032,
+          "hit_at_5": 0.028259924417243572,
+          "estimable_rules": 109,
+          "mean_confidence": 0.22802036835376646,
+          "mean_lift": 4.198090876813117,
+          "mean_confidence_change": -0.029000513477007567,
+          "new_coverage": 0.12992125984251968
+        },
+        "A1_1066": {
+          "coverage": 0.1265161902752874,
+          "macro_coverage": 0.1414837729061254,
+          "hit_at_5": 0.028795023577806764,
+          "estimable_rules": 110,
+          "mean_confidence": 0.23302935718140882,
+          "mean_lift": 4.3422321450422725,
+          "mean_confidence_change": -0.026318962212219892,
+          "new_coverage": 0.12992125984251968
+        },
+        "A1_1067": {
+          "coverage": 0.12683261259360826,
+          "macro_coverage": 0.14139315363166932,
+          "hit_at_5": 0.028627805090130763,
+          "estimable_rules": 110,
+          "mean_confidence": 0.23581239376614677,
+          "mean_lift": 4.6584484714622665,
+          "mean_confidence_change": -0.02470364879597523,
+          "new_coverage": 0.1279527559055118
+        },
+        "A1_1068": {
+          "coverage": 0.12543508068769116,
+          "macro_coverage": 0.14055233013144064,
+          "hit_at_5": 0.028761579880271563,
+          "estimable_rules": 110,
+          "mean_confidence": 0.2352986873095335,
+          "mean_lift": 4.35170763039541,
+          "mean_confidence_change": -0.02916951305878039,
+          "new_coverage": 0.12893700787401574
+        },
+        "A1_1069": {
+          "coverage": 0.12712266638540237,
+          "macro_coverage": 0.1421458695639669,
+          "hit_at_5": 0.028861910972877162,
+          "estimable_rules": 109,
+          "mean_confidence": 0.23108673850074246,
+          "mean_lift": 4.403114579122077,
+          "mean_confidence_change": -0.025871776784272268,
+          "new_coverage": 0.1328740157480315
+        },
+        "A1_1070": {
+          "coverage": 0.1288893576626938,
+          "macro_coverage": 0.14452267943748565,
+          "hit_at_5": 0.028460586602454766,
+          "estimable_rules": 110,
+          "mean_confidence": 0.22791614253559128,
+          "mean_lift": 4.093032128408876,
+          "mean_confidence_change": -0.025352421844099988,
+          "new_coverage": 0.1309055118110236
+        },
+        "A1_1071": {
+          "coverage": 0.12712266638540237,
+          "macro_coverage": 0.1418414438691297,
+          "hit_at_5": 0.028594361392595566,
+          "estimable_rules": 110,
+          "mean_confidence": 0.21982306946790126,
+          "mean_lift": 4.080580820547504,
+          "mean_confidence_change": -0.026857846598945887,
+          "new_coverage": 0.1328740157480315
+        },
+        "A1_1072": {
+          "coverage": 0.12453855078578209,
+          "macro_coverage": 0.13928387387055777,
+          "hit_at_5": 0.028527473997525168,
+          "estimable_rules": 109,
+          "mean_confidence": 0.22893938767162383,
+          "mean_lift": 4.203191429998891,
+          "mean_confidence_change": -0.02456882338221523,
+          "new_coverage": 0.1309055118110236
+        },
+        "A1_1073": {
+          "coverage": 0.12625250501002003,
+          "macro_coverage": 0.1408625818240854,
+          "hit_at_5": 0.028694692485201165,
+          "estimable_rules": 110,
+          "mean_confidence": 0.23402651865117416,
+          "mean_lift": 4.51751552849927,
+          "mean_confidence_change": -0.02620570413217647,
+          "new_coverage": 0.125
+        },
+        "A1_1074": {
+          "coverage": 0.12675350701402804,
+          "macro_coverage": 0.14218847859752998,
+          "hit_at_5": 0.028627805090130763,
+          "estimable_rules": 109,
+          "mean_confidence": 0.234736383877641,
+          "mean_lift": 4.452954607690808,
+          "mean_confidence_change": -0.022372904748653163,
+          "new_coverage": 0.13188976377952755
+        },
+        "A1_1075": {
+          "coverage": 0.1259624512182259,
+          "macro_coverage": 0.14152872972905758,
+          "hit_at_5": 0.02842714290491957,
+          "estimable_rules": 109,
+          "mean_confidence": 0.23325272061361937,
+          "mean_lift": 4.429537465173489,
+          "mean_confidence_change": -0.027333826685260087,
+          "new_coverage": 0.12696850393700787
+        },
+        "A1_1076": {
+          "coverage": 0.12659529585486762,
+          "macro_coverage": 0.14152676983729157,
+          "hit_at_5": 0.028460586602454766,
+          "estimable_rules": 109,
+          "mean_confidence": 0.22480519661659037,
+          "mean_lift": 4.079065099828626,
+          "mean_confidence_change": -0.029022014897644662,
+          "new_coverage": 0.1279527559055118
+        },
+        "A1_1077": {
+          "coverage": 0.12540871216116442,
+          "macro_coverage": 0.14089836837759576,
+          "hit_at_5": 0.028560917695060365,
+          "estimable_rules": 110,
+          "mean_confidence": 0.23843401436768683,
+          "mean_lift": 4.603123005392492,
+          "mean_confidence_change": -0.024818002311560415,
+          "new_coverage": 0.12696850393700787
+        },
+        "A1_1078": {
+          "coverage": 0.12498681573673663,
+          "macro_coverage": 0.13977289504091261,
+          "hit_at_5": 0.028627805090130763,
+          "estimable_rules": 110,
+          "mean_confidence": 0.23439682215391308,
+          "mean_lift": 4.386621311024678,
+          "mean_confidence_change": -0.027343190644568135,
+          "new_coverage": 0.1279527559055118
+        },
+        "A1_1079": {
+          "coverage": 0.1256723974264318,
+          "macro_coverage": 0.1406425771220392,
+          "hit_at_5": 0.028560917695060365,
+          "estimable_rules": 110,
+          "mean_confidence": 0.23150670149019095,
+          "mean_lift": 4.304983853972808,
+          "mean_confidence_change": -0.02870841446036456,
+          "new_coverage": 0.12992125984251968
+        },
+        "A1_1080": {
+          "coverage": 0.12801919628731145,
+          "macro_coverage": 0.14375948254164594,
+          "hit_at_5": 0.028594361392595566,
+          "estimable_rules": 109,
+          "mean_confidence": 0.22511195053815408,
+          "mean_lift": 4.18665225106418,
+          "mean_confidence_change": -0.026451688517358712,
+          "new_coverage": 0.12992125984251968
+        },
+        "A1_1081": {
+          "coverage": 0.12670076996097457,
+          "macro_coverage": 0.14159398884867486,
+          "hit_at_5": 0.028627805090130763,
+          "estimable_rules": 109,
+          "mean_confidence": 0.23064087365038718,
+          "mean_lift": 4.3515711871700375,
+          "mean_confidence_change": -0.028869909341764255,
+          "new_coverage": 0.12893700787401574
+        },
+        "A1_1082": {
+          "coverage": 0.12448581373272861,
+          "macro_coverage": 0.13896669789526533,
+          "hit_at_5": 0.028694692485201165,
+          "estimable_rules": 109,
+          "mean_confidence": 0.23149537757250233,
+          "mean_lift": 4.03326775736981,
+          "mean_confidence_change": -0.024588184013735106,
+          "new_coverage": 0.125
+        },
+        "A1_1083": {
+          "coverage": 0.125250501002004,
+          "macro_coverage": 0.14010810195619036,
+          "hit_at_5": 0.028627805090130763,
+          "estimable_rules": 110,
+          "mean_confidence": 0.23474448493609146,
+          "mean_lift": 3.9921271324001633,
+          "mean_confidence_change": -0.028969337433470892,
+          "new_coverage": 0.12893700787401574
+        },
+        "A1_1084": {
+          "coverage": 0.12778187954857081,
+          "macro_coverage": 0.14284352944898404,
+          "hit_at_5": 0.028795023577806764,
+          "estimable_rules": 110,
+          "mean_confidence": 0.22575762931090088,
+          "mean_lift": 4.6194157020671,
+          "mean_confidence_change": -0.03031153402238634,
+          "new_coverage": 0.1309055118110236
+        },
+        "A1_1085": {
+          "coverage": 0.12477586752452273,
+          "macro_coverage": 0.13925492359384034,
+          "hit_at_5": 0.028393699207384368,
+          "estimable_rules": 110,
+          "mean_confidence": 0.23173174297117952,
+          "mean_lift": 4.403638474734425,
+          "mean_confidence_change": -0.029074081363847065,
+          "new_coverage": 0.12401574803149606
+        },
+        "A1_1086": {
+          "coverage": 0.12556692332032485,
+          "macro_coverage": 0.1402699250935156,
+          "hit_at_5": 0.028694692485201165,
+          "estimable_rules": 109,
+          "mean_confidence": 0.23011862829842208,
+          "mean_lift": 4.674834067187372,
+          "mean_confidence_change": -0.029102034832928298,
+          "new_coverage": 0.12992125984251968
+        },
+        "A1_1087": {
+          "coverage": 0.12422212846746124,
+          "macro_coverage": 0.1395602794783502,
+          "hit_at_5": 0.02842714290491957,
+          "estimable_rules": 110,
+          "mean_confidence": 0.22622467565062077,
+          "mean_lift": 4.180812097465952,
+          "mean_confidence_change": -0.031743125072872753,
+          "new_coverage": 0.13484251968503938
+        },
+        "A1_1088": {
+          "coverage": 0.12287733361459761,
+          "macro_coverage": 0.1375412847534559,
+          "hit_at_5": 0.02832681181231397,
+          "estimable_rules": 109,
+          "mean_confidence": 0.2308539972854167,
+          "mean_lift": 3.9888710962391336,
+          "mean_confidence_change": -0.026833833519187594,
+          "new_coverage": 0.125
+        },
+        "A1_1089": {
+          "coverage": 0.12627887353654677,
+          "macro_coverage": 0.1411485403087175,
+          "hit_at_5": 0.028527473997525168,
+          "estimable_rules": 109,
+          "mean_confidence": 0.22845881649779332,
+          "mean_lift": 4.424850977977883,
+          "mean_confidence_change": -0.026564620372002835,
+          "new_coverage": 0.12893700787401574
+        },
+        "A1_1090": {
+          "coverage": 0.12696445522624195,
+          "macro_coverage": 0.1421761590910464,
+          "hit_at_5": 0.028861910972877162,
+          "estimable_rules": 110,
+          "mean_confidence": 0.23273563509899062,
+          "mean_lift": 4.411035243550686,
+          "mean_confidence_change": -0.02640975239878214,
+          "new_coverage": 0.12893700787401574
+        },
+        "A1_1091": {
+          "coverage": 0.12501318426326335,
+          "macro_coverage": 0.13991468837321958,
+          "hit_at_5": 0.028627805090130763,
+          "estimable_rules": 109,
+          "mean_confidence": 0.23026980262425834,
+          "mean_lift": 4.0540973145964285,
+          "mean_confidence_change": -0.028073201318379874,
+          "new_coverage": 0.12401574803149606
+        },
+        "A1_1092": {
+          "coverage": 0.12548781774074463,
+          "macro_coverage": 0.14124654969227224,
+          "hit_at_5": 0.028594361392595566,
+          "estimable_rules": 109,
+          "mean_confidence": 0.22638797158099483,
+          "mean_lift": 4.036235865253236,
+          "mean_confidence_change": -0.027561957024808677,
+          "new_coverage": 0.12696850393700787
+        },
+        "A1_1093": {
+          "coverage": 0.12422212846746124,
+          "macro_coverage": 0.13869186849742263,
+          "hit_at_5": 0.028494030299989967,
+          "estimable_rules": 109,
+          "mean_confidence": 0.23126005649558729,
+          "mean_lift": 4.208830327297516,
+          "mean_confidence_change": -0.02988918923107427,
+          "new_coverage": 0.12893700787401574
+        },
+        "A1_1094": {
+          "coverage": 0.12612066237738634,
+          "macro_coverage": 0.14184781823803905,
+          "hit_at_5": 0.028460586602454766,
+          "estimable_rules": 110,
+          "mean_confidence": 0.22824134867898468,
+          "mean_lift": 4.028898328930621,
+          "mean_confidence_change": -0.0284806155307462,
+          "new_coverage": 0.13188976377952755
+        },
+        "A1_1095": {
+          "coverage": 0.12725450901803606,
+          "macro_coverage": 0.14232393604941035,
+          "hit_at_5": 0.028661248787665964,
+          "estimable_rules": 110,
+          "mean_confidence": 0.2318610248978693,
+          "mean_lift": 4.342209064350392,
+          "mean_confidence_change": -0.02514790863697581,
+          "new_coverage": 0.1328740157480315
+        },
+        "A1_1096": {
+          "coverage": 0.12659529585486762,
+          "macro_coverage": 0.1418330164162015,
+          "hit_at_5": 0.028661248787665964,
+          "estimable_rules": 110,
+          "mean_confidence": 0.22723569226915818,
+          "mean_lift": 7.001905944215101,
+          "mean_confidence_change": -0.028773054904921592,
+          "new_coverage": 0.13484251968503938
+        },
+        "A1_1097": {
+          "coverage": 0.12535597510811095,
+          "macro_coverage": 0.14002585936545348,
+          "hit_at_5": 0.028694692485201165,
+          "estimable_rules": 110,
+          "mean_confidence": 0.23369115064614832,
+          "mean_lift": 4.320083865979434,
+          "mean_confidence_change": -0.028609702715659095,
+          "new_coverage": 0.1309055118110236
+        },
+        "A1_1098": {
+          "coverage": 0.12754456280983018,
+          "macro_coverage": 0.14336744601389914,
+          "hit_at_5": 0.028761579880271563,
+          "estimable_rules": 110,
+          "mean_confidence": 0.23677121404453094,
+          "mean_lift": 4.262946383298988,
+          "mean_confidence_change": -0.025713210837962273,
+          "new_coverage": 0.12992125984251968
+        },
+        "A1_1099": {
+          "coverage": 0.12593608269169917,
+          "macro_coverage": 0.14084340201090917,
+          "hit_at_5": 0.028393699207384368,
+          "estimable_rules": 109,
+          "mean_confidence": 0.22564772661621313,
+          "mean_lift": 4.143894491608405,
+          "mean_confidence_change": -0.02780572425731554,
+          "new_coverage": 0.1279527559055118
+        }
+      }
+    },
+    "sku_cross_category": {
+      "freeze_sha256": "c98e305d62f0ef2549c6226b16a3df6e2864e4068a624432259ddd190390e2cf",
+      "selection": {
+        "config": 0,
+        "budget": 90,
+        "G": 0.12449799196787148,
+        "L": 0.12846223604093795,
+        "A1_median": 0.1266873947402513,
+        "objective": 8.148011400440474
+      },
+      "comparisons": {
+        "coverage": {
+          "G": 0.11301550469359772,
+          "L": 0.11472945891783567,
+          "A1_median": 0.11438666807298808,
+          "L_minus_G": 0.0017139542242379513,
+          "L_minus_A1": 0.00034279084484759026,
+          "A1_ge_L": 39,
+          "descriptive_upper_tail": 0.39603960396039606,
+          "L_minus_G_95_ci": [
+            0.00015990971042895188,
+            0.003265838600485793
+          ]
+        },
+        "macro_coverage": {
+          "G": 0.12630981802296115,
+          "L": 0.12818259976078666,
+          "A1_median": 0.12758608778109765,
+          "L_minus_G": 0.001872781737825513,
+          "L_minus_A1": 0.0005965119796890184,
+          "A1_ge_L": 36,
+          "descriptive_upper_tail": 0.36633663366336633
+        },
+        "hit_at_5": {
+          "G": 0.02765793786160998,
+          "L": 0.027825156349285975,
+          "A1_median": 0.027858600046821176,
+          "L_minus_G": 0.00016721848767599704,
+          "L_minus_A1": -3.3443697535200795e-05,
+          "A1_ge_L": 61,
+          "descriptive_upper_tail": 0.6138613861386139,
+          "L_minus_G_95_ci": [
+            -0.00019444015706790007,
+            0.0005240062432154781
+          ],
+          "popularity": 0.02772482525668038,
+          "eligible_orders": 29901
+        }
+      },
+      "systems": {
+        "G": {
+          "coverage": 0.11301550469359772,
+          "macro_coverage": 0.12630981802296115,
+          "hit_at_5": 0.02765793786160998,
+          "estimable_rules": 90,
+          "mean_confidence": 0.24278993883593097,
+          "mean_lift": 3.7752245922508263,
+          "mean_confidence_change": -0.019777940597247627,
+          "new_coverage": 0.10433070866141732
+        },
+        "L": {
+          "coverage": 0.11472945891783567,
+          "macro_coverage": 0.12818259976078666,
+          "hit_at_5": 0.027825156349285975,
+          "estimable_rules": 90,
+          "mean_confidence": 0.23316589999326504,
+          "mean_lift": 3.5530215762758077,
+          "mean_confidence_change": -0.023101401841354167,
+          "new_coverage": 0.10728346456692914
+        },
+        "A1_1000": {
+          "coverage": 0.11617972787680625,
+          "macro_coverage": 0.12931086413428947,
+          "hit_at_5": 0.027925487441891574,
+          "estimable_rules": 90,
+          "mean_confidence": 0.23513814480767428,
+          "mean_lift": 3.6474245394363476,
+          "mean_confidence_change": -0.02320061864176276,
+          "new_coverage": 0.10925196850393701
+        },
+        "A1_1001": {
+          "coverage": 0.1142548254403544,
+          "macro_coverage": 0.12682253469033183,
+          "hit_at_5": 0.027791712651750778,
+          "estimable_rules": 90,
+          "mean_confidence": 0.23774671083548293,
+          "mean_lift": 3.7579215009607676,
+          "mean_confidence_change": -0.023271021986037324,
+          "new_coverage": 0.10433070866141732
+        },
+        "A1_1002": {
+          "coverage": 0.11557325176669128,
+          "macro_coverage": 0.12866004246592486,
+          "hit_at_5": 0.027992374836961976,
+          "estimable_rules": 90,
+          "mean_confidence": 0.24589868333859974,
+          "mean_lift": 3.704613423539127,
+          "mean_confidence_change": -0.021813788071352036,
+          "new_coverage": 0.1062992125984252
+        },
+        "A1_1003": {
+          "coverage": 0.11507224976268327,
+          "macro_coverage": 0.1291011562692492,
+          "hit_at_5": 0.02772482525668038,
+          "estimable_rules": 90,
+          "mean_confidence": 0.23583482353858728,
+          "mean_lift": 3.688206315493949,
+          "mean_confidence_change": -0.024406693642379844,
+          "new_coverage": 0.10728346456692914
+        },
+        "A1_1004": {
+          "coverage": 0.11660162430123405,
+          "macro_coverage": 0.13026264714517014,
+          "hit_at_5": 0.028059262232032374,
+          "estimable_rules": 90,
+          "mean_confidence": 0.2313267940303404,
+          "mean_lift": 3.9014889510128716,
+          "mean_confidence_change": -0.020576962285126805,
+          "new_coverage": 0.10826771653543307
+        },
+        "A1_1005": {
+          "coverage": 0.11483493302394263,
+          "macro_coverage": 0.12812112392354844,
+          "hit_at_5": 0.027925487441891574,
+          "estimable_rules": 90,
+          "mean_confidence": 0.23218724558091203,
+          "mean_lift": 3.505271492479596,
+          "mean_confidence_change": -0.02561261780368923,
+          "new_coverage": 0.10433070866141732
+        },
+        "A1_1006": {
+          "coverage": 0.11190802657947474,
+          "macro_coverage": 0.12511928688564639,
+          "hit_at_5": 0.027992374836961976,
+          "estimable_rules": 89,
+          "mean_confidence": 0.24157640379791098,
+          "mean_lift": 3.5456247806146677,
+          "mean_confidence_change": -0.02389940207120057,
+          "new_coverage": 0.10334645669291338
+        },
+        "A1_1007": {
+          "coverage": 0.11356924375065922,
+          "macro_coverage": 0.12709740865708413,
+          "hit_at_5": 0.027791712651750778,
+          "estimable_rules": 89,
+          "mean_confidence": 0.24181706529219835,
+          "mean_lift": 3.60645623901615,
+          "mean_confidence_change": -0.02278387365899562,
+          "new_coverage": 0.1062992125984252
+        },
+        "A1_1008": {
+          "coverage": 0.11422845691382766,
+          "macro_coverage": 0.12740205973293492,
+          "hit_at_5": 0.027992374836961976,
+          "estimable_rules": 90,
+          "mean_confidence": 0.24018565493061672,
+          "mean_lift": 3.626357767743877,
+          "mean_confidence_change": -0.01845553910173715,
+          "new_coverage": 0.10433070866141732
+        },
+        "A1_1009": {
+          "coverage": 0.11449214217909504,
+          "macro_coverage": 0.1276462357005802,
+          "hit_at_5": 0.027825156349285975,
+          "estimable_rules": 89,
+          "mean_confidence": 0.24191011693614592,
+          "mean_lift": 3.7520593084434783,
+          "mean_confidence_change": -0.019532833090889618,
+          "new_coverage": 0.10925196850393701
+        },
+        "A1_1010": {
+          "coverage": 0.11280455648138382,
+          "macro_coverage": 0.12607748863959053,
+          "hit_at_5": 0.02772482525668038,
+          "estimable_rules": 90,
+          "mean_confidence": 0.239667310955068,
+          "mean_lift": 3.585678853718301,
+          "mean_confidence_change": -0.022621234601746112,
+          "new_coverage": 0.10334645669291338
+        },
+        "A1_1011": {
+          "coverage": 0.11834194705199873,
+          "macro_coverage": 0.1322149743001088,
+          "hit_at_5": 0.027958931139426775,
+          "estimable_rules": 90,
+          "mean_confidence": 0.23987010026157868,
+          "mean_lift": 3.606537946824165,
+          "mean_confidence_change": -0.017023498540924317,
+          "new_coverage": 0.11122047244094488
+        },
+        "A1_1012": {
+          "coverage": 0.11211897479168864,
+          "macro_coverage": 0.1257818066141233,
+          "hit_at_5": 0.02772482525668038,
+          "estimable_rules": 88,
+          "mean_confidence": 0.23960984262943155,
+          "mean_lift": 3.6000334798206426,
+          "mean_confidence_change": -0.02547253488786194,
+          "new_coverage": 0.10137795275590551
+        },
+        "A1_1013": {
+          "coverage": 0.11443940512604156,
+          "macro_coverage": 0.12769864075674023,
+          "hit_at_5": 0.028259924417243572,
+          "estimable_rules": 90,
+          "mean_confidence": 0.24022828090964407,
+          "mean_lift": 3.670715209572801,
+          "mean_confidence_change": -0.021006403723409887,
+          "new_coverage": 0.1062992125984252
+        },
+        "A1_1014": {
+          "coverage": 0.11549414618711107,
+          "macro_coverage": 0.12933469272960846,
+          "hit_at_5": 0.02809270592956757,
+          "estimable_rules": 90,
+          "mean_confidence": 0.2361675327092327,
+          "mean_lift": 3.6906036499247943,
+          "mean_confidence_change": -0.022611895224025572,
+          "new_coverage": 0.11023622047244094
+        },
+        "A1_1015": {
+          "coverage": 0.1153095665014239,
+          "macro_coverage": 0.12882574828146176,
+          "hit_at_5": 0.027858600046821176,
+          "estimable_rules": 90,
+          "mean_confidence": 0.24381906879138912,
+          "mean_lift": 3.584160559591118,
+          "mean_confidence_change": -0.021580450981791184,
+          "new_coverage": 0.10826771653543307
+        },
+        "A1_1016": {
+          "coverage": 0.11356924375065922,
+          "macro_coverage": 0.12635496683987132,
+          "hit_at_5": 0.027791712651750778,
+          "estimable_rules": 90,
+          "mean_confidence": 0.24005472089451618,
+          "mean_lift": 3.846955608416908,
+          "mean_confidence_change": -0.020845100239739275,
+          "new_coverage": 0.10531496062992125
+        },
+        "A1_1017": {
+          "coverage": 0.11420208838730092,
+          "macro_coverage": 0.12745326289098208,
+          "hit_at_5": 0.027858600046821176,
+          "estimable_rules": 90,
+          "mean_confidence": 0.2389798222575074,
+          "mean_lift": 3.6559242592499226,
+          "mean_confidence_change": -0.022321720765784567,
+          "new_coverage": 0.1062992125984252
+        },
+        "A1_1018": {
+          "coverage": 0.11602151671764582,
+          "macro_coverage": 0.12900607678710568,
+          "hit_at_5": 0.027858600046821176,
+          "estimable_rules": 90,
+          "mean_confidence": 0.2469698944008852,
+          "mean_lift": 3.690192571901654,
+          "mean_confidence_change": -0.017763920866339215,
+          "new_coverage": 0.1062992125984252
+        },
+        "A1_1019": {
+          "coverage": 0.11364834933023943,
+          "macro_coverage": 0.12704140248570941,
+          "hit_at_5": 0.027858600046821176,
+          "estimable_rules": 90,
+          "mean_confidence": 0.2377845085238663,
+          "mean_lift": 3.539902086316531,
+          "mean_confidence_change": -0.023468545682790602,
+          "new_coverage": 0.10433070866141732
+        },
+        "A1_1020": {
+          "coverage": 0.11639067608902015,
+          "macro_coverage": 0.12969537550286567,
+          "hit_at_5": 0.028259924417243572,
+          "estimable_rules": 90,
+          "mean_confidence": 0.23942588040417065,
+          "mean_lift": 3.7323074478723974,
+          "mean_confidence_change": -0.01992267920160068,
+          "new_coverage": 0.10728346456692914
+        },
+        "A1_1021": {
+          "coverage": 0.1164961501951271,
+          "macro_coverage": 0.13001888587130955,
+          "hit_at_5": 0.027758268954215577,
+          "estimable_rules": 90,
+          "mean_confidence": 0.23898179724844681,
+          "mean_lift": 3.7910642371305823,
+          "mean_confidence_change": -0.02055281687031116,
+          "new_coverage": 0.10925196850393701
+        },
+        "A1_1022": {
+          "coverage": 0.11436029954646135,
+          "macro_coverage": 0.1275147724284558,
+          "hit_at_5": 0.028059262232032374,
+          "estimable_rules": 89,
+          "mean_confidence": 0.24560903798399633,
+          "mean_lift": 3.7308606899578884,
+          "mean_confidence_change": -0.021662347154459086,
+          "new_coverage": 0.10334645669291338
+        },
+        "A1_1023": {
+          "coverage": 0.11372745490981964,
+          "macro_coverage": 0.12699161397589845,
+          "hit_at_5": 0.02769138155914518,
+          "estimable_rules": 90,
+          "mean_confidence": 0.24672892832316723,
+          "mean_lift": 3.5250117091988495,
+          "mean_confidence_change": -0.02040165051183318,
+          "new_coverage": 0.10925196850393701
+        },
+        "A1_1024": {
+          "coverage": 0.11177618394684105,
+          "macro_coverage": 0.12436485629759376,
+          "hit_at_5": 0.027892043744356377,
+          "estimable_rules": 90,
+          "mean_confidence": 0.2453617288348255,
+          "mean_lift": 3.682152897714967,
+          "mean_confidence_change": -0.020754068022564645,
+          "new_coverage": 0.10531496062992125
+        },
+        "A1_1025": {
+          "coverage": 0.11312097879970467,
+          "macro_coverage": 0.1262829755227108,
+          "hit_at_5": 0.027858600046821176,
+          "estimable_rules": 90,
+          "mean_confidence": 0.23882914610688966,
+          "mean_lift": 3.6567719392785465,
+          "mean_confidence_change": -0.024127601806361938,
+          "new_coverage": 0.10433070866141732
+        },
+        "A1_1026": {
+          "coverage": 0.11657525577470731,
+          "macro_coverage": 0.13004421312629943,
+          "hit_at_5": 0.027758268954215577,
+          "estimable_rules": 90,
+          "mean_confidence": 0.23732975458069502,
+          "mean_lift": 3.7076753308595523,
+          "mean_confidence_change": -0.0218186094126103,
+          "new_coverage": 0.10728346456692914
+        },
+        "A1_1027": {
+          "coverage": 0.11612699082375277,
+          "macro_coverage": 0.12957706372319763,
+          "hit_at_5": 0.027958931139426775,
+          "estimable_rules": 90,
+          "mean_confidence": 0.23905582274098888,
+          "mean_lift": 3.7506623619724238,
+          "mean_confidence_change": -0.02350756585194203,
+          "new_coverage": 0.10728346456692914
+        },
+        "A1_1028": {
+          "coverage": 0.11496677565657631,
+          "macro_coverage": 0.127773209786804,
+          "hit_at_5": 0.027992374836961976,
+          "estimable_rules": 90,
+          "mean_confidence": 0.23449174945870765,
+          "mean_lift": 3.6519924461491016,
+          "mean_confidence_change": -0.024992715677691728,
+          "new_coverage": 0.1062992125984252
+        },
+        "A1_1029": {
+          "coverage": 0.11478219597088915,
+          "macro_coverage": 0.1274994001405019,
+          "hit_at_5": 0.02765793786160998,
+          "estimable_rules": 90,
+          "mean_confidence": 0.24440110756602676,
+          "mean_lift": 3.6615062586846223,
+          "mean_confidence_change": -0.019175316785242456,
+          "new_coverage": 0.10728346456692914
+        },
+        "A1_1030": {
+          "coverage": 0.11341103259149879,
+          "macro_coverage": 0.12677483274718335,
+          "hit_at_5": 0.027958931139426775,
+          "estimable_rules": 90,
+          "mean_confidence": 0.23469875781245986,
+          "mean_lift": 3.6804204982415634,
+          "mean_confidence_change": -0.024148964304531978,
+          "new_coverage": 0.10433070866141732
+        },
+        "A1_1031": {
+          "coverage": 0.11525682944837043,
+          "macro_coverage": 0.12885845153306225,
+          "hit_at_5": 0.027791712651750778,
+          "estimable_rules": 90,
+          "mean_confidence": 0.24344672925110733,
+          "mean_lift": 3.762457597109034,
+          "mean_confidence_change": -0.021547668033624626,
+          "new_coverage": 0.1062992125984252
+        },
+        "A1_1032": {
+          "coverage": 0.11304187322012446,
+          "macro_coverage": 0.1259929418450031,
+          "hit_at_5": 0.02769138155914518,
+          "estimable_rules": 90,
+          "mean_confidence": 0.237362466180297,
+          "mean_lift": 3.502873053194818,
+          "mean_confidence_change": -0.023946363742051762,
+          "new_coverage": 0.10137795275590551
+        },
+        "A1_1033": {
+          "coverage": 0.11694441514608164,
+          "macro_coverage": 0.13109143069377607,
+          "hit_at_5": 0.027858600046821176,
+          "estimable_rules": 90,
+          "mean_confidence": 0.23980688022894725,
+          "mean_lift": 3.40695161031142,
+          "mean_confidence_change": -0.020996741321772115,
+          "new_coverage": 0.10925196850393701
+        },
+        "A1_1034": {
+          "coverage": 0.11164434131420736,
+          "macro_coverage": 0.12463236589101823,
+          "hit_at_5": 0.02772482525668038,
+          "estimable_rules": 90,
+          "mean_confidence": 0.24111567006177645,
+          "mean_lift": 3.497286414540745,
+          "mean_confidence_change": -0.024599090139626082,
+          "new_coverage": 0.10236220472440945
+        },
+        "A1_1035": {
+          "coverage": 0.11465035333825546,
+          "macro_coverage": 0.1273971415584872,
+          "hit_at_5": 0.028393699207384368,
+          "estimable_rules": 90,
+          "mean_confidence": 0.24285092683652393,
+          "mean_lift": 3.707146761581138,
+          "mean_confidence_change": -0.021516571729713198,
+          "new_coverage": 0.10531496062992125
+        },
+        "A1_1036": {
+          "coverage": 0.11354287522413248,
+          "macro_coverage": 0.12746993642846957,
+          "hit_at_5": 0.027892043744356377,
+          "estimable_rules": 90,
+          "mean_confidence": 0.24933956287252698,
+          "mean_lift": 3.4703827861117347,
+          "mean_confidence_change": -0.020011113252686907,
+          "new_coverage": 0.10531496062992125
+        },
+        "A1_1037": {
+          "coverage": 0.11325282143233836,
+          "macro_coverage": 0.12619559182129017,
+          "hit_at_5": 0.027958931139426775,
+          "estimable_rules": 90,
+          "mean_confidence": 0.2385865602905293,
+          "mean_lift": 3.7135573455197415,
+          "mean_confidence_change": -0.023954737578850884,
+          "new_coverage": 0.10137795275590551
+        },
+        "A1_1038": {
+          "coverage": 0.11594241113806561,
+          "macro_coverage": 0.1291516038787841,
+          "hit_at_5": 0.027958931139426775,
+          "estimable_rules": 90,
+          "mean_confidence": 0.24011323590353723,
+          "mean_lift": 3.768456419487684,
+          "mean_confidence_change": -0.018695252645011054,
+          "new_coverage": 0.11023622047244094
+        },
+        "A1_1039": {
+          "coverage": 0.11235629153042928,
+          "macro_coverage": 0.12533901995843483,
+          "hit_at_5": 0.027858600046821176,
+          "estimable_rules": 90,
+          "mean_confidence": 0.2443487417774028,
+          "mean_lift": 3.72866713648073,
+          "mean_confidence_change": -0.02248770253090944,
+          "new_coverage": 0.10137795275590551
+        },
+        "A1_1040": {
+          "coverage": 0.11320008437928489,
+          "macro_coverage": 0.12619048593982457,
+          "hit_at_5": 0.02769138155914518,
+          "estimable_rules": 90,
+          "mean_confidence": 0.23564820863643815,
+          "mean_lift": 3.4961104056620904,
+          "mean_confidence_change": -0.02562821823127321,
+          "new_coverage": 0.10433070866141732
+        },
+        "A1_1041": {
+          "coverage": 0.11575783145237845,
+          "macro_coverage": 0.12979801944139588,
+          "hit_at_5": 0.027892043744356377,
+          "estimable_rules": 90,
+          "mean_confidence": 0.23473213037688842,
+          "mean_lift": 3.7044823985530773,
+          "mean_confidence_change": -0.02090171122194304,
+          "new_coverage": 0.1062992125984252
+        },
+        "A1_1042": {
+          "coverage": 0.11372745490981964,
+          "macro_coverage": 0.12700689417888994,
+          "hit_at_5": 0.028126149627102772,
+          "estimable_rules": 89,
+          "mean_confidence": 0.24249755768507622,
+          "mean_lift": 3.656758577208422,
+          "mean_confidence_change": -0.02236940429022302,
+          "new_coverage": 0.10531496062992125
+        },
+        "A1_1043": {
+          "coverage": 0.11694441514608164,
+          "macro_coverage": 0.13046006248989891,
+          "hit_at_5": 0.027892043744356377,
+          "estimable_rules": 89,
+          "mean_confidence": 0.2391227641485539,
+          "mean_lift": 3.78629979559271,
+          "mean_confidence_change": -0.01919133362695853,
+          "new_coverage": 0.10826771653543307
+        },
+        "A1_1044": {
+          "coverage": 0.11683894103997469,
+          "macro_coverage": 0.13030387470449095,
+          "hit_at_5": 0.027858600046821176,
+          "estimable_rules": 90,
+          "mean_confidence": 0.2400161409099174,
+          "mean_lift": 3.7477312102285736,
+          "mean_confidence_change": -0.020933408586625922,
+          "new_coverage": 0.10531496062992125
+        },
+        "A1_1045": {
+          "coverage": 0.11465035333825546,
+          "macro_coverage": 0.12787892643884607,
+          "hit_at_5": 0.02769138155914518,
+          "estimable_rules": 89,
+          "mean_confidence": 0.24202313020238872,
+          "mean_lift": 3.6865925392293324,
+          "mean_confidence_change": -0.023256032760654476,
+          "new_coverage": 0.10433070866141732
+        },
+        "A1_1046": {
+          "coverage": 0.11828920999894525,
+          "macro_coverage": 0.13259397622189337,
+          "hit_at_5": 0.027858600046821176,
+          "estimable_rules": 90,
+          "mean_confidence": 0.23880115208657426,
+          "mean_lift": 3.700825014903781,
+          "mean_confidence_change": -0.018711486790830224,
+          "new_coverage": 0.10925196850393701
+        },
+        "A1_1047": {
+          "coverage": 0.11122244488977956,
+          "macro_coverage": 0.12395758524880955,
+          "hit_at_5": 0.02759105046653958,
+          "estimable_rules": 90,
+          "mean_confidence": 0.24086469654692474,
+          "mean_lift": 3.601372704735875,
+          "mean_confidence_change": -0.023925672827414948,
+          "new_coverage": 0.10728346456692914
+        },
+        "A1_1048": {
+          "coverage": 0.11625883345638646,
+          "macro_coverage": 0.12969072135669532,
+          "hit_at_5": 0.027958931139426775,
+          "estimable_rules": 90,
+          "mean_confidence": 0.23790305946830195,
+          "mean_lift": 3.7211464595617745,
+          "mean_confidence_change": -0.02036753684413498,
+          "new_coverage": 0.11023622047244094
+        },
+        "A1_1049": {
+          "coverage": 0.11422845691382766,
+          "macro_coverage": 0.1272229495989248,
+          "hit_at_5": 0.027791712651750778,
+          "estimable_rules": 90,
+          "mean_confidence": 0.239528961263216,
+          "mean_lift": 3.685084923667096,
+          "mean_confidence_change": -0.021457700698359866,
+          "new_coverage": 0.10728346456692914
+        },
+        "A1_1050": {
+          "coverage": 0.11322645290581163,
+          "macro_coverage": 0.12594903954858944,
+          "hit_at_5": 0.02759105046653958,
+          "estimable_rules": 90,
+          "mean_confidence": 0.239682799057408,
+          "mean_lift": 3.6279376882580183,
+          "mean_confidence_change": -0.0219623281034555,
+          "new_coverage": 0.10728346456692914
+        },
+        "A1_1051": {
+          "coverage": 0.11681257251344795,
+          "macro_coverage": 0.12957075843692462,
+          "hit_at_5": 0.028259924417243572,
+          "estimable_rules": 90,
+          "mean_confidence": 0.23570906067847966,
+          "mean_lift": 3.6147849260551506,
+          "mean_confidence_change": -0.021132308119672455,
+          "new_coverage": 0.10728346456692914
+        },
+        "A1_1052": {
+          "coverage": 0.11562598881974476,
+          "macro_coverage": 0.12895888828746294,
+          "hit_at_5": 0.027958931139426775,
+          "estimable_rules": 89,
+          "mean_confidence": 0.23741189890565814,
+          "mean_lift": 3.710358408956326,
+          "mean_confidence_change": -0.02047941119425454,
+          "new_coverage": 0.10531496062992125
+        },
+        "A1_1053": {
+          "coverage": 0.11320008437928489,
+          "macro_coverage": 0.12593898779542845,
+          "hit_at_5": 0.027825156349285975,
+          "estimable_rules": 90,
+          "mean_confidence": 0.24052336364200677,
+          "mean_lift": 3.49482347276195,
+          "mean_confidence_change": -0.021210103379782484,
+          "new_coverage": 0.1062992125984252
+        },
+        "A1_1054": {
+          "coverage": 0.11599514819111909,
+          "macro_coverage": 0.12945439424172778,
+          "hit_at_5": 0.027825156349285975,
+          "estimable_rules": 90,
+          "mean_confidence": 0.23833012626489883,
+          "mean_lift": 3.7586553033243413,
+          "mean_confidence_change": -0.02167225976501757,
+          "new_coverage": 0.11023622047244094
+        },
+        "A1_1055": {
+          "coverage": 0.11449214217909504,
+          "macro_coverage": 0.12799002024899606,
+          "hit_at_5": 0.027925487441891574,
+          "estimable_rules": 90,
+          "mean_confidence": 0.23780542781886957,
+          "mean_lift": 3.615079465655706,
+          "mean_confidence_change": -0.020960566480912234,
+          "new_coverage": 0.10433070866141732
+        },
+        "A1_1056": {
+          "coverage": 0.11591604261153887,
+          "macro_coverage": 0.12943205339473215,
+          "hit_at_5": 0.028393699207384368,
+          "estimable_rules": 90,
+          "mean_confidence": 0.2447810913495157,
+          "mean_lift": 3.7140396308754267,
+          "mean_confidence_change": -0.021900804806765362,
+          "new_coverage": 0.1062992125984252
+        },
+        "A1_1057": {
+          "coverage": 0.11246176563653623,
+          "macro_coverage": 0.12558082899318213,
+          "hit_at_5": 0.028059262232032374,
+          "estimable_rules": 90,
+          "mean_confidence": 0.23514884194808985,
+          "mean_lift": 3.440779717084576,
+          "mean_confidence_change": -0.02596065622537123,
+          "new_coverage": 0.1062992125984252
+        },
+        "A1_1058": {
+          "coverage": 0.11525682944837043,
+          "macro_coverage": 0.1282111574837543,
+          "hit_at_5": 0.027758268954215577,
+          "estimable_rules": 90,
+          "mean_confidence": 0.2361731635455394,
+          "mean_lift": 3.62272508975232,
+          "mean_confidence_change": -0.020793306531010244,
+          "new_coverage": 0.10433070866141732
+        },
+        "A1_1059": {
+          "coverage": 0.1162852019829132,
+          "macro_coverage": 0.12983905375664678,
+          "hit_at_5": 0.027791712651750778,
+          "estimable_rules": 90,
+          "mean_confidence": 0.24193844142382218,
+          "mean_lift": 3.6031995842328532,
+          "mean_confidence_change": -0.02016994700975866,
+          "new_coverage": 0.10826771653543307
+        },
+        "A1_1060": {
+          "coverage": 0.11346376964455226,
+          "macro_coverage": 0.12620027821183608,
+          "hit_at_5": 0.027758268954215577,
+          "estimable_rules": 90,
+          "mean_confidence": 0.24172336446432452,
+          "mean_lift": 3.6378157499264008,
+          "mean_confidence_change": -0.02327976492756868,
+          "new_coverage": 0.10236220472440945
+        },
+        "A1_1061": {
+          "coverage": 0.11320008437928489,
+          "macro_coverage": 0.1258767659236661,
+          "hit_at_5": 0.02769138155914518,
+          "estimable_rules": 90,
+          "mean_confidence": 0.24497396310740535,
+          "mean_lift": 3.6441082519852204,
+          "mean_confidence_change": -0.02554805002256527,
+          "new_coverage": 0.10728346456692914
+        },
+        "A1_1062": {
+          "coverage": 0.11383292901592659,
+          "macro_coverage": 0.1271509552117829,
+          "hit_at_5": 0.027925487441891574,
+          "estimable_rules": 89,
+          "mean_confidence": 0.24116852846169742,
+          "mean_lift": 3.628534696865066,
+          "mean_confidence_change": -0.02228636557019085,
+          "new_coverage": 0.1062992125984252
+        },
+        "A1_1063": {
+          "coverage": 0.11538867208100412,
+          "macro_coverage": 0.1283407171850366,
+          "hit_at_5": 0.027925487441891574,
+          "estimable_rules": 89,
+          "mean_confidence": 0.23895908163746857,
+          "mean_lift": 3.7742054129747133,
+          "mean_confidence_change": -0.020809386621637373,
+          "new_coverage": 0.10531496062992125
+        },
+        "A1_1064": {
+          "coverage": 0.11312097879970467,
+          "macro_coverage": 0.12603020975363458,
+          "hit_at_5": 0.027892043744356377,
+          "estimable_rules": 89,
+          "mean_confidence": 0.23816205355695347,
+          "mean_lift": 3.663912791075623,
+          "mean_confidence_change": -0.02139189138067887,
+          "new_coverage": 0.10433070866141732
+        },
+        "A1_1065": {
+          "coverage": 0.11417571986077418,
+          "macro_coverage": 0.1282019079849249,
+          "hit_at_5": 0.027791712651750778,
+          "estimable_rules": 90,
+          "mean_confidence": 0.23718137879442883,
+          "mean_lift": 3.583068060807051,
+          "mean_confidence_change": -0.024514016434623035,
+          "new_coverage": 0.1062992125984252
+        },
+        "A1_1066": {
+          "coverage": 0.11575783145237845,
+          "macro_coverage": 0.1287723088687675,
+          "hit_at_5": 0.027958931139426775,
+          "estimable_rules": 90,
+          "mean_confidence": 0.2384245332042964,
+          "mean_lift": 3.742912393437699,
+          "mean_confidence_change": -0.021921698996861104,
+          "new_coverage": 0.10531496062992125
+        },
+        "A1_1067": {
+          "coverage": 0.11412298280772071,
+          "macro_coverage": 0.12698973255280427,
+          "hit_at_5": 0.027925487441891574,
+          "estimable_rules": 90,
+          "mean_confidence": 0.2477276829973499,
+          "mean_lift": 3.778360403311575,
+          "mean_confidence_change": -0.017752969904337508,
+          "new_coverage": 0.10334645669291338
+        },
+        "A1_1068": {
+          "coverage": 0.11417571986077418,
+          "macro_coverage": 0.12760375977265576,
+          "hit_at_5": 0.02772482525668038,
+          "estimable_rules": 90,
+          "mean_confidence": 0.24150945175580307,
+          "mean_lift": 3.6487786557716464,
+          "mean_confidence_change": -0.023367001081115547,
+          "new_coverage": 0.10531496062992125
+        },
+        "A1_1069": {
+          "coverage": 0.11417571986077418,
+          "macro_coverage": 0.12756841578953956,
+          "hit_at_5": 0.02759105046653958,
+          "estimable_rules": 90,
+          "mean_confidence": 0.2453990414346458,
+          "mean_lift": 3.644596874892854,
+          "mean_confidence_change": -0.021833658960952303,
+          "new_coverage": 0.10826771653543307
+        },
+        "A1_1070": {
+          "coverage": 0.11501951270962979,
+          "macro_coverage": 0.12846771782875624,
+          "hit_at_5": 0.027825156349285975,
+          "estimable_rules": 90,
+          "mean_confidence": 0.2385988914627321,
+          "mean_lift": 3.6835485179534286,
+          "mean_confidence_change": -0.020400916171427932,
+          "new_coverage": 0.10433070866141732
+        },
+        "A1_1071": {
+          "coverage": 0.11567872587279823,
+          "macro_coverage": 0.12846723495153534,
+          "hit_at_5": 0.027758268954215577,
+          "estimable_rules": 90,
+          "mean_confidence": 0.23777770412186883,
+          "mean_lift": 3.705779076193371,
+          "mean_confidence_change": -0.02024187923071751,
+          "new_coverage": 0.10728346456692914
+        },
+        "A1_1072": {
+          "coverage": 0.11494040713004958,
+          "macro_coverage": 0.12797611050793078,
+          "hit_at_5": 0.027892043744356377,
+          "estimable_rules": 90,
+          "mean_confidence": 0.23637488854327213,
+          "mean_lift": 3.7217666573535504,
+          "mean_confidence_change": -0.021751452736719298,
+          "new_coverage": 0.10826771653543307
+        },
+        "A1_1073": {
+          "coverage": 0.11520409239531695,
+          "macro_coverage": 0.1284616991379607,
+          "hit_at_5": 0.027992374836961976,
+          "estimable_rules": 90,
+          "mean_confidence": 0.23600137842241733,
+          "mean_lift": 3.6015376565405215,
+          "mean_confidence_change": -0.021943945583603547,
+          "new_coverage": 0.10236220472440945
+        },
+        "A1_1074": {
+          "coverage": 0.11528319797489717,
+          "macro_coverage": 0.12897403835729288,
+          "hit_at_5": 0.027825156349285975,
+          "estimable_rules": 89,
+          "mean_confidence": 0.23757356665248755,
+          "mean_lift": 3.843474799795584,
+          "mean_confidence_change": -0.01942835574434564,
+          "new_coverage": 0.10826771653543307
+        },
+        "A1_1075": {
+          "coverage": 0.11232992300390254,
+          "macro_coverage": 0.12543572299828648,
+          "hit_at_5": 0.027758268954215577,
+          "estimable_rules": 90,
+          "mean_confidence": 0.24250956671514243,
+          "mean_lift": 3.6003672004808394,
+          "mean_confidence_change": -0.023765067740701678,
+          "new_coverage": 0.10334645669291338
+        },
+        "A1_1076": {
+          "coverage": 0.11412298280772071,
+          "macro_coverage": 0.12791529639288024,
+          "hit_at_5": 0.02772482525668038,
+          "estimable_rules": 90,
+          "mean_confidence": 0.2372296990390343,
+          "mean_lift": 3.5329254061082986,
+          "mean_confidence_change": -0.02434514446949719,
+          "new_coverage": 0.10826771653543307
+        },
+        "A1_1077": {
+          "coverage": 0.11272545090180361,
+          "macro_coverage": 0.12621604467412625,
+          "hit_at_5": 0.027858600046821176,
+          "estimable_rules": 90,
+          "mean_confidence": 0.2465146438442462,
+          "mean_lift": 3.742341093287492,
+          "mean_confidence_change": -0.019388918779425942,
+          "new_coverage": 0.10236220472440945
+        },
+        "A1_1078": {
+          "coverage": 0.11359561227718595,
+          "macro_coverage": 0.12685597293746032,
+          "hit_at_5": 0.027758268954215577,
+          "estimable_rules": 90,
+          "mean_confidence": 0.24415441169898208,
+          "mean_lift": 3.8705652526885705,
+          "mean_confidence_change": -0.021917050849485017,
+          "new_coverage": 0.10433070866141732
+        },
+        "A1_1079": {
+          "coverage": 0.11441303659951482,
+          "macro_coverage": 0.12772251460189557,
+          "hit_at_5": 0.027791712651750778,
+          "estimable_rules": 90,
+          "mean_confidence": 0.23242743939833257,
+          "mean_lift": 3.5923091479784235,
+          "mean_confidence_change": -0.023558930062669396,
+          "new_coverage": 0.10433070866141732
+        },
+        "A1_1080": {
+          "coverage": 0.11784094504799073,
+          "macro_coverage": 0.13221797074313751,
+          "hit_at_5": 0.028159593324637973,
+          "estimable_rules": 90,
+          "mean_confidence": 0.2375166342435164,
+          "mean_lift": 3.7074235202860852,
+          "mean_confidence_change": -0.019929553973652148,
+          "new_coverage": 0.10826771653543307
+        },
+        "A1_1081": {
+          "coverage": 0.11494040713004958,
+          "macro_coverage": 0.12854870790930287,
+          "hit_at_5": 0.027925487441891574,
+          "estimable_rules": 89,
+          "mean_confidence": 0.23883894124270316,
+          "mean_lift": 3.548790877215071,
+          "mean_confidence_change": -0.023124584995992143,
+          "new_coverage": 0.11122047244094488
+        },
+        "A1_1082": {
+          "coverage": 0.1126463453222234,
+          "macro_coverage": 0.12541767722053523,
+          "hit_at_5": 0.02765793786160998,
+          "estimable_rules": 89,
+          "mean_confidence": 0.24324971770476406,
+          "mean_lift": 3.513147629724679,
+          "mean_confidence_change": -0.020132826645630056,
+          "new_coverage": 0.10433070866141732
+        },
+        "A1_1083": {
+          "coverage": 0.11596877966459235,
+          "macro_coverage": 0.12945945047810917,
+          "hit_at_5": 0.027858600046821176,
+          "estimable_rules": 90,
+          "mean_confidence": 0.242102972580698,
+          "mean_lift": 3.5846777330880313,
+          "mean_confidence_change": -0.021480556833143483,
+          "new_coverage": 0.10925196850393701
+        },
+        "A1_1084": {
+          "coverage": 0.11443940512604156,
+          "macro_coverage": 0.12784447293702125,
+          "hit_at_5": 0.027992374836961976,
+          "estimable_rules": 90,
+          "mean_confidence": 0.23002238246464626,
+          "mean_lift": 3.588057227399976,
+          "mean_confidence_change": -0.025541365439315063,
+          "new_coverage": 0.10433070866141732
+        },
+        "A1_1085": {
+          "coverage": 0.11296276764054425,
+          "macro_coverage": 0.12613495364536806,
+          "hit_at_5": 0.027825156349285975,
+          "estimable_rules": 90,
+          "mean_confidence": 0.24434676597852747,
+          "mean_lift": 3.690425953037376,
+          "mean_confidence_change": -0.022688838743014385,
+          "new_coverage": 0.10236220472440945
+        },
+        "A1_1086": {
+          "coverage": 0.11312097879970467,
+          "macro_coverage": 0.12691474395854133,
+          "hit_at_5": 0.02772482525668038,
+          "estimable_rules": 90,
+          "mean_confidence": 0.23803522104436478,
+          "mean_lift": 3.6589437460491734,
+          "mean_confidence_change": -0.023627230239894444,
+          "new_coverage": 0.1062992125984252
+        },
+        "A1_1087": {
+          "coverage": 0.1132791899588651,
+          "macro_coverage": 0.1266733334799913,
+          "hit_at_5": 0.02762449416407478,
+          "estimable_rules": 90,
+          "mean_confidence": 0.239546570432402,
+          "mean_lift": 3.664284885295329,
+          "mean_confidence_change": -0.02152634099605465,
+          "new_coverage": 0.10728346456692914
+        },
+        "A1_1088": {
+          "coverage": 0.11225081742432233,
+          "macro_coverage": 0.1253383815584325,
+          "hit_at_5": 0.02765793786160998,
+          "estimable_rules": 90,
+          "mean_confidence": 0.24217872118393227,
+          "mean_lift": 3.605448491098795,
+          "mean_confidence_change": -0.022214564914088606,
+          "new_coverage": 0.1062992125984252
+        },
+        "A1_1089": {
+          "coverage": 0.11462398481172872,
+          "macro_coverage": 0.12781456927447335,
+          "hit_at_5": 0.02769138155914518,
+          "estimable_rules": 90,
+          "mean_confidence": 0.24034594089982153,
+          "mean_lift": 3.6912485663062258,
+          "mean_confidence_change": -0.02086178402707787,
+          "new_coverage": 0.1062992125984252
+        },
+        "A1_1090": {
+          "coverage": 0.1137010863832929,
+          "macro_coverage": 0.12671092491189656,
+          "hit_at_5": 0.027825156349285975,
+          "estimable_rules": 90,
+          "mean_confidence": 0.24413556453706123,
+          "mean_lift": 3.6440759743612188,
+          "mean_confidence_change": -0.020792746054382638,
+          "new_coverage": 0.10433070866141732
+        },
+        "A1_1091": {
+          "coverage": 0.11254087121611644,
+          "macro_coverage": 0.12558267708357648,
+          "hit_at_5": 0.027791712651750778,
+          "estimable_rules": 90,
+          "mean_confidence": 0.2489655199133584,
+          "mean_lift": 3.5555437419972318,
+          "mean_confidence_change": -0.020997208616741227,
+          "new_coverage": 0.10137795275590551
+        },
+        "A1_1092": {
+          "coverage": 0.11330555848539184,
+          "macro_coverage": 0.12646492984486596,
+          "hit_at_5": 0.027791712651750778,
+          "estimable_rules": 89,
+          "mean_confidence": 0.23733634234392043,
+          "mean_lift": 3.6931091092696144,
+          "mean_confidence_change": -0.02356948477682199,
+          "new_coverage": 0.10236220472440945
+        },
+        "A1_1093": {
+          "coverage": 0.11433393101993461,
+          "macro_coverage": 0.12752900253104407,
+          "hit_at_5": 0.027892043744356377,
+          "estimable_rules": 90,
+          "mean_confidence": 0.24029253533321665,
+          "mean_lift": 3.5608409646251493,
+          "mean_confidence_change": -0.02104643527014137,
+          "new_coverage": 0.1062992125984252
+        },
+        "A1_1094": {
+          "coverage": 0.11380656048939986,
+          "macro_coverage": 0.12725795828198444,
+          "hit_at_5": 0.027892043744356377,
+          "estimable_rules": 90,
+          "mean_confidence": 0.24417383207850743,
+          "mean_lift": 3.6342390740038404,
+          "mean_confidence_change": -0.02061994243769807,
+          "new_coverage": 0.10925196850393701
+        },
+        "A1_1095": {
+          "coverage": 0.11367471785676617,
+          "macro_coverage": 0.12647808754391143,
+          "hit_at_5": 0.02772482525668038,
+          "estimable_rules": 90,
+          "mean_confidence": 0.24148401684569507,
+          "mean_lift": 3.5757457518178732,
+          "mean_confidence_change": -0.02086958724479911,
+          "new_coverage": 0.1062992125984252
+        },
+        "A1_1096": {
+          "coverage": 0.11441303659951482,
+          "macro_coverage": 0.12788107330333992,
+          "hit_at_5": 0.028025818534497173,
+          "estimable_rules": 90,
+          "mean_confidence": 0.23719695579545907,
+          "mean_lift": 3.7647003689421075,
+          "mean_confidence_change": -0.02128008802039481,
+          "new_coverage": 0.11023622047244094
+        },
+        "A1_1097": {
+          "coverage": 0.11457124775867525,
+          "macro_coverage": 0.1277121900467827,
+          "hit_at_5": 0.028059262232032374,
+          "estimable_rules": 90,
+          "mean_confidence": 0.24126551619116474,
+          "mean_lift": 3.6276309129588684,
+          "mean_confidence_change": -0.02044470493042549,
+          "new_coverage": 0.10728346456692914
+        },
+        "A1_1098": {
+          "coverage": 0.11232992300390254,
+          "macro_coverage": 0.1256900875473774,
+          "hit_at_5": 0.027825156349285975,
+          "estimable_rules": 90,
+          "mean_confidence": 0.24646626571497415,
+          "mean_lift": 3.643709065200662,
+          "mean_confidence_change": -0.02238842706654822,
+          "new_coverage": 0.10334645669291338
+        },
+        "A1_1099": {
+          "coverage": 0.11441303659951482,
+          "macro_coverage": 0.12736631919078661,
+          "hit_at_5": 0.02769138155914518,
+          "estimable_rules": 90,
+          "mean_confidence": 0.23575606286599876,
+          "mean_lift": 3.5330569713330813,
+          "mean_confidence_change": -0.023839139689190884,
+          "new_coverage": 0.10531496062992125
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "G": {
+    "orders": 73801,
+    "sku_rules": 2,
+    "sku_same_category": 0,
+    "sku_cross_category": 2,
+    "unmapped_rules": 0
+  },
+  "0": {
+    "orders": 53834,
+    "sku_rules": 2,
+    "sku_same_category": 0,
+    "sku_cross_category": 2,
+    "unmapped_rules": 0
+  },
+  "1": {
+    "orders": 2121,
+    "sku_rules": 2,
+    "sku_same_category": 0,
+    "sku_cross_category": 2,
+    "unmapped_rules": 0
+  },
+  "2": {
+    "orders": 17846,
+    "sku_rules": 2,
+    "sku_same_category": 0,
+    "sku_cross_category": 2,
+    "unmapped_rules": 0
+  }
+}
