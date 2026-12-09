@@ -1,3 +1,5 @@
+> Final submission: use the [canonical 1123 reproduction guide](final/REPRODUCE.md). Earlier instructions below retain their historical scope.
+
 # 项目文档
 
 - [四人分工在线版](team_assignment.md)

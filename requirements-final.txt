@@ -1,0 +1,23 @@
+# Final 1123 CPU workflow: tested on Windows, CPython 3.12.4.
+# Frozen taxonomy is reused; no LLM key or GPU is needed.
+numpy==1.26.4
+pandas==3.0.5
+scipy==1.17.1
+scikit-learn==1.4.2
+threadpoolctl==2.2.0
+joblib==1.4.2
+matplotlib==3.11.1
+openpyxl==3.1.5
+tzdata==2023.3
+# Transitive runtime dependencies pinned to the same verified environment.
+python-dateutil==2.9.0.post0
+six==1.16.0
+contourpy==1.2.0
+cycler==0.11.0
+fonttools==4.51.0
+# 1.4.4 in the historical Conda environment has no CPython 3.12 Windows wheel.
+kiwisolver==1.5.1
+packaging==26.3
+pillow==10.3.0
+pyparsing==3.0.9
+et-xmlfile==1.1.0

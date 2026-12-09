@@ -5,6 +5,17 @@
 *.docx binary
 *.pdf binary
 *.png binary
+*.yml text eol=lf
+/requirements-final.txt text eol=lf
+/experiments/c_pattern/**/*.py -text whitespace=cr-at-eol,-blank-at-eof
+
+# Cross-platform checkout must preserve every frozen taxonomy input hash.
+/data/taxonomy/item_taxonomy_v1.csv -text
+/data/taxonomy/v1_work/seed_labels_v1.csv -text
+/data/taxonomy/item_attributes_v1.csv -text
+/data/taxonomy/gold/gold_items_v1.csv -text
+/results/tables/taxonomy/llm_runs/R6/labels.csv -text
+/results/tables/taxonomy/llm_runs/R5/labels.csv -text
 
 # Preserve the exact bytes recorded in the taxonomy final freeze manifest.
 /data/taxonomy/v1_work/review_v1_decisions.csv -text whitespace=cr-at-eol

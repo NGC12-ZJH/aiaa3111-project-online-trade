@@ -1,0 +1,95 @@
+{
+  "review_date": "2026-12-09",
+  "branches": [
+    {
+      "branch": "a/online-retail-ii-data-preparation",
+      "commit": "4d335e34f86a7addb8cc86c806dab789af901646",
+      "ancestor_of_1123": true
+    },
+    {
+      "branch": "a/online-retail-ii-data-snapshot",
+      "commit": "2ae672b7ea6edb7f5e1561b6a64823004dea833e",
+      "ancestor_of_1123": false
+    },
+    {
+      "branch": "b/activity-random-groups",
+      "commit": "f700b1ad41dbba6be9c1606ca411d3a1f7385b50",
+      "ancestor_of_1123": false
+    },
+    {
+      "branch": "b/business-extension",
+      "commit": "7f52e97c56460f36f890af9ec453975c70f656a6",
+      "ancestor_of_1123": false
+    },
+    {
+      "branch": "b/customer-clustering",
+      "commit": "92b8f969beafa770f2e501059aafb8b12e5f1013",
+      "ancestor_of_1123": true
+    },
+    {
+      "branch": "b/extra-evaluation",
+      "commit": "b7fc472cee8d8384b288399c69706d2c9f1cbf96",
+      "ancestor_of_1123": false
+    },
+    {
+      "branch": "b/future-work-a",
+      "commit": "a071db94a69eb8ecfbb48658737b929df80bf60a",
+      "ancestor_of_1123": false
+    },
+    {
+      "branch": "b/future-work-b",
+      "commit": "2e2853cc3f8bd66f1eee88555ca3bd8f32385f4a",
+      "ancestor_of_1123": false
+    },
+    {
+      "branch": "b/taxonomy",
+      "commit": "c89430d4cb894154d6084b3eae7f70ba18a04069",
+      "ancestor_of_1123": true
+    },
+    {
+      "branch": "c/pattern-mining",
+      "commit": "fb734c4a654d9d473a57fca33f7e1266b4bc3260",
+      "ancestor_of_1123": false
+    },
+    {
+      "branch": "c/pattern-mining-taxonomy",
+      "commit": "656b6d432320d731c3ced7835326da513679100a",
+      "ancestor_of_1123": false
+    },
+    {
+      "branch": "d/evaluation",
+      "commit": "38555788cd732ed6d4706d5dbc73115b655a79a2",
+      "ancestor_of_1123": true
+    },
+    {
+      "branch": "docs/readme-progress-2026-11-08",
+      "commit": "d72ee1f7b68ed4b171dd5a3e02ce3cff61e944c9",
+      "ancestor_of_1123": true
+    },
+    {
+      "branch": "experiments/1122",
+      "commit": "8bc5b0e052ed1869c91bdd630590bc02207a1875",
+      "ancestor_of_1123": false
+    },
+    {
+      "branch": "experiments/1123",
+      "commit": "1bf356f1a520c73323945067a75109cfb3afd997",
+      "ancestor_of_1123": true
+    },
+    {
+      "branch": "experiments/cross-dataset-replication",
+      "commit": "0f8f43b9178cbb46997875e4095e09b25f171976",
+      "ancestor_of_1123": false
+    },
+    {
+      "branch": "experiments/external-validation",
+      "commit": "0f8f43b9178cbb46997875e4095e09b25f171976",
+      "ancestor_of_1123": false
+    },
+    {
+      "branch": "main",
+      "commit": "684d8bed0af54e6da067972d7a137d643dd68842",
+      "ancestor_of_1123": true
+    }
+  ]
+}

@@ -1,5 +1,8 @@
 #!/usr/bin/env python3
-"""Run the complete Online Retail II processing and validation workflow."""
+"""Run A's raw-data processing and data validation (not the research evaluation).
+
+For the final research workflow use scripts/reproduce_final.py.
+"""
 
 from pathlib import Path
 import sys
