@@ -80,3 +80,5 @@ The previous branch README is preserved in [history](docs/history/README_before_
 ## Supplement: explicit rules versus learned co-occurrence
 
 [Item-KNN / EASE comparison](experiments/item_knn_ease/README.md) adds a separate historical basket-completion evaluation with Validation-selected parameters, paired uncertainty, prediction-level evidence and cost measurements. It does not replace the original frozen 1123 results.
+
+[Rule-pool expansion and capacity sensitivity](experiments/item_knn_ease_capacity/README.md) adds all-qualified directional rules and Validation-selected sparse item-item budgets, explicitly distinguishing counts from expressive capacity.

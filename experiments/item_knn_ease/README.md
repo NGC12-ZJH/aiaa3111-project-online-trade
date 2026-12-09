@@ -1,3 +1,5 @@
+> Follow-up: [expanded rules and sparse capacity comparison](../item_knn_ease_capacity/README.md) revises the broad Item-KNN conclusion: unrestricted tuned rules match Item-KNN; EASE remains ahead. The original results below retain their original budget scope.
+
 # Item-KNN / EASE recommendation supplement
 
 Completed results: **[中文报告](results_v2/REPORT_CN.md)** ·

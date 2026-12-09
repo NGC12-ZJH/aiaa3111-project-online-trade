@@ -47,3 +47,6 @@
 /experiments/item_knn_ease/** -text whitespace=cr-at-eol
 # Matplotlib SVG coordinate formatting is generated, not handwritten source.
 /experiments/item_knn_ease/**/*.svg -whitespace
+
+/experiments/item_knn_ease_capacity/** -text whitespace=cr-at-eol
+/experiments/item_knn_ease_capacity/**/*.svg -whitespace
