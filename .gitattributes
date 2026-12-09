@@ -42,3 +42,8 @@
 /experiments/1123/** -text whitespace=cr-at-eol
 /experiments/1123/replay_inputs/1122/**/*.py -text whitespace=cr-at-eol,-blank-at-eof
 /experiments/discovery_residual_refill/run.py -text whitespace=cr-at-eol
+
+# Preserve supplement freezes, including code and generated JSON/CSV bytes.
+/experiments/item_knn_ease/** -text whitespace=cr-at-eol
+# Matplotlib SVG coordinate formatting is generated, not handwritten source.
+/experiments/item_knn_ease/**/*.svg -whitespace

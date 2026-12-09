@@ -76,3 +76,7 @@ Dataset: [UCI Online Retail II](https://archive.ics.uci.edu/dataset/502/online+r
 Final budgets count **distinct unordered combinations**, with a retained direction for recommendation. All orders can match rules from any segment in a Shared library. Thus differences measure rule-library construction, not segment-restricted personalization. Co-purchase coverage, future rule quality, and Hit@5 answer different questions; neither offline metric proves revenue or causal uplift.
 
 The previous branch README is preserved in [history](docs/history/README_before_final_integration.md); its internal relative links refer to its original location and should be followed through the pinned source branch in the review guide.
+
+## Supplement: explicit rules versus learned co-occurrence
+
+[Item-KNN / EASE comparison](experiments/item_knn_ease/README.md) adds a separate historical basket-completion evaluation with Validation-selected parameters, paired uncertainty, prediction-level evidence and cost measurements. It does not replace the original frozen 1123 results.

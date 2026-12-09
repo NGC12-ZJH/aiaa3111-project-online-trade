@@ -1,0 +1,10 @@
+{
+  "reason": "Pandas 3 factorize rejects a Python list. Wrapped group IDs in np.asarray for cluster bootstrap; no model, grid, masking or ranking changes. Initial Test stopped before aggregate results were written.",
+  "initial_code_sha256": "dd648e29b3251adc6f2f5e4ae77b615de25022a0c9f7b71136963ac1e06af2c5",
+  "fixed_code_sha256": "32736f6406d93ea6f5c212c702979dcde9cdf45dcab8956b7e068114cf9d8c0d",
+  "selected_parameters_identical": true,
+  "validation_tables_identical": true,
+  "frozen_models_and_rule_lists_identical": true,
+  "original_outputs": "results",
+  "completed_outputs": "results_v2"
+}

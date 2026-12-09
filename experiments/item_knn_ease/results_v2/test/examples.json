@@ -1,0 +1,1690 @@
+[
+  {
+    "basket_id": "555199",
+    "winner": "EASE",
+    "loser": "Rules-G120",
+    "target": "wall_signs",
+    "visible": [
+      "bath_beauty",
+      "bowls",
+      "bunting_garland",
+      "candle_holder_lantern",
+      "fashion_handbags",
+      "garden_outdoor",
+      "hanging_ornaments",
+      "keyrings_tags",
+      "kitchen_storage",
+      "kitchen_textiles",
+      "kitchen_tools",
+      "lunch_bag",
+      "party_tableware",
+      "pens_pencils_art",
+      "pet_items",
+      "plates",
+      "purse_wallet",
+      "storage_baskets_decor",
+      "tealight_candles",
+      "word_blocks_letters"
+    ],
+    "ease_target_contributions": [
+      [
+        "keyrings_tags",
+        0.08501586683330882
+      ],
+      [
+        "word_blocks_letters",
+        0.0765382641656837
+      ],
+      [
+        "hanging_ornaments",
+        0.060553889527285854
+      ],
+      [
+        "candle_holder_lantern",
+        0.056099906030602185
+      ],
+      [
+        "tealight_candles",
+        0.05516373426311806
+      ],
+      [
+        "bath_beauty",
+        0.05440134672447804
+      ],
+      [
+        "bunting_garland",
+        0.03620854791983927
+      ],
+      [
+        "purse_wallet",
+        -0.035008953631659116
+      ],
+      [
+        "kitchen_storage",
+        0.0320865684997713
+      ],
+      [
+        "party_tableware",
+        0.02658801101700298
+      ],
+      [
+        "storage_baskets_decor",
+        -0.02625625111285762
+      ],
+      [
+        "lunch_bag",
+        0.023815187719911764
+      ],
+      [
+        "bowls",
+        0.02329344911754833
+      ],
+      [
+        "plates",
+        0.023099808948550748
+      ],
+      [
+        "garden_outdoor",
+        0.021233614504080057
+      ],
+      [
+        "kitchen_tools",
+        0.014663110301481687
+      ],
+      [
+        "pens_pencils_art",
+        0.007663882226989556
+      ],
+      [
+        "kitchen_textiles",
+        0.006537705332585929
+      ],
+      [
+        "pet_items",
+        -0.004163056709039724
+      ],
+      [
+        "fashion_handbags",
+        -0.0023172842941191376
+      ]
+    ],
+    "matching_G_rules": [
+      {
+        "a": [
+          40
+        ],
+        "c": 34,
+        "rule_id": "80892e0c56311da3",
+        "confidence": 0.5807269653423499
+      },
+      {
+        "a": [
+          19
+        ],
+        "c": 34,
+        "rule_id": "e95d3ae2d73813d6",
+        "confidence": 0.5461139896373057
+      },
+      {
+        "a": [
+          19
+        ],
+        "c": 68,
+        "rule_id": "5da5a0f4e1aa9f36",
+        "confidence": 0.5326424870466321
+      },
+      {
+        "a": [
+          3
+        ],
+        "c": 68,
+        "rule_id": "50f72c1235c05d38",
+        "confidence": 0.48484848484848486
+      },
+      {
+        "a": [
+          50
+        ],
+        "c": 68,
+        "rule_id": "9d6063a29747a594",
+        "confidence": 0.46854791299235743
+      },
+      {
+        "a": [
+          3
+        ],
+        "c": 45,
+        "rule_id": "7ac3a124917a3661",
+        "confidence": 0.4663710273466371
+      },
+      {
+        "a": [
+          49
+        ],
+        "c": 68,
+        "rule_id": "ce3944b275356912",
+        "confidence": 0.46320953048353186
+      },
+      {
+        "a": [
+          37
+        ],
+        "c": 68,
+        "rule_id": "497bb1d5abd86111",
+        "confidence": 0.46008708272859217
+      },
+      {
+        "a": [
+          38
+        ],
+        "c": 68,
+        "rule_id": "74aae3584cfbae48",
+        "confidence": 0.4565718677940046
+      },
+      {
+        "a": [
+          36
+        ],
+        "c": 68,
+        "rule_id": "e2b787d19b9c758a",
+        "confidence": 0.44969818913480886
+      },
+      {
+        "a": [
+          50
+        ],
+        "c": 58,
+        "rule_id": "7b3808f0e4a10887",
+        "confidence": 0.4450323339212228
+      },
+      {
+        "a": [
+          37
+        ],
+        "c": 34,
+        "rule_id": "4117681d07d35fc1",
+        "confidence": 0.4448476052249637
+      },
+      {
+        "a": [
+          61
+        ],
+        "c": 68,
+        "rule_id": "2ac1ff46cb3c785b",
+        "confidence": 0.4420529801324503
+      },
+      {
+        "a": [
+          40
+        ],
+        "c": 68,
+        "rule_id": "6ae11842d1a15fc7",
+        "confidence": 0.4268808114961961
+      },
+      {
+        "a": [
+          49
+        ],
+        "c": 24,
+        "rule_id": "916b2bbe91967c6e",
+        "confidence": 0.4260686755430974
+      },
+      {
+        "a": [
+          40
+        ],
+        "c": 31,
+        "rule_id": "03f82716cc7a6e44",
+        "confidence": 0.4251901944209637
+      },
+      {
+        "a": [
+          38
+        ],
+        "c": 45,
+        "rule_id": "587a7137543c3822",
+        "confidence": 0.42044581091468103
+      },
+      {
+        "a": [
+          61
+        ],
+        "c": 34,
+        "rule_id": "f864c736bf9654c7",
+        "confidence": 0.4197019867549669
+      },
+      {
+        "a": [
+          4
+        ],
+        "c": 68,
+        "rule_id": "2b1d951e4073d92e",
+        "confidence": 0.40934065934065933
+      },
+      {
+        "a": [
+          37
+        ],
+        "c": 45,
+        "rule_id": "25fc665c60229550",
+        "confidence": 0.409288824383164
+      },
+      {
+        "a": [
+          38
+        ],
+        "c": 34,
+        "rule_id": "0385c37de3191d93",
+        "confidence": 0.4035357417371253
+      }
+    ],
+    "recommendations": {
+      "Rules-G120": [
+        "jumbo_shopper_bag",
+        "trinket_jewellery_box",
+        "mugs_cups",
+        "sewing_craft",
+        "gift_wrap_tags"
+      ],
+      "Item-KNN": [
+        "wall_signs",
+        "jumbo_shopper_bag",
+        "mugs_cups",
+        "trinket_jewellery_box",
+        "tissues_plasters"
+      ],
+      "EASE": [
+        "jumbo_shopper_bag",
+        "lunch_box_cutlery",
+        "mugs_cups",
+        "wall_signs",
+        "household_laundry_storage"
+      ]
+    }
+  },
+  {
+    "basket_id": "555241",
+    "winner": "EASE",
+    "loser": "Rules-G120",
+    "target": "storage_baskets_decor",
+    "visible": [
+      "candle_holder_lantern",
+      "chalkboards_memo_boards",
+      "garden_outdoor",
+      "hooks_racks_shelves",
+      "vases_planters"
+    ],
+    "ease_target_contributions": [
+      [
+        "vases_planters",
+        0.06138511606475447
+      ],
+      [
+        "hooks_racks_shelves",
+        0.05601132270850203
+      ],
+      [
+        "garden_outdoor",
+        0.05143001535978128
+      ],
+      [
+        "chalkboards_memo_boards",
+        0.026964979401042165
+      ],
+      [
+        "candle_holder_lantern",
+        0.006649486621278352
+      ]
+    ],
+    "matching_G_rules": [
+      {
+        "a": [
+          8
+        ],
+        "c": 28,
+        "rule_id": "0a678fb7683601e6",
+        "confidence": 0.5908360128617364
+      },
+      {
+        "a": [
+          29
+        ],
+        "c": 28,
+        "rule_id": "a8674a1a5f8693d2",
+        "confidence": 0.5768930523028883
+      },
+      {
+        "a": [
+          22
+        ],
+        "c": 28,
+        "rule_id": "f65c6437ebaf2cf4",
+        "confidence": 0.5258780036968577
+      },
+      {
+        "a": [
+          29
+        ],
+        "c": 36,
+        "rule_id": "41c4b749458c7732",
+        "confidence": 0.44028103044496486
+      },
+      {
+        "a": [
+          29
+        ],
+        "c": 68,
+        "rule_id": "7d022a007c06e3dc",
+        "confidence": 0.42935206869633097
+      },
+      {
+        "a": [
+          8
+        ],
+        "c": 68,
+        "rule_id": "89de8640677a7165",
+        "confidence": 0.42604501607717044
+      },
+      {
+        "a": [
+          8
+        ],
+        "c": 4,
+        "rule_id": "e9e82e4237119be1",
+        "confidence": 0.42443729903536975
+      },
+      {
+        "a": [
+          29
+        ],
+        "c": 72,
+        "rule_id": "2ec7fd2d7497cd1d",
+        "confidence": 0.41451990632318503
+      },
+      {
+        "a": [
+          29
+        ],
+        "c": 4,
+        "rule_id": "fab591b245e1b9ba",
+        "confidence": 0.405152224824356
+      }
+    ],
+    "recommendations": {
+      "Rules-G120": [
+        "hanging_ornaments",
+        "kitchen_storage",
+        "trinket_jewellery_box",
+        "bunting_garland",
+        "wall_signs"
+      ],
+      "Item-KNN": [
+        "hanging_ornaments",
+        "kitchen_storage",
+        "bunting_garland",
+        "wall_signs",
+        "mugs_cups"
+      ],
+      "EASE": [
+        "hanging_ornaments",
+        "furniture_knobs",
+        "wall_signs",
+        "storage_baskets_decor",
+        "kitchen_storage"
+      ]
+    }
+  },
+  {
+    "basket_id": "555287",
+    "winner": "EASE",
+    "loser": "Rules-G120",
+    "target": "lunch_bag",
+    "visible": [
+      "jumbo_shopper_bag",
+      "teapot_tea_set"
+    ],
+    "ease_target_contributions": [
+      [
+        "jumbo_shopper_bag",
+        0.11176241627734722
+      ],
+      [
+        "teapot_tea_set",
+        -0.021138924165954913
+      ]
+    ],
+    "matching_G_rules": [
+      {
+        "a": [
+          65
+        ],
+        "c": 68,
+        "rule_id": "a6dfa496a79e0053",
+        "confidence": 0.5111111111111111
+      },
+      {
+        "a": [
+          65
+        ],
+        "c": 36,
+        "rule_id": "265c9ada3a28d03f",
+        "confidence": 0.4817777777777778
+      },
+      {
+        "a": [
+          65
+        ],
+        "c": 45,
+        "rule_id": "cb4b17f9cdce13eb",
+        "confidence": 0.4631111111111111
+      },
+      {
+        "a": [
+          34
+        ],
+        "c": 68,
+        "rule_id": "0aa0278756b34833",
+        "confidence": 0.42670025188916877
+      }
+    ],
+    "recommendations": {
+      "Rules-G120": [
+        "trinket_jewellery_box",
+        "kitchen_storage",
+        "mugs_cups",
+        "candle_holder_lantern",
+        "hanging_ornaments"
+      ],
+      "Item-KNN": [
+        "trinket_jewellery_box",
+        "household_laundry_storage",
+        "kitchen_storage",
+        "candle_holder_lantern",
+        "mugs_cups"
+      ],
+      "EASE": [
+        "household_laundry_storage",
+        "trinket_jewellery_box",
+        "cake_stand",
+        "mugs_cups",
+        "lunch_bag"
+      ]
+    }
+  },
+  {
+    "basket_id": "555157",
+    "winner": "Rules-G120",
+    "loser": "EASE",
+    "target": "bunting_garland",
+    "visible": [
+      "cake_stand",
+      "hooks_racks_shelves",
+      "kitchen_storage",
+      "wall_signs"
+    ],
+    "ease_target_contributions": [
+      [
+        "wall_signs",
+        0.044566842726760196
+      ],
+      [
+        "cake_stand",
+        0.029314209872661975
+      ],
+      [
+        "kitchen_storage",
+        -0.010493815274387093
+      ],
+      [
+        "hooks_racks_shelves",
+        0.0075392346817275595
+      ]
+    ],
+    "matching_G_rules": [
+      {
+        "a": [
+          29
+        ],
+        "c": 7,
+        "rule_id": "0b4e1d4f2ba99f41",
+        "confidence": 0.6221701795472288
+      },
+      {
+        "a": [
+          72
+        ],
+        "c": 7,
+        "rule_id": "c6fe8866d0c054ce",
+        "confidence": 0.5925700365408039
+      },
+      {
+        "a": [
+          29
+        ],
+        "c": 28,
+        "rule_id": "a8674a1a5f8693d2",
+        "confidence": 0.5768930523028883
+      },
+      {
+        "a": [
+          72
+        ],
+        "c": 28,
+        "rule_id": "ffa0244b20d2c9aa",
+        "confidence": 0.5706455542021924
+      },
+      {
+        "a": [
+          36
+        ],
+        "c": 68,
+        "rule_id": "e2b787d19b9c758a",
+        "confidence": 0.44969818913480886
+      },
+      {
+        "a": [
+          29
+        ],
+        "c": 68,
+        "rule_id": "7d022a007c06e3dc",
+        "confidence": 0.42935206869633097
+      },
+      {
+        "a": [
+          72
+        ],
+        "c": 68,
+        "rule_id": "63746ccf762baff4",
+        "confidence": 0.42509135200974424
+      },
+      {
+        "a": [
+          6
+        ],
+        "c": 68,
+        "rule_id": "1db855934b389369",
+        "confidence": 0.42424242424242425
+      },
+      {
+        "a": [
+          72
+        ],
+        "c": 4,
+        "rule_id": "af6f67303e959266",
+        "confidence": 0.4177831912302071
+      },
+      {
+        "a": [
+          29
+        ],
+        "c": 4,
+        "rule_id": "fab591b245e1b9ba",
+        "confidence": 0.405152224824356
+      }
+    ],
+    "recommendations": {
+      "Rules-G120": [
+        "candle_holder_lantern",
+        "hanging_ornaments",
+        "trinket_jewellery_box",
+        "bunting_garland",
+        "jumbo_shopper_bag"
+      ],
+      "Item-KNN": [
+        "candle_holder_lantern",
+        "hanging_ornaments",
+        "trinket_jewellery_box",
+        "mugs_cups",
+        "kitchen_tools"
+      ],
+      "EASE": [
+        "candle_holder_lantern",
+        "furniture_knobs",
+        "mugs_cups",
+        "doormats",
+        "kitchen_tools"
+      ]
+    }
+  },
+  {
+    "basket_id": "555259",
+    "winner": "Rules-G120",
+    "loser": "EASE",
+    "target": "hanging_ornaments",
+    "visible": [
+      "party_bags_supplies"
+    ],
+    "ease_target_contributions": [
+      [
+        "party_bags_supplies",
+        0.010884868291833064
+      ]
+    ],
+    "matching_G_rules": [],
+    "recommendations": {
+      "Rules-G120": [
+        "candle_holder_lantern",
+        "hanging_ornaments",
+        "trinket_jewellery_box",
+        "bunting_garland",
+        "kitchen_storage"
+      ],
+      "Item-KNN": [
+        "pens_pencils_art",
+        "gift_wrap_tags",
+        "party_tableware",
+        "sewing_craft",
+        "outdoor_active_toys"
+      ],
+      "EASE": [
+        "gift_wrap_tags",
+        "party_tableware",
+        "pens_pencils_art",
+        "outdoor_active_toys",
+        "bunting_garland"
+      ]
+    }
+  },
+  {
+    "basket_id": "555276",
+    "winner": "Rules-G120",
+    "loser": "EASE",
+    "target": "doormats",
+    "visible": [
+      "artificial_flowers",
+      "baking_tools",
+      "bath_beauty",
+      "bunting_garland",
+      "cake_cases",
+      "cake_stand",
+      "candle_holder_lantern",
+      "chalkboards_memo_boards",
+      "clothing_slippers",
+      "coasters_placemats",
+      "cushions_textiles",
+      "decorative_candles",
+      "dinner_taper_pillar_candles",
+      "door_hangers_signs",
+      "doorstops_paperweights",
+      "egg_cups",
+      "fashion_handbags",
+      "furniture_knobs",
+      "garden_outdoor",
+      "gift_boxes",
+      "greeting_cards",
+      "hanging_ornaments",
+      "hooks_racks_shelves",
+      "household_laundry_storage",
+      "jewellery",
+      "jumbo_shopper_bag",
+      "keyrings_tags",
+      "kitchen_storage",
+      "kitchen_tools",
+      "lights_lamps",
+      "mugs_cups",
+      "notebooks_journals",
+      "outdoor_active_toys",
+      "party_bags_supplies",
+      "party_tableware",
+      "pens_pencils_art",
+      "photo_frame_album",
+      "plates",
+      "scented_candles",
+      "sewing_craft",
+      "storage_baskets_decor",
+      "tabletop_decorations",
+      "tealight_candles",
+      "teapot_tea_set",
+      "travel_bags_luggage",
+      "trinket_jewellery_box",
+      "umbrella_rainwear",
+      "wall_art",
+      "wall_signs",
+      "word_blocks_letters"
+    ],
+    "ease_target_contributions": [
+      [
+        "umbrella_rainwear",
+        0.0845372154545678
+      ],
+      [
+        "doorstops_paperweights",
+        0.0841016185520771
+      ],
+      [
+        "wall_signs",
+        0.07727003296426206
+      ],
+      [
+        "word_blocks_letters",
+        0.07504915951482144
+      ],
+      [
+        "furniture_knobs",
+        0.05840777042069088
+      ],
+      [
+        "candle_holder_lantern",
+        0.05604674671450893
+      ],
+      [
+        "cake_stand",
+        0.05590671853599588
+      ],
+      [
+        "scented_candles",
+        0.051815643820041925
+      ],
+      [
+        "household_laundry_storage",
+        0.049936888050023484
+      ],
+      [
+        "gift_boxes",
+        -0.04478599243798677
+      ],
+      [
+        "jumbo_shopper_bag",
+        0.042321346930832254
+      ],
+      [
+        "cushions_textiles",
+        0.04075567999529762
+      ],
+      [
+        "mugs_cups",
+        0.03426952340606237
+      ],
+      [
+        "storage_baskets_decor",
+        0.03317357072483018
+      ],
+      [
+        "tabletop_decorations",
+        -0.032905796828807746
+      ],
+      [
+        "notebooks_journals",
+        -0.030023633304140655
+      ],
+      [
+        "kitchen_tools",
+        0.029498370984986425
+      ],
+      [
+        "bunting_garland",
+        0.028962326691096718
+      ],
+      [
+        "jewellery",
+        -0.02887933055341683
+      ],
+      [
+        "clothing_slippers",
+        -0.028653377995036335
+      ],
+      [
+        "hanging_ornaments",
+        0.02626544790712063
+      ],
+      [
+        "trinket_jewellery_box",
+        0.02625422712268387
+      ],
+      [
+        "door_hangers_signs",
+        -0.02599314309796717
+      ],
+      [
+        "photo_frame_album",
+        0.023527314767647856
+      ],
+      [
+        "hooks_racks_shelves",
+        0.022900569927206207
+      ],
+      [
+        "party_tableware",
+        0.021490828835271862
+      ],
+      [
+        "decorative_candles",
+        -0.019132741400986707
+      ],
+      [
+        "keyrings_tags",
+        -0.018895752305760963
+      ],
+      [
+        "bath_beauty",
+        -0.018632277763246295
+      ],
+      [
+        "kitchen_storage",
+        0.01859705224426582
+      ],
+      [
+        "dinner_taper_pillar_candles",
+        -0.01680448015510238
+      ],
+      [
+        "teapot_tea_set",
+        0.016278414379210505
+      ],
+      [
+        "baking_tools",
+        -0.015746620526943995
+      ],
+      [
+        "fashion_handbags",
+        -0.014688318862258874
+      ],
+      [
+        "travel_bags_luggage",
+        -0.01123180813899789
+      ],
+      [
+        "cake_cases",
+        0.010742028953974947
+      ],
+      [
+        "outdoor_active_toys",
+        0.01052667653643193
+      ],
+      [
+        "artificial_flowers",
+        -0.010338982328344473
+      ],
+      [
+        "coasters_placemats",
+        0.009748353136150086
+      ],
+      [
+        "party_bags_supplies",
+        -0.009674300307063134
+      ],
+      [
+        "tealight_candles",
+        -0.009541975267383618
+      ],
+      [
+        "greeting_cards",
+        0.00872645609837254
+      ],
+      [
+        "sewing_craft",
+        -0.007720447421083272
+      ],
+      [
+        "plates",
+        0.00741283949873325
+      ],
+      [
+        "chalkboards_memo_boards",
+        -0.006635589002108356
+      ],
+      [
+        "garden_outdoor",
+        0.0062379449725873636
+      ],
+      [
+        "lights_lamps",
+        0.005536105694149339
+      ],
+      [
+        "pens_pencils_art",
+        -0.005274807226371667
+      ],
+      [
+        "wall_art",
+        -0.004045253835795322
+      ],
+      [
+        "egg_cups",
+        -0.002003440549011797
+      ]
+    ],
+    "matching_G_rules": [
+      {
+        "a": [
+          25
+        ],
+        "c": 24,
+        "rule_id": "a5c3a5df363611de",
+        "confidence": 0.5236768802228412
+      },
+      {
+        "a": [
+          58
+        ],
+        "c": 24,
+        "rule_id": "8b17c802424c2d70",
+        "confidence": 0.46239717978848416
+      },
+      {
+        "a": [
+          49
+        ],
+        "c": 24,
+        "rule_id": "916b2bbe91967c6e",
+        "confidence": 0.4260686755430974
+      },
+      {
+        "a": [
+          5
+        ],
+        "c": 24,
+        "rule_id": "d9dfe41b35c086eb",
+        "confidence": 0.42105263157894735
+      },
+      {
+        "a": [
+          62
+        ],
+        "c": 24,
+        "rule_id": "197582d30977d189",
+        "confidence": 0.4099526066350711
+      }
+    ],
+    "recommendations": {
+      "Rules-G120": [
+        "gift_wrap_tags",
+        "doormats",
+        "kitchen_textiles",
+        "bowls",
+        "hot_water_bottle"
+      ],
+      "Item-KNN": [
+        "kitchen_textiles",
+        "gift_wrap_tags",
+        "bowls",
+        "tissues_plasters",
+        "lunch_bag"
+      ],
+      "EASE": [
+        "bowls",
+        "kitchen_textiles",
+        "gift_wrap_tags",
+        "lunch_bag",
+        "tissues_plasters"
+      ]
+    }
+  },
+  {
+    "basket_id": "555162",
+    "winner": "Item-KNN",
+    "loser": "Rules-G120",
+    "target": "tissues_plasters",
+    "visible": [
+      "candle_holder_lantern",
+      "chalkboards_memo_boards",
+      "clothing_slippers",
+      "furniture_knobs",
+      "garden_outdoor",
+      "gift_boxes",
+      "gift_wrap_tags",
+      "hanging_ornaments",
+      "jumbo_shopper_bag",
+      "kitchen_storage",
+      "kitchen_textiles",
+      "lunch_bag",
+      "outdoor_active_toys",
+      "party_tableware",
+      "pens_pencils_art",
+      "sewing_craft"
+    ],
+    "ease_target_contributions": [
+      [
+        "pens_pencils_art",
+        0.09765071654265854
+      ],
+      [
+        "sewing_craft",
+        0.044431668606701086
+      ],
+      [
+        "outdoor_active_toys",
+        0.03982248391390244
+      ],
+      [
+        "gift_wrap_tags",
+        0.034005400281617144
+      ],
+      [
+        "jumbo_shopper_bag",
+        0.03214022958621658
+      ],
+      [
+        "kitchen_storage",
+        0.03158229196441161
+      ],
+      [
+        "lunch_bag",
+        0.027471635721740568
+      ],
+      [
+        "gift_boxes",
+        0.022021503872982056
+      ],
+      [
+        "hanging_ornaments",
+        0.020623866446387654
+      ],
+      [
+        "party_tableware",
+        0.013908975118658504
+      ],
+      [
+        "clothing_slippers",
+        0.012876261045082082
+      ],
+      [
+        "garden_outdoor",
+        0.012151320591942247
+      ],
+      [
+        "chalkboards_memo_boards",
+        0.011788633495422331
+      ],
+      [
+        "candle_holder_lantern",
+        -0.011765869894120443
+      ],
+      [
+        "furniture_knobs",
+        -0.0033509748286116034
+      ],
+      [
+        "kitchen_textiles",
+        0.0009971097504473125
+      ]
+    ],
+    "matching_G_rules": [
+      {
+        "a": [
+          58
+        ],
+        "c": 68,
+        "rule_id": "1c065a87e6e4aa95",
+        "confidence": 0.5258519388954171
+      },
+      {
+        "a": [
+          49
+        ],
+        "c": 4,
+        "rule_id": "382af80a3235471a",
+        "confidence": 0.5171688857743518
+      },
+      {
+        "a": [
+          50
+        ],
+        "c": 68,
+        "rule_id": "9d6063a29747a594",
+        "confidence": 0.46854791299235743
+      },
+      {
+        "a": [
+          49
+        ],
+        "c": 68,
+        "rule_id": "ce3944b275356912",
+        "confidence": 0.46320953048353186
+      },
+      {
+        "a": [
+          24
+        ],
+        "c": 4,
+        "rule_id": "2069ccee9290c545",
+        "confidence": 0.4603794642857143
+      },
+      {
+        "a": [
+          37
+        ],
+        "c": 68,
+        "rule_id": "497bb1d5abd86111",
+        "confidence": 0.46008708272859217
+      },
+      {
+        "a": [
+          24
+        ],
+        "c": 68,
+        "rule_id": "046e00754360504c",
+        "confidence": 0.45814732142857145
+      },
+      {
+        "a": [
+          58
+        ],
+        "c": 4,
+        "rule_id": "f6330a6ebdb04788",
+        "confidence": 0.4518213866039953
+      },
+      {
+        "a": [
+          36
+        ],
+        "c": 68,
+        "rule_id": "e2b787d19b9c758a",
+        "confidence": 0.44969818913480886
+      },
+      {
+        "a": [
+          47
+        ],
+        "c": 68,
+        "rule_id": "6c015ec24d690e00",
+        "confidence": 0.4359183673469388
+      },
+      {
+        "a": [
+          40
+        ],
+        "c": 68,
+        "rule_id": "6ae11842d1a15fc7",
+        "confidence": 0.4268808114961961
+      },
+      {
+        "a": [
+          34
+        ],
+        "c": 68,
+        "rule_id": "0aa0278756b34833",
+        "confidence": 0.42670025188916877
+      },
+      {
+        "a": [
+          8
+        ],
+        "c": 68,
+        "rule_id": "89de8640677a7165",
+        "confidence": 0.42604501607717044
+      },
+      {
+        "a": [
+          40
+        ],
+        "c": 31,
+        "rule_id": "03f82716cc7a6e44",
+        "confidence": 0.4251901944209637
+      },
+      {
+        "a": [
+          8
+        ],
+        "c": 4,
+        "rule_id": "e9e82e4237119be1",
+        "confidence": 0.42443729903536975
+      },
+      {
+        "a": [
+          37
+        ],
+        "c": 4,
+        "rule_id": "3ffa162778cb84c3",
+        "confidence": 0.41872278664731494
+      },
+      {
+        "a": [
+          50
+        ],
+        "c": 4,
+        "rule_id": "b6c1c2dfbd0bdcdf",
+        "confidence": 0.41681363903586127
+      },
+      {
+        "a": [
+          37
+        ],
+        "c": 45,
+        "rule_id": "25fc665c60229550",
+        "confidence": 0.409288824383164
+      }
+    ],
+    "recommendations": {
+      "Rules-G120": [
+        "trinket_jewellery_box",
+        "bunting_garland",
+        "household_laundry_storage",
+        "mugs_cups",
+        "cake_stand"
+      ],
+      "Item-KNN": [
+        "bunting_garland",
+        "trinket_jewellery_box",
+        "mugs_cups",
+        "tissues_plasters",
+        "kitchen_tools"
+      ],
+      "EASE": [
+        "bunting_garland",
+        "cake_cases",
+        "household_laundry_storage",
+        "games_puzzles",
+        "trinket_jewellery_box"
+      ]
+    }
+  },
+  {
+    "basket_id": "555199",
+    "winner": "Item-KNN",
+    "loser": "Rules-G120",
+    "target": "wall_signs",
+    "visible": [
+      "bath_beauty",
+      "bowls",
+      "bunting_garland",
+      "candle_holder_lantern",
+      "fashion_handbags",
+      "garden_outdoor",
+      "hanging_ornaments",
+      "keyrings_tags",
+      "kitchen_storage",
+      "kitchen_textiles",
+      "kitchen_tools",
+      "lunch_bag",
+      "party_tableware",
+      "pens_pencils_art",
+      "pet_items",
+      "plates",
+      "purse_wallet",
+      "storage_baskets_decor",
+      "tealight_candles",
+      "word_blocks_letters"
+    ],
+    "ease_target_contributions": [
+      [
+        "keyrings_tags",
+        0.08501586683330882
+      ],
+      [
+        "word_blocks_letters",
+        0.0765382641656837
+      ],
+      [
+        "hanging_ornaments",
+        0.060553889527285854
+      ],
+      [
+        "candle_holder_lantern",
+        0.056099906030602185
+      ],
+      [
+        "tealight_candles",
+        0.05516373426311806
+      ],
+      [
+        "bath_beauty",
+        0.05440134672447804
+      ],
+      [
+        "bunting_garland",
+        0.03620854791983927
+      ],
+      [
+        "purse_wallet",
+        -0.035008953631659116
+      ],
+      [
+        "kitchen_storage",
+        0.0320865684997713
+      ],
+      [
+        "party_tableware",
+        0.02658801101700298
+      ],
+      [
+        "storage_baskets_decor",
+        -0.02625625111285762
+      ],
+      [
+        "lunch_bag",
+        0.023815187719911764
+      ],
+      [
+        "bowls",
+        0.02329344911754833
+      ],
+      [
+        "plates",
+        0.023099808948550748
+      ],
+      [
+        "garden_outdoor",
+        0.021233614504080057
+      ],
+      [
+        "kitchen_tools",
+        0.014663110301481687
+      ],
+      [
+        "pens_pencils_art",
+        0.007663882226989556
+      ],
+      [
+        "kitchen_textiles",
+        0.006537705332585929
+      ],
+      [
+        "pet_items",
+        -0.004163056709039724
+      ],
+      [
+        "fashion_handbags",
+        -0.0023172842941191376
+      ]
+    ],
+    "matching_G_rules": [
+      {
+        "a": [
+          40
+        ],
+        "c": 34,
+        "rule_id": "80892e0c56311da3",
+        "confidence": 0.5807269653423499
+      },
+      {
+        "a": [
+          19
+        ],
+        "c": 34,
+        "rule_id": "e95d3ae2d73813d6",
+        "confidence": 0.5461139896373057
+      },
+      {
+        "a": [
+          19
+        ],
+        "c": 68,
+        "rule_id": "5da5a0f4e1aa9f36",
+        "confidence": 0.5326424870466321
+      },
+      {
+        "a": [
+          3
+        ],
+        "c": 68,
+        "rule_id": "50f72c1235c05d38",
+        "confidence": 0.48484848484848486
+      },
+      {
+        "a": [
+          50
+        ],
+        "c": 68,
+        "rule_id": "9d6063a29747a594",
+        "confidence": 0.46854791299235743
+      },
+      {
+        "a": [
+          3
+        ],
+        "c": 45,
+        "rule_id": "7ac3a124917a3661",
+        "confidence": 0.4663710273466371
+      },
+      {
+        "a": [
+          49
+        ],
+        "c": 68,
+        "rule_id": "ce3944b275356912",
+        "confidence": 0.46320953048353186
+      },
+      {
+        "a": [
+          37
+        ],
+        "c": 68,
+        "rule_id": "497bb1d5abd86111",
+        "confidence": 0.46008708272859217
+      },
+      {
+        "a": [
+          38
+        ],
+        "c": 68,
+        "rule_id": "74aae3584cfbae48",
+        "confidence": 0.4565718677940046
+      },
+      {
+        "a": [
+          36
+        ],
+        "c": 68,
+        "rule_id": "e2b787d19b9c758a",
+        "confidence": 0.44969818913480886
+      },
+      {
+        "a": [
+          50
+        ],
+        "c": 58,
+        "rule_id": "7b3808f0e4a10887",
+        "confidence": 0.4450323339212228
+      },
+      {
+        "a": [
+          37
+        ],
+        "c": 34,
+        "rule_id": "4117681d07d35fc1",
+        "confidence": 0.4448476052249637
+      },
+      {
+        "a": [
+          61
+        ],
+        "c": 68,
+        "rule_id": "2ac1ff46cb3c785b",
+        "confidence": 0.4420529801324503
+      },
+      {
+        "a": [
+          40
+        ],
+        "c": 68,
+        "rule_id": "6ae11842d1a15fc7",
+        "confidence": 0.4268808114961961
+      },
+      {
+        "a": [
+          49
+        ],
+        "c": 24,
+        "rule_id": "916b2bbe91967c6e",
+        "confidence": 0.4260686755430974
+      },
+      {
+        "a": [
+          40
+        ],
+        "c": 31,
+        "rule_id": "03f82716cc7a6e44",
+        "confidence": 0.4251901944209637
+      },
+      {
+        "a": [
+          38
+        ],
+        "c": 45,
+        "rule_id": "587a7137543c3822",
+        "confidence": 0.42044581091468103
+      },
+      {
+        "a": [
+          61
+        ],
+        "c": 34,
+        "rule_id": "f864c736bf9654c7",
+        "confidence": 0.4197019867549669
+      },
+      {
+        "a": [
+          4
+        ],
+        "c": 68,
+        "rule_id": "2b1d951e4073d92e",
+        "confidence": 0.40934065934065933
+      },
+      {
+        "a": [
+          37
+        ],
+        "c": 45,
+        "rule_id": "25fc665c60229550",
+        "confidence": 0.409288824383164
+      },
+      {
+        "a": [
+          38
+        ],
+        "c": 34,
+        "rule_id": "0385c37de3191d93",
+        "confidence": 0.4035357417371253
+      }
+    ],
+    "recommendations": {
+      "Rules-G120": [
+        "jumbo_shopper_bag",
+        "trinket_jewellery_box",
+        "mugs_cups",
+        "sewing_craft",
+        "gift_wrap_tags"
+      ],
+      "Item-KNN": [
+        "wall_signs",
+        "jumbo_shopper_bag",
+        "mugs_cups",
+        "trinket_jewellery_box",
+        "tissues_plasters"
+      ],
+      "EASE": [
+        "jumbo_shopper_bag",
+        "lunch_box_cutlery",
+        "mugs_cups",
+        "wall_signs",
+        "household_laundry_storage"
+      ]
+    }
+  },
+  {
+    "basket_id": "555207",
+    "winner": "Item-KNN",
+    "loser": "Rules-G120",
+    "target": "tabletop_decorations",
+    "visible": [
+      "candle_holder_lantern",
+      "decorative_candles",
+      "doorstops_paperweights",
+      "furniture_knobs",
+      "hanging_ornaments",
+      "party_tableware",
+      "photo_frame_album",
+      "tealight_candles"
+    ],
+    "ease_target_contributions": [
+      [
+        "hanging_ornaments",
+        0.14675935064320977
+      ],
+      [
+        "tealight_candles",
+        0.054712979343189465
+      ],
+      [
+        "candle_holder_lantern",
+        0.03805801350471545
+      ],
+      [
+        "decorative_candles",
+        0.020358125409270327
+      ],
+      [
+        "doorstops_paperweights",
+        0.014025244526405575
+      ],
+      [
+        "furniture_knobs",
+        -0.013170829977879701
+      ],
+      [
+        "photo_frame_album",
+        0.007563262632620301
+      ],
+      [
+        "party_tableware",
+        -0.0031432893118486143
+      ]
+    ],
+    "matching_G_rules": [
+      {
+        "a": [
+          49
+        ],
+        "c": 4,
+        "rule_id": "382af80a3235471a",
+        "confidence": 0.5171688857743518
+      },
+      {
+        "a": [
+          49
+        ],
+        "c": 68,
+        "rule_id": "ce3944b275356912",
+        "confidence": 0.46320953048353186
+      },
+      {
+        "a": [
+          52
+        ],
+        "c": 68,
+        "rule_id": "2332afafcd632025",
+        "confidence": 0.44283276450511944
+      },
+      {
+        "a": [
+          49
+        ],
+        "c": 24,
+        "rule_id": "916b2bbe91967c6e",
+        "confidence": 0.4260686755430974
+      },
+      {
+        "a": [
+          49
+        ],
+        "c": 36,
+        "rule_id": "ec7b4ac0911ee5ff",
+        "confidence": 0.416958654519972
+      }
+    ],
+    "recommendations": {
+      "Rules-G120": [
+        "bunting_garland",
+        "trinket_jewellery_box",
+        "gift_wrap_tags",
+        "kitchen_storage",
+        "jumbo_shopper_bag"
+      ],
+      "Item-KNN": [
+        "wall_signs",
+        "trinket_jewellery_box",
+        "tabletop_decorations",
+        "chalkboards_memo_boards",
+        "word_blocks_letters"
+      ],
+      "EASE": [
+        "hooks_racks_shelves",
+        "bunting_garland",
+        "chalkboards_memo_boards",
+        "wall_signs",
+        "cake_cases"
+      ]
+    }
+  }
+]
