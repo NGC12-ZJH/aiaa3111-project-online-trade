@@ -1,0 +1,9 @@
+{
+  "systems": 604,
+  "validation_candidates": 469968,
+  "selections_recomputed": 14484,
+  "global_candidates_reproduced": 360,
+  "full_union_and_dedup_verified": true,
+  "local_maxima_verified": true,
+  "empty_group_configurations": 0
+}

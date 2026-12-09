@@ -82,3 +82,7 @@ The previous branch README is preserved in [history](docs/history/README_before_
 [Item-KNN / EASE comparison](experiments/item_knn_ease/README.md) adds a separate historical basket-completion evaluation with Validation-selected parameters, paired uncertainty, prediction-level evidence and cost measurements. It does not replace the original frozen 1123 results.
 
 [Rule-pool expansion and capacity sensitivity](experiments/item_knn_ease_capacity/README.md) adds all-qualified directional rules and Validation-selected sparse item-item budgets, explicitly distinguishing counts from expressive capacity.
+
+## Recommendation controls (historical supplement)
+
+See the [2026-12-09 summary](docs/final/RECOMMENDATION_CONTROLS_20261209.md) for expanded G/L/A1/B2 rule libraries, Item-KNN/EASE capacity controls, frozen Validation choices and full downloadable evidence. These supplements do not replace the original P5/120 headline protocol.

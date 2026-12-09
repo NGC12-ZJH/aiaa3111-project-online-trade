@@ -1,0 +1,9 @@
+{
+  "systems": 604,
+  "selections": 14484,
+  "original_global_capacity_reproduced": true,
+  "random_comparisons": 288,
+  "paired_comparisons": 144,
+  "test_orders": 9728,
+  "per_order_metric_checks": 14484
+}

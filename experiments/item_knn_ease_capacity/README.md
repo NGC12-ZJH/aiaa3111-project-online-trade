@@ -56,5 +56,4 @@ change results; frozen code was retained.
 
 This is a supplementary evaluation on an already examined historical Test period,
 not a new prospective holdout. Neither equal expressive capacity nor universal
-algorithm superiority is claimed. The original final-submission branch and PR
-remain separate.
+algorithm superiority is claimed. The original 1123 scientific outputs remain separate and unchanged; this supplement is now included in the final-submission review PR.

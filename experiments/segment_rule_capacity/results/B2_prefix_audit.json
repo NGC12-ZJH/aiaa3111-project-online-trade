@@ -1,0 +1,10 @@
+{
+  "original_P5_120_lists_checked": 3,
+  "seeds": [
+    1000,
+    1001,
+    1002
+  ],
+  "variant": "rfm",
+  "exact": true
+}

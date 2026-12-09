@@ -50,3 +50,7 @@
 
 /experiments/item_knn_ease_capacity/** -text whitespace=cr-at-eol
 /experiments/item_knn_ease_capacity/**/*.svg -whitespace
+
+# Preserve the supplemental selection/test evidence bytes.
+/experiments/segment_rule_capacity/** -text whitespace=cr-at-eol
+/experiments/segment_rule_capacity/**/*.svg -whitespace

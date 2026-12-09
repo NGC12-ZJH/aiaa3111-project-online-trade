@@ -1,0 +1,55 @@
+{
+  "tag": "recommendation-controls-20261209",
+  "archives": [
+    {
+      "name": "segment-A1-form.zip",
+      "bytes": 576081031,
+      "sha256": "fae0bc865654628b632c84c74b1f51af2bfb52ac673bb827d71b95e141dda74f",
+      "files": 700,
+      "url": "https://github.com/NGC12-ZJH/aiaa3111-project-online-trade/releases/download/recommendation-controls-20261209/segment-A1-form.zip"
+    },
+    {
+      "name": "segment-A1-rfm.zip",
+      "bytes": 617730098,
+      "sha256": "23afb894bfa7bbcd8a979fd7d2dfb158b011f589b907fadc32a3bb6041c4903a",
+      "files": 700,
+      "url": "https://github.com/NGC12-ZJH/aiaa3111-project-online-trade/releases/download/recommendation-controls-20261209/segment-A1-rfm.zip"
+    },
+    {
+      "name": "segment-A1-rfm_form.zip",
+      "bytes": 591019713,
+      "sha256": "126ce10bd8498ac7ef777d65cf48395bb3d2649dd57af0bc5d61765f5cd53edd",
+      "files": 700,
+      "url": "https://github.com/NGC12-ZJH/aiaa3111-project-online-trade/releases/download/recommendation-controls-20261209/segment-A1-rfm_form.zip"
+    },
+    {
+      "name": "segment-B2-form.zip",
+      "bytes": 511549309,
+      "sha256": "19038bdea79dc5199faa9e412ed64607e25cbe1fc599744b1a708a4364e8fbe2",
+      "files": 700,
+      "url": "https://github.com/NGC12-ZJH/aiaa3111-project-online-trade/releases/download/recommendation-controls-20261209/segment-B2-form.zip"
+    },
+    {
+      "name": "segment-B2-rfm.zip",
+      "bytes": 596789135,
+      "sha256": "7995806509f033137b54bb53ebac495b8c7bae983cb9a5e039adf130859ba00d",
+      "files": 700,
+      "url": "https://github.com/NGC12-ZJH/aiaa3111-project-online-trade/releases/download/recommendation-controls-20261209/segment-B2-rfm.zip"
+    },
+    {
+      "name": "segment-B2-rfm_form.zip",
+      "bytes": 551457431,
+      "sha256": "c1220d1830180d2d14986e55a8fa0b0e1e6eb428f405d570418e1d7d4c26f1a4",
+      "files": 700,
+      "url": "https://github.com/NGC12-ZJH/aiaa3111-project-online-trade/releases/download/recommendation-controls-20261209/segment-B2-rfm_form.zip"
+    },
+    {
+      "name": "segment-common.zip",
+      "bytes": 57131440,
+      "sha256": "aabdacf0e2caf085e96d1f064dd166fe32816a1b54d80b3b58897c3d659dc531",
+      "files": 71,
+      "url": "https://github.com/NGC12-ZJH/aiaa3111-project-online-trade/releases/download/recommendation-controls-20261209/segment-common.zip"
+    }
+  ],
+  "files": 4271
+}
