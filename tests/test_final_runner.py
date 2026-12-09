@@ -26,3 +26,16 @@ class FinalRunnerSafety(unittest.TestCase):
         with self.assertRaisesRegex(SystemExit, 'outside the source checkout'):
             runner.stage(directory, full=False)
         self.assertFalse(directory.exists())
+
+
+class NumericalEnvironment(unittest.TestCase):
+    def test_kmeans_with_wheel_threadpool(self):
+        import numpy as np
+        from sklearn.cluster import KMeans
+        from threadpoolctl import threadpool_limits
+        values = np.array([[0., 0.], [0., .1], [10., 10.], [10., 10.1]])
+        with threadpool_limits(limits=1):
+            labels = KMeans(n_clusters=2, n_init=5, random_state=3111).fit_predict(values)
+        self.assertEqual(labels[0], labels[1])
+        self.assertEqual(labels[2], labels[3])
+        self.assertNotEqual(labels[0], labels[2])
