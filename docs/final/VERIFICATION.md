@@ -7,7 +7,7 @@ protocol and result bytes were preserved.
 
 | Check | Observed result |
 | --- | --- |
-| Existing regression tests plus new workspace-safety tests | **25 passed** |
+| Existing regression tests plus new workspace-safety tests | **26 passed** |
 | Frozen taxonomy verification | **14 hashes, 4,724 unique labels**; hierarchy valid |
 | Full original-workbook processing | **1,067,371 rows**, 2,684 Profile customers; completed |
 | Rebuilt A snapshot comparison | Decompressed `baskets`, `orders`, `clean_transactions`, `baskets_long` bytes **identical** to the published snapshot |
@@ -32,6 +32,15 @@ speed guarantees. The raw reconstruction compares decompressed bytes because gzi
 headers can include run-dependent metadata. Source data content was not adjusted
 to make the comparison pass.
 
+## Independent clean-install check
+
+A second full main reproduction used a **new virtual environment installed from
+`requirements-final.txt` and a clean Git worktree**. Installation completed,
+`pip check` found no broken requirements, all 26 tests passed, and all 16 full-main
+tables again matched. See [clean environment evidence](clean_environment_check.json)
+for installed versions, source commit and elapsed time. This repeats the main
+experiment; it does not increase the count of distinct scientific tables.
+
 ## Fixes discovered during clean staging
 
 1. Windows Git converted several frozen taxonomy CSVs to CRLF. Added explicit
@@ -42,6 +51,11 @@ to make the comparison pass.
 3. Historical 1123 runners assume sibling `repository`, `1122`, `1123` directories.
    The wrapper builds this layout in a new workspace and restores saved dependency
    bytes instead of weakening the original code/input hash checks.
+
+4. The historical Conda environment used dependencies that did not transfer directly
+   to a pip-installed Windows environment. Pinned `kiwisolver` to a version with a
+   Python 3.12 Windows wheel, and upgraded `threadpoolctl` for current OpenBLAS
+   wheels. A KMeans/thread-pool startup regression check now covers this failure.
 
 ## Limits of this verification
 

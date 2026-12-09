@@ -20,7 +20,7 @@ python -X utf8 scripts/run_taxonomy.py validate
 
 Do not install `requirements-validation.txt` or `experiments/1122/requirements.txt`
 on top of this environment: those files record historical environments. The final
-requirements list records the environment tested for this submission integration.
+requirements list records the clean virtual environment tested for this submission integration.
 Original C development scripts have additional dependencies such as `mlxtend` and
 `psutil`; they are not part of the canonical final runner.
 
