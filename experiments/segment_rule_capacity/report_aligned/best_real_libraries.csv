@@ -1,0 +1,8 @@
+config,representation,actual_units,all_qualified,mode,strategy,hit_at_5,ndcg_at_5,combinations,pool_size,grid_order,cap,control,variant,seed,system,validation_hit_at_5,validation_ndcg_at_5,hit_orders
+P1,direction,63717,True,local_max,sum_excess,0.3291529605263157,0.2239211025375006,24532,63717,176,unrestricted,GL,form,,GL__form__none,0.3137612107623318,0.2109246081857551,3202
+P1,direction,63717,True,global_rescore,sum_excess,0.3289473684210526,0.2258364528099896,24532,63717,179,unrestricted,GL,form,,GL__form__none,0.3140414798206278,0.2146535073231926,3200
+P1,direction,47948,True,global_rescore,sum_excess,0.3298725328947368,0.2265411654063545,18394,47948,86,unrestricted,GL,G,,GL__G__none,0.3141816143497757,0.2138897046698397,3209
+P1,direction,20000,False,local_max,sum_excess,0.3200041118421052,0.2192773133160586,7559,55164,170,unrestricted,GL,rfm,,GL__rfm__none,0.3028307174887892,0.2045749971724209,3113
+P1,direction,55164,True,global_rescore,sum_excess,0.3314144736842105,0.2277642140192013,20671,55164,179,unrestricted,GL,rfm,,GL__rfm__none,0.3164237668161435,0.2153164285209277,3224
+P1,direction,20000,False,local_max,sum_excess,0.3233963815789473,0.2233086509191762,7514,59965,170,unrestricted,GL,rfm_form,,GL__rfm_form__none,0.3102578475336323,0.2094954120903162,3146
+P1,direction,59965,True,global_rescore,sum_excess,0.3326480263157895,0.2277094551086131,22403,59965,179,unrestricted,GL,rfm_form,,GL__rfm_form__none,0.3164237668161435,0.2153284833142071,3236

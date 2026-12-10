@@ -1,3 +1,5 @@
+> 当前论文展示口径与 R1/R2 图表见 [统一总结](../../docs/final/RECOMMENDATION_CONTROLS_20261209.md)。冻结实验的历史 A1/B2 字段、源码和哈希保持不变。
+
 # 扩展真实分群与随机分组的推荐规则库
 
 本补充实验将 Global、RFM、RFM+Purchase、Purchase 及对应 A1/B2 随机控制接入相同的 Validation 选择流程。

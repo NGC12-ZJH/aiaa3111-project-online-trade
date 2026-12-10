@@ -1,3 +1,5 @@
+> 当前论文展示口径与 R1/R2 图表见 [统一总结](../../docs/final/RECOMMENDATION_CONTROLS_20261209.md)。冻结实验的历史 A1/B2 字段、源码和哈希保持不变。
+
 > Follow-up: [expanded rules and sparse capacity comparison](../item_knn_ease_capacity/README.md) revises the broad Item-KNN conclusion: unrestricted tuned rules match Item-KNN; EASE remains ahead. The original results below retain their original budget scope.
 
 # Item-KNN / EASE recommendation supplement

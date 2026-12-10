@@ -85,4 +85,4 @@ The previous branch README is preserved in [history](docs/history/README_before_
 
 ## Recommendation controls (historical supplement)
 
-See the [2026-12-09 summary](docs/final/RECOMMENDATION_CONTROLS_20261209.md) for expanded G/L/A1/B2 rule libraries, Item-KNN/EASE capacity controls, frozen Validation choices and full downloadable evidence. These supplements do not replace the original P5/120 headline protocol.
+See the [2026-12-09 summary](docs/final/RECOMMENDATION_CONTROLS_20261209.md) for expanded G/L/R1/R2 rule libraries, Item-KNN/EASE capacity controls, frozen Validation choices and full downloadable evidence. These supplements do not replace the original P5/120 headline protocol.

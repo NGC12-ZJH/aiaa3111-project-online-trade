@@ -1,3 +1,5 @@
+> 当前论文展示口径与 R1/R2 图表见 [统一总结](../../docs/final/RECOMMENDATION_CONTROLS_20261209.md)。冻结实验的历史 A1/B2 字段、源码和哈希保持不变。
+
 # Expanded rule pools and sparse item-item capacity comparison
 
 [中文完整报告](results/REPORT_CN.md) · [Capacity curves](results/capacity_curves.png) ·
