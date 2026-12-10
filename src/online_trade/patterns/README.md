@@ -1,9 +1,7 @@
-# C 模式挖掘与解释
+# Pattern mining: implemented entry points
 
-负责人：Anqi ZHAO（azhao258@connect.hkust-gz.edu.cn）
+C's FP-Growth, Apriori benchmark, taxonomy and specificity source is preserved under [experiments/c_pattern](../../../experiments/c_pattern/README.md).
 
-全局、局部与随机组规则挖掘，共同候选池，同规则预算筛选，冗余处理，成功与失败案例；整合海报。
+The final bounded category counting, ranking and combination-deduplicated libraries are implemented in [discovery_residual_refill](../../../experiments/discovery_residual_refill/run.py), [shared_full_store](../../../experiments/shared_full_store/run.py), and [1123](../../../experiments/1123/run.py). Their versioned locations are retained because historical freeze manifests cover their bytes.
 
-交付：规则表、支持度计数、预算配置、案例图、Poster.pdf。
-
-状态：待实现。字段见 [数据接口](../../../docs/data_contract.md)。
+Use [scripts/reproduce_final.py](../../../scripts/reproduce_final.py) to run the submitted workflow. This namespace is not a separate unfinished implementation.

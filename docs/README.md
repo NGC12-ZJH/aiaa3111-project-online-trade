@@ -1,3 +1,5 @@
+> Final submission: use the [canonical 1123 reproduction guide](final/REPRODUCE.md). Earlier instructions below retain their historical scope.
+
 # 项目文档
 
 - [四人分工在线版](team_assignment.md)
@@ -17,3 +19,7 @@
 - [完整研究工作流](taxonomy_workflow.md)
 - [交接给 C](taxonomy_v1_handoff_C.md)
 - [模块架构与路径迁移](../src/online_trade/taxonomy/README.md)
+
+## D 评价
+
+[D 交付入口](evaluation/README.md)汇总 Validation、Test、冻结协议及复现方法。

@@ -1,0 +1,131 @@
+{
+  "mode": "full",
+  "all_tables_match": true,
+  "rtol": 1e-10,
+  "atol": 1e-12,
+  "tables": [
+    {
+      "table": "results/test/systems.csv",
+      "rows": 304,
+      "columns": 45,
+      "match": true
+    },
+    {
+      "table": "results/test/GL_quality.csv",
+      "rows": 480,
+      "columns": 39,
+      "match": true
+    },
+    {
+      "table": "results/test/coverage_comparisons.csv",
+      "rows": 18,
+      "columns": 12,
+      "match": true
+    },
+    {
+      "table": "results/test/recommendation.csv",
+      "rows": 1220,
+      "columns": 18,
+      "match": true
+    },
+    {
+      "table": "results/test/recommendation_comparisons.csv",
+      "rows": 24,
+      "columns": 12,
+      "match": true
+    },
+    {
+      "table": "results/test/paired_intervals.csv",
+      "rows": 28,
+      "columns": 4,
+      "match": true
+    },
+    {
+      "table": "results/profile_clusters.csv",
+      "rows": 9,
+      "columns": 13,
+      "match": true
+    },
+    {
+      "table": "results/discovery_paths.csv.gz",
+      "rows": 456000,
+      "columns": 13,
+      "match": true
+    },
+    {
+      "table": "results/discovery_capacities.csv",
+      "rows": 1520,
+      "columns": 5,
+      "match": true
+    },
+    {
+      "table": "results/discovery_popularity.csv",
+      "rows": 76,
+      "columns": 2,
+      "match": true
+    },
+    {
+      "table": "results/validation_systems.csv",
+      "rows": 45600,
+      "columns": 45,
+      "match": true
+    },
+    {
+      "table": "results/validation_ranking.csv",
+      "rows": 600,
+      "columns": 6,
+      "match": true
+    },
+    {
+      "table": "results/validation_A1.csv",
+      "rows": 3150,
+      "columns": 12,
+      "match": true
+    },
+    {
+      "table": "results/validation_GL_quality.csv",
+      "rows": 2447,
+      "columns": 39,
+      "match": true
+    },
+    {
+      "table": "results/validation_recommendation.csv",
+      "rows": 1220,
+      "columns": 18,
+      "match": true
+    },
+    {
+      "table": "results/frozen_rule_lists.csv",
+      "rows": 36480,
+      "columns": 13,
+      "match": true
+    }
+  ],
+  "note": "Timestamps and machine paths are not compared; original runner validates input hashes.",
+  "source_commit": "c8b5aa1082e1a7cb92cf9c4bc68fa22525e09ea2",
+  "seconds": 156.23,
+  "environment": "New venv installed from requirements-final.txt; clean worktree checkout",
+  "unit_tests_passed": 26,
+  "pip_check": "No broken requirements found",
+  "installed_versions": [
+    "contourpy==1.2.0",
+    "cycler==0.11.0",
+    "et-xmlfile==1.1.0",
+    "fonttools==4.51.0",
+    "joblib==1.4.2",
+    "kiwisolver==1.5.1",
+    "matplotlib==3.11.1",
+    "numpy==1.26.4",
+    "openpyxl==3.1.5",
+    "packaging==26.3",
+    "pandas==3.0.5",
+    "pillow==10.3.0",
+    "pyparsing==3.0.9",
+    "python-dateutil==2.9.0.post0",
+    "scikit-learn==1.4.2",
+    "scipy==1.17.1",
+    "six==1.16.0",
+    "threadpoolctl==3.6.0",
+    "tzdata==2023.3"
+  ]
+}

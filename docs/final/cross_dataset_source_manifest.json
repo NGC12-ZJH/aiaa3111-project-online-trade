@@ -1,0 +1,118 @@
+{
+  "source_branch": "experiments/cross-dataset-replication",
+  "source_commit": "0f8f43b9178cbb46997875e4095e09b25f171976",
+  "report_section": "5.3.4 Cross-dataset Check",
+  "files": [
+    {
+      "path": "experiments/external_validation/.gitignore",
+      "bytes": 22,
+      "sha256": "13608cd37ce90fddf824823b1b51ebb417bd122d835318cd4f7afa67ef001bb1"
+    },
+    {
+      "path": "experiments/external_validation/README.md",
+      "bytes": 7248,
+      "sha256": "4b0340ef44957a300936ced3e9264011eea4a0392ce87beadbf889c352486483"
+    },
+    {
+      "path": "experiments/external_validation/dunnhumby_diagnostics.py",
+      "bytes": 8683,
+      "sha256": "babef5ee651b9605c1a574ad369a601f8ce6876be6ca1dfbd4bcfb3e8e812740"
+    },
+    {
+      "path": "experiments/external_validation/requirements.txt",
+      "bytes": 97,
+      "sha256": "571c570b216300e044fbbc593b3102ef99057316e31adcefc87bf7362769c728"
+    },
+    {
+      "path": "experiments/external_validation/results/dunnhumby_one_year/category_freeze.json",
+      "bytes": 1951973,
+      "sha256": "8282b6053d368c4c33f5050128659e05830c002b1bf436b1c5074d0768b5ebcf"
+    },
+    {
+      "path": "experiments/external_validation/results/dunnhumby_one_year/complete_journey_results.json",
+      "bytes": 127427,
+      "sha256": "abb5f3f34115029940333e90a719f8d03cf4ee7c62b143d589d17997d70919cb"
+    },
+    {
+      "path": "experiments/external_validation/results/dunnhumby_one_year/sku_cross_category_freeze.json",
+      "bytes": 1664340,
+      "sha256": "c98e305d62f0ef2549c6226b16a3df6e2864e4068a624432259ddd190390e2cf"
+    },
+    {
+      "path": "experiments/external_validation/results/dunnhumby_one_year/sku_freeze.json",
+      "bytes": 1911423,
+      "sha256": "7f4ef5a3e309ee254fe431a197ea0efffc6c64dd1cd0f87e8baab4a87a742eb6"
+    },
+    {
+      "path": "experiments/external_validation/results/dunnhumby_two_year/activity_sensitivity.json",
+      "bytes": 11776,
+      "sha256": "a4c408edf32f8f0791b39e12f44acc833b16a628de295356077b81f21a7b55a7"
+    },
+    {
+      "path": "experiments/external_validation/results/dunnhumby_two_year/activity_sensitivity_freeze.json",
+      "bytes": 1816868,
+      "sha256": "078ea7600fa8e6ccb3d8107a194a75f748dbb3502ac3e96d04b1fe51896e909a"
+    },
+    {
+      "path": "experiments/external_validation/results/dunnhumby_two_year/discovery_sku.json",
+      "bytes": 545,
+      "sha256": "5f20dadd6fdaebb08288389e273ba1244a98997b965abb8a7f10695827216411"
+    },
+    {
+      "path": "experiments/external_validation/results/dunnhumby_two_year/fixed_p5_120_freeze.json",
+      "bytes": 53237,
+      "sha256": "91d1a43f4001fcd13a2f35e2d455b832bc9135e1e84f9af7356b0b14c1d00fca"
+    },
+    {
+      "path": "experiments/external_validation/results/dunnhumby_two_year/fixed_p5_120_test.json",
+      "bytes": 1509,
+      "sha256": "ac5338d306645a83fa37ddaed2bc952ee43fd7a6b2560c4fb93dc9320db87798"
+    },
+    {
+      "path": "experiments/external_validation/results/dunnhumby_two_year/freeze.json",
+      "bytes": 10578389,
+      "sha256": "72634dd84501227059077f34cc4ba1625505a237cbf4a3bfac1fd7e7ef785605"
+    },
+    {
+      "path": "experiments/external_validation/results/dunnhumby_two_year/results.json",
+      "bytes": 241726,
+      "sha256": "b86e3dde9421b3ae4d4bacd24e2c9e9f786916066b3c683284c807a0b9752844"
+    },
+    {
+      "path": "experiments/external_validation/results/dunnhumby_two_year/structure.json",
+      "bytes": 19345,
+      "sha256": "5ca5ebf928593dbccf9d39efcced2ec5063bc3174f512e32fd2ff4e26d6a8a7e"
+    },
+    {
+      "path": "experiments/external_validation/results/ta_feng/prefix4_freeze.json",
+      "bytes": 2956483,
+      "sha256": "0734f627d2534fd58f6555dd6ecee982c23ced59fc131b71f5fb2eb9615ea51c"
+    },
+    {
+      "path": "experiments/external_validation/results/ta_feng/results.json",
+      "bytes": 438535,
+      "sha256": "20da239b802b8b3e359b478ad54168a9ca96f172ec0f4607b6abd26936b0f297"
+    },
+    {
+      "path": "experiments/external_validation/results/ta_feng/subclass_freeze.json",
+      "bytes": 272217,
+      "sha256": "666ac9e9a901e5de32f4f4538603d1b3b6ffa14f1dac08e0eff15d4c7f2d43fc"
+    },
+    {
+      "path": "experiments/external_validation/run_complete_journey.py",
+      "bytes": 15756,
+      "sha256": "a725e2c26f864c5fc818678a7bd2a9f84797a619e7e34640d943b0e509bccc6b"
+    },
+    {
+      "path": "experiments/external_validation/run_dunnhumby_two_year.py",
+      "bytes": 24678,
+      "sha256": "1cba7235c14dd46a0df80e2eeed46971bc004c2e4325c692d27650e3a1f7addf"
+    },
+    {
+      "path": "experiments/external_validation/run_ta_feng.py",
+      "bytes": 11840,
+      "sha256": "5a2ab78233870095fd435095ff21200d066790b5a78ff1222f68d7ea20c6f766"
+    }
+  ],
+  "verification_scope": "Source-byte equality, Python syntax and JSON integrity; no full external-data rerun in this integration."
+}

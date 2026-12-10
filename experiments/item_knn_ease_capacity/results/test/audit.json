@@ -1,0 +1,12 @@
+{
+  "original_models_reproduced": true,
+  "orders": 9728,
+  "frozen_unique_candidates": 31,
+  "freeze_sha256": "85d5b3c4fe160c843c94612696d49b2a88505c02d83818f989497733db99bf3f",
+  "outputs": {
+    "best_comparison.csv": "f0eed40fd31c31b18fd8cf1c777eae654ab7a31ff3478a54af31626cec269b02",
+    "capacity_metrics.csv": "96584b2bbd435af7d1f76cd0de4d41f33488b03accf9b41556e67da913a2df1a",
+    "paired_comparisons.csv": "72b3a4e208d062f07f62fb3394a2baca144d750bf18a10dc1974f16e1eed8c8e",
+    "per_order_evidence.csv.gz": "1352e6fc0194b47853498b02fdeb7a6d4cfe71775251fcbbf144f7f26f447f7d"
+  }
+}

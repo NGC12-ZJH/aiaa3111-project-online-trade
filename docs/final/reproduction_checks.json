@@ -1,0 +1,316 @@
+{
+  "date": "2026-12-09",
+  "platform": "Windows-11-10.0.22631-SP0",
+  "baseline": "1bf356f1a520c73323945067a75109cfb3afd997",
+  "scope": "Baseline plus documented integration fixes; scientific runner files unchanged.",
+  "runs": [
+    {
+      "mode": "replay",
+      "all_tables_match": true,
+      "rtol": 1e-10,
+      "atol": 1e-12,
+      "tables": [
+        {
+          "table": "results/test/systems.csv",
+          "rows": 304,
+          "columns": 45,
+          "match": true
+        },
+        {
+          "table": "results/test/GL_quality.csv",
+          "rows": 480,
+          "columns": 39,
+          "match": true
+        },
+        {
+          "table": "results/test/coverage_comparisons.csv",
+          "rows": 18,
+          "columns": 12,
+          "match": true
+        },
+        {
+          "table": "results/test/recommendation.csv",
+          "rows": 1220,
+          "columns": 18,
+          "match": true
+        },
+        {
+          "table": "results/test/recommendation_comparisons.csv",
+          "rows": 24,
+          "columns": 12,
+          "match": true
+        },
+        {
+          "table": "results/test/paired_intervals.csv",
+          "rows": 28,
+          "columns": 4,
+          "match": true
+        }
+      ],
+      "note": "Timestamps and machine paths are not compared; original runner validates input hashes.",
+      "seconds": 46.83,
+      "python": "3.12.4 | packaged by Anaconda, Inc. | (main, Jun 18 2024, 15:03:56) [MSC v.1929 64 bit (AMD64)]"
+    },
+    {
+      "mode": "full",
+      "all_tables_match": true,
+      "rtol": 1e-10,
+      "atol": 1e-12,
+      "tables": [
+        {
+          "table": "results/test/systems.csv",
+          "rows": 304,
+          "columns": 45,
+          "match": true
+        },
+        {
+          "table": "results/test/GL_quality.csv",
+          "rows": 480,
+          "columns": 39,
+          "match": true
+        },
+        {
+          "table": "results/test/coverage_comparisons.csv",
+          "rows": 18,
+          "columns": 12,
+          "match": true
+        },
+        {
+          "table": "results/test/recommendation.csv",
+          "rows": 1220,
+          "columns": 18,
+          "match": true
+        },
+        {
+          "table": "results/test/recommendation_comparisons.csv",
+          "rows": 24,
+          "columns": 12,
+          "match": true
+        },
+        {
+          "table": "results/test/paired_intervals.csv",
+          "rows": 28,
+          "columns": 4,
+          "match": true
+        },
+        {
+          "table": "results/profile_clusters.csv",
+          "rows": 9,
+          "columns": 13,
+          "match": true
+        },
+        {
+          "table": "results/discovery_paths.csv.gz",
+          "rows": 456000,
+          "columns": 13,
+          "match": true
+        },
+        {
+          "table": "results/discovery_capacities.csv",
+          "rows": 1520,
+          "columns": 5,
+          "match": true
+        },
+        {
+          "table": "results/discovery_popularity.csv",
+          "rows": 76,
+          "columns": 2,
+          "match": true
+        },
+        {
+          "table": "results/validation_systems.csv",
+          "rows": 45600,
+          "columns": 45,
+          "match": true
+        },
+        {
+          "table": "results/validation_ranking.csv",
+          "rows": 600,
+          "columns": 6,
+          "match": true
+        },
+        {
+          "table": "results/validation_A1.csv",
+          "rows": 3150,
+          "columns": 12,
+          "match": true
+        },
+        {
+          "table": "results/validation_GL_quality.csv",
+          "rows": 2447,
+          "columns": 39,
+          "match": true
+        },
+        {
+          "table": "results/validation_recommendation.csv",
+          "rows": 1220,
+          "columns": 18,
+          "match": true
+        },
+        {
+          "table": "results/frozen_rule_lists.csv",
+          "rows": 36480,
+          "columns": 13,
+          "match": true
+        }
+      ],
+      "note": "Timestamps and machine paths are not compared; original runner validates input hashes.",
+      "seconds": 317.89,
+      "python": "3.12.4 | packaged by Anaconda, Inc. | (main, Jun 18 2024, 15:03:56) [MSC v.1929 64 bit (AMD64)]"
+    },
+    {
+      "mode": "discovery-review",
+      "all_tables_match": true,
+      "rtol": 1e-10,
+      "atol": 1e-12,
+      "tables": [
+        {
+          "table": "review_followup/results/B2_strata.csv",
+          "rows": 135,
+          "columns": 4,
+          "match": true
+        },
+        {
+          "table": "review_followup/results/distinct_groups.csv",
+          "rows": 36,
+          "columns": 6,
+          "match": true
+        },
+        {
+          "table": "review_followup/results/distinct_summary.csv",
+          "rows": 72,
+          "columns": 12,
+          "match": true
+        },
+        {
+          "table": "review_followup/results/distinct_systems.csv",
+          "rows": 3612,
+          "columns": 7,
+          "match": true
+        },
+        {
+          "table": "review_followup/results/G_greedy_discovery.csv",
+          "rows": 120,
+          "columns": 2,
+          "match": true
+        },
+        {
+          "table": "review_followup/results/profile_cross_phase.csv",
+          "rows": 27,
+          "columns": 5,
+          "match": true
+        },
+        {
+          "table": "review_followup/results/stability_draws.csv",
+          "rows": 300,
+          "columns": 4,
+          "match": true
+        },
+        {
+          "table": "review_followup/results/stability_summary.csv",
+          "rows": 6,
+          "columns": 7,
+          "match": true
+        },
+        {
+          "table": "review_followup/results/validation_controls.csv",
+          "rows": 24,
+          "columns": 8,
+          "match": true
+        },
+        {
+          "table": "review_followup/results/validation_GL_quality.csv",
+          "rows": 600,
+          "columns": 39,
+          "match": true
+        },
+        {
+          "table": "review_followup/results/validation_overlap.csv",
+          "rows": 4,
+          "columns": 5,
+          "match": true
+        },
+        {
+          "table": "review_followup/results/validation_paired.csv",
+          "rows": 12,
+          "columns": 4,
+          "match": true
+        },
+        {
+          "table": "review_followup/results/validation_rosters.csv",
+          "rows": 36960,
+          "columns": 13,
+          "match": true
+        },
+        {
+          "table": "review_followup/results/validation_systems.csv",
+          "rows": 608,
+          "columns": 47,
+          "match": true
+        }
+      ],
+      "note": "Timestamps and machine paths are not compared; original runner validates input hashes.",
+      "seconds": 358.19,
+      "python": "3.12.4 | packaged by Anaconda, Inc. | (main, Jun 18 2024, 15:03:56) [MSC v.1929 64 bit (AMD64)]"
+    },
+    {
+      "mode": "supplements",
+      "all_tables_match": true,
+      "rtol": 1e-10,
+      "atol": 1e-12,
+      "tables": [
+        {
+          "table": "test_utility/results/comparisons.csv",
+          "rows": 30,
+          "columns": 16,
+          "match": true
+        },
+        {
+          "table": "review_followup/test/results/systems.csv",
+          "rows": 305,
+          "columns": 48,
+          "match": true
+        },
+        {
+          "table": "review_followup/test/results/recommendation.csv",
+          "rows": 1224,
+          "columns": 18,
+          "match": true
+        },
+        {
+          "table": "review_followup/test/results/B2_comparisons.csv",
+          "rows": 21,
+          "columns": 8,
+          "match": true
+        },
+        {
+          "table": "review_followup/test/results/greedy_paired.csv",
+          "rows": 16,
+          "columns": 11,
+          "match": true
+        },
+        {
+          "table": "review_followup/test/results/GL_quality.csv",
+          "rows": 600,
+          "columns": 39,
+          "match": true
+        },
+        {
+          "table": "review_followup/test_distinct/results/fig4_values.csv",
+          "rows": 6,
+          "columns": 7,
+          "match": true
+        },
+        {
+          "table": "review_followup/test_distinct/results/b2_draws.csv",
+          "rows": 600,
+          "columns": 5,
+          "match": true
+        }
+      ],
+      "note": "Timestamps and machine paths are not compared; original runner validates input hashes.",
+      "seconds": 319.48,
+      "python": "3.12.4 | packaged by Anaconda, Inc. | (main, Jun 18 2024, 15:03:56) [MSC v.1929 64 bit (AMD64)]"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "global_validation_candidates_exact": 360,
+  "original_combination_prefixes_exact": 465,
+  "prefix_check_scope": "completed GL/A1 systems at audit time; original 1123 Discovery order reproduced",
+  "hit_at_5_max_difference": 0.0,
+  "ndcg_at_5_max_difference": 0.0
+}

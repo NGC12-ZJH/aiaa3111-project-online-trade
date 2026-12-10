@@ -1,9 +1,9 @@
-# D 公平实验与未来评价
+# D 评价模块
 
-负责人：Chenrui XIANG（cxiang359@connect.hkust-gz.edu.cn）
+组员阅读入口见 [D 分支交付](../../../docs/evaluation/README.md)，运行命令集中在 [复现说明](../../../docs/evaluation/reproduce.md)。
 
-定义评价口径、全局与局部及随机对照、验证期配置选择、未来测试、配对区间；整合报告。
-
-交付：实验配置、预算曲线、未来评价表、区间、Report.pdf。
-
-状态：待实现。字段见 [数据接口](../../../docs/data_contract.md)。
+- `validation.py` 计算覆盖、随机对照与顾客配对区间。
+- `quality.py` 计算共同验收与回顾性可靠覆盖。
+- `hybrid.py` 负责合并规则和匹配预算。
+- `specificity.py` 衡量名单重合、群内外差异与优势保持。
+- `scripts/run_frozen_test.py` 校验冻结输入并执行正式 Test。

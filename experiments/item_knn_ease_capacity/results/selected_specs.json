@@ -1,0 +1,239 @@
+{
+  "P1_direction_47948_sum_excess": {
+    "family": "Rules",
+    "config": "P1",
+    "representation": "direction",
+    "budget": 47948,
+    "strategy": "sum_excess",
+    "all_qualified": true
+  },
+  "P3_combination_20_sum_excess": {
+    "family": "Rules",
+    "config": "P3",
+    "representation": "combination",
+    "budget": 20,
+    "strategy": "sum_excess",
+    "all_qualified": false
+  },
+  "P3_combination_50_sum_excess": {
+    "family": "Rules",
+    "config": "P3",
+    "representation": "combination",
+    "budget": 50,
+    "strategy": "sum_excess",
+    "all_qualified": false
+  },
+  "P5_combination_100_sum_excess": {
+    "family": "Rules",
+    "config": "P5",
+    "representation": "combination",
+    "budget": 100,
+    "strategy": "sum_excess",
+    "all_qualified": false
+  },
+  "P5_combination_120_sum_excess": {
+    "family": "Rules",
+    "config": "P5",
+    "representation": "combination",
+    "budget": 120,
+    "strategy": "sum_excess",
+    "all_qualified": false
+  },
+  "P5_direction_200_sum_excess": {
+    "family": "Rules",
+    "config": "P5",
+    "representation": "direction",
+    "budget": 200,
+    "strategy": "sum_excess",
+    "all_qualified": false
+  },
+  "P4_direction_300_sum_excess": {
+    "family": "Rules",
+    "config": "P4",
+    "representation": "direction",
+    "budget": 300,
+    "strategy": "sum_excess",
+    "all_qualified": false
+  },
+  "P5_combination_500_sum_excess": {
+    "family": "Rules",
+    "config": "P5",
+    "representation": "combination",
+    "budget": 500,
+    "strategy": "sum_excess",
+    "all_qualified": false
+  },
+  "P5_direction_1000_priority": {
+    "family": "Rules",
+    "config": "P5",
+    "representation": "direction",
+    "budget": 1000,
+    "strategy": "priority",
+    "all_qualified": false
+  },
+  "P5_direction_2048_priority": {
+    "family": "Rules",
+    "config": "P5",
+    "representation": "direction",
+    "budget": 2048,
+    "strategy": "priority",
+    "all_qualified": true
+  },
+  "Item-KNN_9_4000": {
+    "family": "Item-KNN",
+    "cap": 4000,
+    "params": {
+      "k": 40,
+      "shrink": 0
+    }
+  },
+  "Item-KNN_2_20": {
+    "family": "Item-KNN",
+    "cap": 20,
+    "params": {
+      "k": 5,
+      "shrink": 100
+    }
+  },
+  "Item-KNN_0_50": {
+    "family": "Item-KNN",
+    "cap": 50,
+    "params": {
+      "k": 5,
+      "shrink": 0
+    }
+  },
+  "Item-KNN_0_100": {
+    "family": "Item-KNN",
+    "cap": 100,
+    "params": {
+      "k": 5,
+      "shrink": 0
+    }
+  },
+  "Item-KNN_0_120": {
+    "family": "Item-KNN",
+    "cap": 120,
+    "params": {
+      "k": 5,
+      "shrink": 0
+    }
+  },
+  "Item-KNN_3_200": {
+    "family": "Item-KNN",
+    "cap": 200,
+    "params": {
+      "k": 10,
+      "shrink": 0
+    }
+  },
+  "Item-KNN_3_300": {
+    "family": "Item-KNN",
+    "cap": 300,
+    "params": {
+      "k": 10,
+      "shrink": 0
+    }
+  },
+  "Item-KNN_4_500": {
+    "family": "Item-KNN",
+    "cap": 500,
+    "params": {
+      "k": 10,
+      "shrink": 10
+    }
+  },
+  "Item-KNN_8_1000": {
+    "family": "Item-KNN",
+    "cap": 1000,
+    "params": {
+      "k": 20,
+      "shrink": 100
+    }
+  },
+  "Item-KNN_9_2000": {
+    "family": "Item-KNN",
+    "cap": 2000,
+    "params": {
+      "k": 40,
+      "shrink": 0
+    }
+  },
+  "EASE-pruned_4_5700": {
+    "family": "EASE-pruned",
+    "cap": 5700,
+    "params": {
+      "lambda": 100
+    }
+  },
+  "EASE-pruned_4_20": {
+    "family": "EASE-pruned",
+    "cap": 20,
+    "params": {
+      "lambda": 100
+    }
+  },
+  "EASE-pruned_4_50": {
+    "family": "EASE-pruned",
+    "cap": 50,
+    "params": {
+      "lambda": 100
+    }
+  },
+  "EASE-pruned_5_100": {
+    "family": "EASE-pruned",
+    "cap": 100,
+    "params": {
+      "lambda": 1000
+    }
+  },
+  "EASE-pruned_5_120": {
+    "family": "EASE-pruned",
+    "cap": 120,
+    "params": {
+      "lambda": 1000
+    }
+  },
+  "EASE-pruned_5_200": {
+    "family": "EASE-pruned",
+    "cap": 200,
+    "params": {
+      "lambda": 1000
+    }
+  },
+  "EASE-pruned_5_300": {
+    "family": "EASE-pruned",
+    "cap": 300,
+    "params": {
+      "lambda": 1000
+    }
+  },
+  "EASE-pruned_5_500": {
+    "family": "EASE-pruned",
+    "cap": 500,
+    "params": {
+      "lambda": 1000
+    }
+  },
+  "EASE-pruned_5_1000": {
+    "family": "EASE-pruned",
+    "cap": 1000,
+    "params": {
+      "lambda": 1000
+    }
+  },
+  "EASE-pruned_4_2000": {
+    "family": "EASE-pruned",
+    "cap": 2000,
+    "params": {
+      "lambda": 100
+    }
+  },
+  "EASE-pruned_4_4000": {
+    "family": "EASE-pruned",
+    "cap": 4000,
+    "params": {
+      "lambda": 100
+    }
+  }
+}

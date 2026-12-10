@@ -1,3 +1,5 @@
+> Final submission: use the [canonical 1123 reproduction guide](../docs/final/REPRODUCE.md). Earlier instructions below retain their historical scope.
+
 # scripts
 
 Online Retail II 数据处理的统一入口：

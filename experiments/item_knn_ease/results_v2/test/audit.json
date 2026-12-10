@@ -1,0 +1,16 @@
+{
+  "original_popularity_and_four_rule_models_reproduced": true,
+  "maskable_orders": 9728,
+  "unknown_target_orders": 0,
+  "freeze_sha256": "06f8ffff44b2ca2a41ea187ef66ed30c6c1e7808793e5645e0e6d957de623a6a",
+  "bootstrap_repeats": 2000,
+  "bootstrap_unit": "identified customer; anonymous order separately",
+  "output_hashes": {
+    "costs.csv": "977d111f25d6b5b401bcb8c9e7562350a1e78ab9010cd16f7fdd4052e22670ad",
+    "examples.json": "c53e62a890a60865d212e3684c80efcf44bc5d097e7a109dab3695333d8364ef",
+    "metrics.csv": "9f4ab0c0b32f6f3f6d1a2f19a397e387f98fa1b39d9d4a699c9ad2e88e963ed2",
+    "paired_comparisons.csv": "67b157bb827ddb8298ced9055726f291afdff4140d4a278b2cdea7d951b575ea",
+    "per_order_predictions.csv.gz": "af4be227c82a3a2b659d10e88445430484e57522ef8d69742900348e4cde2f15",
+    "strata_metrics.csv": "ed4012b7a7952362edd13b01d9a552bc9936d190d7f0d5eef911c723ec6ab6d3"
+  }
+}
