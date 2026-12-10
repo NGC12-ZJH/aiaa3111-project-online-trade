@@ -64,6 +64,7 @@ Use the [result-to-code map](docs/final/results_index.md) to trace reported resu
 | RQ1: category-mix differences and matched controls | [1123 result index](experiments/1123/INDEX.md), [RQ1 sources](docs/final/results_index.md#rq1--are-the-patterns-distinct) | `discovery-review`; future distinctness in `supplements` |
 | RQ2: P5/120 Shared coverage and future quality | [Validation selection](experiments/1123/results/validation_ranking.csv), [frozen libraries](experiments/1123/results/freeze.json), [Test systems](experiments/1123/results/test/systems.csv) | `full`, or `replay` for frozen-list Test only |
 | RQ3: original masked-category recommendation | [Test recommendation](experiments/1123/results/test/recommendation.csv), [utility diagnostics](experiments/1123/test_utility/README.md) | `full` / `replay`; diagnostics in `supplements` |
+| §5.3.4: cross-dataset external validation | [Module guide and result sources](docs/final/cross_dataset_validation.md) | Separate environment and dataset-specific commands; not part of `full` |
 | Added recommendation comparisons and capacity curves | [Unified summary](docs/final/recommendation_supplement_summary.md), [report-aligned tables and Figures 8/11](experiments/segment_rule_capacity/report_aligned/recommendation_capacity_report.md) | Separate experiment commands; see the summary and status guide |
 
 The main budget is **120 distinct unordered category combinations**. Expanded recommendation experiments also examine **directional rules and ALL-qualified pools**; their budgets and selection procedures must not be substituted for the main protocol. Supplementary analyses reuse historical Test data and are not a new prospective blind test.
@@ -79,6 +80,7 @@ The main budget is **120 distinct unordered category combinations**. Expanded re
 | `experiments/item_knn_ease` | Initial Popularity / rules / Item-KNN / EASE comparison | Separate supplement; completed outputs are `results_v2`, not the initial `results` |
 | `experiments/item_knn_ease_capacity` | Expanded global rules and sparse model capacity | Separate supplement; updates the initial limited-rule-budget comparison |
 | `experiments/segment_rule_capacity` | Expanded G/L/R1/R2 selection, scoring diagnostics and capacity curves | Separate supplement; `results` is frozen evidence, `report_aligned` is the report display layer |
+| `experiments/external_validation` | Report §5.3.4: Complete Journey and Ta-Feng external checks | Separate reproduction; original source and frozen results imported unchanged |
 | `experiments/c_pattern`, other older experiments and `results/tables/validation*` | Earlier mining, ranking and evaluation provenance | Historical references, not the primary final-result entry; dependencies must be checked before removal |
 
 See the [experiment status guide](docs/final/experiment_status.md) for version boundaries and retained compatibility files. Historical directories are preserved rather than deleted or renamed: frozen manifests and imports depend on their bytes and locations.

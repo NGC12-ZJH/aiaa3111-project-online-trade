@@ -44,3 +44,7 @@ Frozen `baseline_core.py`, `capacity_core.py` and vendor snapshots retain the ex
 Old uppercase final-document names and `report_aligned/REPORT_CN.md` are short compatibility pointers. Maintained documentation uses the canonical names in the [naming map](file_naming_conventions.md). Preserve those pointers for existing report and PR links.
 
 No experiment source, freeze, published numerical result or release asset was deleted or renamed for this navigation cleanup.
+
+## Report §5.3.4: external validation
+
+[Cross-dataset external validation](cross_dataset_validation.md) is now included under `experiments/external_validation`, imported unchanged from the cross-dataset branch. Complete Journey and Ta-Feng have independent data, environments and commands. Their pilot, reselected and fixed-configuration results remain separately labelled. Inclusion in this PR does not imply a full-data rerun or inclusion in the Online Retail II main command.

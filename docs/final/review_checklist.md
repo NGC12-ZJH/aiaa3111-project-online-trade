@@ -23,8 +23,8 @@ Commit-pinned links remain valid even when branch tips later move. Machine-reada
 | `docs/readme-progress-2026-11-08` | [d72ee1f7b6](https://github.com/NGC12-ZJH/aiaa3111-project-online-trade/tree/d72ee1f7b68ed4b171dd5a3e02ce3cff61e944c9) | Historical progress already in ancestry; root navigation replaced by final submission guide. |
 | `experiments/1122` | [8bc5b0e052](https://github.com/NGC12-ZJH/aiaa3111-project-online-trade/tree/8bc5b0e052ed1869c91bdd630590bc02207a1875) | Required versioned dependencies included in 1123/replay_inputs; restore those exact bytes for final replay. |
 | `experiments/1123` | [1bf356f1a5](https://github.com/NGC12-ZJH/aiaa3111-project-online-trade/tree/1bf356f1a520c73323945067a75109cfb3afd997) | Canonical final integration baseline, including latest B2 Test and future-distinctness updates. |
-| `experiments/cross-dataset-replication` | [0f8f43b917](https://github.com/NGC12-ZJH/aiaa3111-project-online-trade/tree/0f8f43b9178cbb46997875e4095e09b25f171976) | Same tip as external-validation at audit time; retained separately, not counted twice. |
-| `experiments/external-validation` | [0f8f43b917](https://github.com/NGC12-ZJH/aiaa3111-project-online-trade/tree/0f8f43b9178cbb46997875e4095e09b25f171976) | External-data replication retained separately; outside the Online Retail II final reproduction scope. |
+| `experiments/cross-dataset-replication` | [0f8f43b917](https://github.com/NGC12-ZJH/aiaa3111-project-online-trade/tree/0f8f43b9178cbb46997875e4095e09b25f171976) | Imported unchanged into `experiments/external_validation` for report §5.3.4; separate environment and reproduction. |
+| `experiments/external-validation` | [0f8f43b917](https://github.com/NGC12-ZJH/aiaa3111-project-online-trade/tree/0f8f43b9178cbb46997875e4095e09b25f171976) | Same source as cross-dataset-replication; included once. Outside the Online Retail II runner, but inside this PR. |
 | `main` | [684d8bed0a](https://github.com/NGC12-ZJH/aiaa3111-project-online-trade/tree/684d8bed0af54e6da067972d7a137d643dd68842) | Base branch; already an ancestor of 1123. Remains unchanged until PR approval. |
 
 ## What changed in the final integration
@@ -54,3 +54,7 @@ Commit-pinned links remain valid even when branch tips later move. Machine-reada
 - [ ] Approve the PR; only then merge into `main`. No automatic merge is enabled by this work.
 
 Use PR review comments to request corrections. This preparation does not claim teammate approval or merge completion.
+
+## Cross-dataset integration follow-up
+
+Review [§5.3.4 source mapping and verification limits](cross_dataset_validation.md). Confirm the report distinguishes one-year pilot, two-year reselected/fixed configurations and Ta-Feng category granularity. Source bytes and frozen artifacts are preserved; independent environment installation and full-data numerical reproduction remain reviewer checks.

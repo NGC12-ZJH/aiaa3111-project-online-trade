@@ -174,3 +174,7 @@ On macOS/Linux use `PYTHONPATH=src python -m unittest discover -s tests -v`.
   reproduction do not constitute a new prospective registration.
 - External-dataset and other exploratory branch experiments are indexed separately
   in the review guide and are not silently mixed into the final 1123 headline results.
+
+## Cross-dataset external validation (report §5.3.4)
+
+Use the [separate module guide](cross_dataset_validation.md) for Complete Journey and Ta-Feng inputs, environment and commands. This module is included in the PR but is not executed by any `reproduce_final.py` mode. Do not mix its Python 3.14 dependency pins with the main Python 3.12 environment. Imported results have been checked for source fidelity and file integrity; full external-data numerical reproduction has not been performed during this integration.

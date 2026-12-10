@@ -54,3 +54,6 @@
 # Preserve the supplemental selection/test evidence bytes.
 /experiments/segment_rule_capacity/** -text whitespace=cr-at-eol
 /experiments/segment_rule_capacity/**/*.svg -whitespace
+
+# Preserve the imported cross-dataset code and frozen evidence byte-for-byte.
+/experiments/external_validation/** -text whitespace=cr-at-eol

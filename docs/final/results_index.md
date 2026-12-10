@@ -53,7 +53,7 @@ offline recovery of a hidden category/SKU, not online conversion or causal benef
 - Earlier `d/evaluation` Restricted/P5/100 and intermediate P5/90 studies retain
   their own denominators, budgets and ranking policies. They are not substitutes
   for the final tables above.
-- Three-category and four-category explorations, external replication, and broader
+- Three-category and four-category explorations and broader
   recommender alternatives require their own evidence. This integration does not
   claim that an unmerged or unverified exploratory result is part of the final Test.
 
@@ -62,3 +62,7 @@ offline recovery of a hidden category/SKU, not online conversion or causal benef
 For the final report's expanded G/L/R1/R2, Item-KNN/EASE comparison and capacity curves, use the [unified summary](recommendation_supplement_summary.md) and [report-aligned tables and Figures 8/11](../../experiments/segment_rule_capacity/report_aligned/recommendation_capacity_report.md).
 
 These use separate Validation-frozen choices and expanded budgets. They are not produced by the main P5/120 `full` command. See the [experiment status guide](experiment_status.md) for the initial baseline, global-capacity and segment-capacity version boundaries and separate reproduction entries.
+
+## §5.3.4 — Cross-dataset Check
+
+The [external-validation module guide](cross_dataset_validation.md) maps Complete Journey and Ta-Feng protocols to source code, frozen lists and results. These imported experiments use their own inputs, environment and commands; they are not part of the Online Retail II `full` runner. See the guide for verification limits and the distinction between fixed P5/120 and dataset-specific Validation-selected configurations.

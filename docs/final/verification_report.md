@@ -63,6 +63,10 @@ experiment; it does not increase the count of distinct scientific tables.
   Adding a CI workflow is not a claim that remote CI has already passed.
 - Raw annotation/LLM taxonomy creation was not rerun; the final pipeline validates
   and uses frozen manually reviewed taxonomy labels.
-- Historical C source and branch-only future-work/external-data studies are preserved
+- Historical C source and branch-only future-work studies are preserved
   or linked, but are not certified as part of the 1123 end-to-end reproduction.
 - No teammate approval or merge is implied. Review the checklist in [REVIEW.md](review_checklist.md).
+
+## Cross-dataset module integration — 2026-12-10
+
+Report §5.3.4 source and results are now included in `experiments/external_validation`. All 22 imported files are checked against source commit `0f8f43b9178cbb46997875e4095e09b25f171976`; the four Python scripts receive syntax checks and all result/freeze JSON files receive parse checks. See the [source manifest](cross_dataset_source_manifest.json). No external-data full rerun was performed, and the original Python 3.14 dependency environment was not newly certified. This is separate from the Online Retail II numerical verification above.
