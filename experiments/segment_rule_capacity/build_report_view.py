@@ -24,3 +24,16 @@ code=(base/'report.py').read_text(encoding='utf-8');block=code[code.index('    f
 block='\n'.join(line[4:] for line in block.splitlines())
 block=block.replace("label=control+' median'","label={'A1':'R1','B2':'R2'}[control]+' median'")
 exec(block)
+
+# Canonical final-report presentation filenames; frozen source files stay untouched.
+FINAL_NAMES = {'REPORT_CN.md': 'recommendation_capacity_report.md', 'random_comparisons.csv': 'random_control_comparison.csv', 'best_real_libraries.csv': 'selected_rule_library_metrics.csv', 'paired_vs_global.csv': 'paired_global_comparison.csv', 'fixed_list_weight_switch.csv': 'fixed_library_scoring_comparison.csv', 'alignment.json': 'report_alignment.json', 'capacity_global_rescore.png': 'figure_08_recommendation_capacity_pooled.png', 'capacity_local_max.png': 'figure_11_recommendation_capacity_local_max.png', 'capacity_global_rescore.svg': 'figure_08_recommendation_capacity_pooled.svg', 'capacity_local_max.svg': 'figure_11_recommendation_capacity_local_max.svg'}
+for old, new in FINAL_NAMES.items():
+    path = out / old
+    if path.exists():
+        path.replace(out / new)
+p = out / "recommendation_capacity_report.md"
+s = p.read_text(encoding="utf-8")
+for old, new in FINAL_NAMES.items():
+    s = s.replace("](" + old + ")", "](" + new + ")")
+p.write_text(s, encoding="utf-8")
+(out / "REPORT_CN.md").write_text("# Recommendation capacity report\n\n[Canonical report](recommendation_capacity_report.md)\n", encoding="utf-8")

@@ -1,0 +1,29 @@
+{
+  "report": "AIAA3111_report_v3(1).pdf",
+  "source_sha256": "51036c20446e38cc7cedb86d398cfde903ac597be8bef8537638009259dd6eae",
+  "documents": {
+    "RECOMMENDATION_CONTROLS_20261209.md": "recommendation_supplement_summary.md",
+    "RECOMMENDATION_REPORT_REVIEW_20261210.md": "recommendation_utility_revision_notes.md",
+    "REPRODUCE.md": "reproduction_guide.md",
+    "RESULTS_MAP.md": "results_index.md",
+    "REVIEW.md": "review_checklist.md",
+    "VERIFICATION.md": "verification_report.md"
+  },
+  "display_artifacts": {
+    "REPORT_CN.md": "recommendation_capacity_report.md",
+    "random_comparisons.csv": "random_control_comparison.csv",
+    "best_real_libraries.csv": "selected_rule_library_metrics.csv",
+    "paired_vs_global.csv": "paired_global_comparison.csv",
+    "fixed_list_weight_switch.csv": "fixed_library_scoring_comparison.csv",
+    "alignment.json": "report_alignment.json",
+    "capacity_global_rescore.png": "figure_08_recommendation_capacity_pooled.png",
+    "capacity_local_max.png": "figure_11_recommendation_capacity_local_max.png",
+    "capacity_global_rescore.svg": "figure_08_recommendation_capacity_pooled.svg",
+    "capacity_local_max.svg": "figure_11_recommendation_capacity_local_max.svg"
+  },
+  "controls": {
+    "R1": "A1",
+    "R2": "B2"
+  },
+  "frozen_artifacts_renamed": false
+}

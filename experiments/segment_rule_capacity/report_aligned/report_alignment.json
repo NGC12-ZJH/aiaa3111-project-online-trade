@@ -1,0 +1,14 @@
+{
+  "source_pdf_sha256": "51036c20446e38cc7cedb86d398cfde903ac597be8bef8537638009259dd6eae",
+  "mapping": {
+    "R1": "A1",
+    "R2": "B2"
+  },
+  "numerical_reanalysis": false,
+  "frozen_artifacts_changed": false,
+  "source_report": "AIAA3111_report_v3(1).pdf",
+  "figure_numbers": {
+    "pooled": 8,
+    "local_max": 11
+  }
+}

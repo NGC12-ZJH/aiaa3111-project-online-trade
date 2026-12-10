@@ -1,9 +1,0 @@
-{
-  "source_pdf_sha256": "ad08cdc60959e7e035888114fa0d8ec7961faf48b9a5c1a290fc5a4b332964f9",
-  "mapping": {
-    "R1": "A1",
-    "R2": "B2"
-  },
-  "numerical_reanalysis": false,
-  "frozen_artifacts_changed": false
-}

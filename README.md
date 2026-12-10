@@ -6,10 +6,10 @@ A temporal evaluation of customer segmentation, association rules, and recommend
 
 ## Start here
 
-- [Reproduction and data access](docs/final/REPRODUCE.md): environment, full-data commands, expected outputs, troubleshooting.
-- [Result-to-code map](docs/final/RESULTS_MAP.md): where each research question is implemented and reported.
-- [Branch integration and review checklist](docs/final/REVIEW.md): what was included, retained as history, and requires teammate approval.
-- [Verification record](docs/final/VERIFICATION.md): checks actually performed for this PR.
+- [Reproduction and data access](docs/final/reproduction_guide.md): environment, full-data commands, expected outputs, troubleshooting.
+- [Result-to-code map](docs/final/results_index.md): where each research question is implemented and reported.
+- [Branch integration and review checklist](docs/final/review_checklist.md): what was included, retained as history, and requires teammate approval.
+- [Verification record](docs/final/verification_report.md): checks actually performed for this PR.
 - [1123 result index](experiments/1123/INDEX.md): original protocols, frozen rule libraries, evidence tables and supplementary experiments.
 
 ## Research workflow
@@ -85,4 +85,6 @@ The previous branch README is preserved in [history](docs/history/README_before_
 
 ## Recommendation controls (historical supplement)
 
-See the [2026-12-09 summary](docs/final/RECOMMENDATION_CONTROLS_20261209.md) for expanded G/L/R1/R2 rule libraries, Item-KNN/EASE capacity controls, frozen Validation choices and full downloadable evidence. These supplements do not replace the original P5/120 headline protocol.
+See the [2026-12-09 summary](docs/final/recommendation_supplement_summary.md) for expanded G/L/R1/R2 rule libraries, Item-KNN/EASE capacity controls, frozen Validation choices and full downloadable evidence. These supplements do not replace the original P5/120 headline protocol.
+
+File names and compatibility entries follow the [final-report naming map](docs/final/file_naming_conventions.md).
