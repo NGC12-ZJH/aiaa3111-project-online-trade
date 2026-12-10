@@ -13,7 +13,7 @@
 | §4.3.3 首段，第 8 页 | None of the three cluster-derived libraries provides a clear positive gain | 加限定：“Under the main P5/120 protocol”。原结论及区间保持，不概括为所有预算和排序下均无收益。 |
 | §4.3.3 第二段 | Purchase 对 R1 好、对 R2 不突出；Greedy G 达 31.35% | 保留，这回答主实验中的库构建问题。然后插入独立的补充类别推荐段，不用新 P1 结果覆盖原 P5 行。 |
 | Table 3 | 9,728 单类别推荐与 9,204 单 SKU 推荐放在同表 | 保留分母和层级，最好拆成 category/product 两个 panel。不得比较 35.13% 类别命中率与 9.56% 产品命中率来评价模型优劣。 |
-| Figure 5 | 主实验类别对比与 SKU history | 保留。新增容量曲线放附录或新 Figure 6，图例用 R1/R2，阴影写 seed percentiles，不写 95% CI。 |
+| Figure 5 | 主实验类别对比与 SKU history | 保留。正式新增正文 Figure 6（全局证据重评分的容量曲线），并将群内最大评分曲线放新增附录 H；图例用 R1/R2，阴影写 seed percentiles，不写 95% CI。具体插入位置、图注与正文见下文第四节。 |
 | 新增补充分析 | 原规则 120 与共现模型容量不一致 | 同时报告扩展规则池的最优结果和容量曲线。解释一个权重不等于一条二前件规则；EASE 剪枝是单独选择的变体，且先完整拟合。 |
 | 新增分群结果 | 33.265% 高于 G 32.987% | 同时给出 +0.278pp、区间 [−0.010,0.578]pp、R1/R2 的 18/100 与 2/100；R2 为描述性诊断，不能据此写总体显著胜出。 |
 | 固定清单诊断 | 换权重后的 RFM+Purchase 达 33.388% | 明确名单、配置和排序算法固定，仅换 Discovery 评分。不能用 Test 诊断的 33.388% 替换 Validation 冻结的 33.265%。 |
@@ -50,13 +50,69 @@ Caption: **Supplementary category-level recommendation results on the same 9,728
 
 不要给此表加“equal-budget comparison”的标题。其完整配置、NDCG@5 与两种评分结果见 [统一总结](RECOMMENDATION_CONTROLS_20261209.md)。Item-KNN 与 EASE 是类别共现模型，不是“使用全部规则”的规则挖掘算法。
 
-## 四、建议补入 §5 的英文结论与限制
+## 四、正式加入报告的容量曲线
+
+### 插入位置和版面安排
+
+**正文必须加入一张容量曲线，而不是只在文字中提及。** 建议 §4.3.3 的顺序为：原 P5/120 与 Greedy G 结果 → 新增推荐模型及扩展规则比较表 → 容量曲线与解读 → 原 SKU history 实验。原 Figure 5 保留；新增曲线编号为 **Figure 6**，若排版工具自动编号，以最终编号为准。
+
+- **正文 Figure 6：global_rescore 曲线。** 选用 pooled labelled-Discovery evidence 评分，三个并列面板依次为 RFM、RFM + Purchase、Purchase。它与正文“共享规则库、全局证据评分”的叙述相衔接，但新增实验还搜索了预算与排序，不能将其等同于原 P5/120 设置。
+- **新增附录 H，Figure H1：local_max 曲线。** 完整保留另一评分口径，避免只展示表现较好的重评分结果。在正文 Figure 6 的解读末尾引用 Figure H1。
+- 两图均保留 G、对应真实分群、R1/R2 中位数与种子分布、Item-KNN、EASE-pruned。横向三面板建议占满页面正文宽度；优先导入 SVG，若排版工具不支持则用 PNG。
+- 两图统一横纵坐标范围和图例。横轴为对数尺度的**允许数量上限**，不是每个点实际采用的数量；实际数量可能更小。图中上限为 20–5,700，47,948／59,965 条等不限制预算的方案应留在结果表，不能从曲线右端读取它们。
+- 原附录 G 为复现说明，应保留；这里新增 H，不覆盖原附录。容量曲线不需要替换原类别/SKU 两层推荐图。
+
+### Figure 6：可直接使用的正文图片
+
+![Figure 6. Validation-selected capacity curves using pooled Discovery rescoring.](../../experiments/segment_rule_capacity/report_aligned/capacity_global_rescore.png)
+
+[SVG 矢量文件](../../experiments/segment_rule_capacity/report_aligned/capacity_global_rescore.svg) · [PNG 图片](../../experiments/segment_rule_capacity/report_aligned/capacity_global_rescore.png)
+
+**English caption:**
+
+**Figure 6: Validation-selected capacity–performance curves for shared category recommendation with pooled Discovery rescoring.** Panels correspond to RFM, RFM + Purchase, and Purchase clustering. The horizontal axis is the maximum permitted number of retained rule entries or item–item connections; the actual selected size may be smaller. Each point reports Test Hit@5 on the same 9,728 masked orders for a model selected exclusively on Validation under that cap. Blue curves show the real cluster-derived library, black curves show global rules, and the R1/R2 curves show random-control medians. Shaded regions are the 2.5th–97.5th percentiles across 100 independently tuned random seeds, not confidence intervals. Dashed curves show Item-KNN and post-fit magnitude-pruned EASE. Equal counts do not imply equal expressive capacity or training cost. All results are historical supplementary analyses.
+
+### 紧接 Figure 6 的英文解读
+
+Figure 6 shows that recommendation performance depends on the available library or connection budget, rather than solely on whether rules are mined globally or within clusters. EASE has higher observed Hit@5 than the rule-library curves at the evaluated caps, while the relative ordering of global and cluster-derived rules varies with the cap and feature set. Real-cluster curves frequently lie within the distributions obtained from R1 and R2, so the curves do not establish a uniform segmentation advantage. These seed bands describe variability across random partitions; overlap or non-overlap should not be treated as a paired significance test. Because each point is selected on Validation, Test curves need not be monotonic and must not be used to choose a new budget. Figure H1 reports the corresponding local-maximum scoring sensitivity analysis. The unrestricted models in the supplementary results table use larger libraries and lie outside the displayed cap range.
+
+### Figure H1：附录中的完整评分敏感性分析
+
+![Figure H1. Capacity curves retaining local-maximum rule scores.](../../experiments/segment_rule_capacity/report_aligned/capacity_local_max.png)
+
+[SVG 矢量文件](../../experiments/segment_rule_capacity/report_aligned/capacity_local_max.svg) · [PNG 图片](../../experiments/segment_rule_capacity/report_aligned/capacity_local_max.png)
+
+**English caption:**
+
+**Figure H1: Capacity–performance curves under local-maximum rule scoring.** The data, caps, candidate construction and Validation selection procedure follow Figure 6, but rule weights are taken from the qualifying clusters: maximum confidence for confidence scoring and maximum positive confidence excess for excess scoring. The two scoring conditions are tuned separately, so corresponding points may use different configurations, budgets below the cap, or rule lists. R1/R2 bands show the 2.5th–97.5th percentiles over 100 random seeds and are not confidence intervals. Comparison with Figure 6 evaluates scoring-condition sensitivity; the separately reported fixed-list weight-switch diagnostic isolates scoring changes while holding the selected list fixed.
+
+### 可选 LaTeX 插图代码
+
+将 SVG 转成 PDF 后用于矢量排版，或直接使用下面已提供的 PNG 文件。路径按 LaTeX 工程位置调整。
+
+```latex
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=\textwidth]{capacity_global_rescore.png}
+  \caption{Validation-selected capacity--performance curves for shared category
+  recommendation with pooled Discovery rescoring. Each point uses a model chosen
+  on Validation under the displayed cap and evaluated on the same 9,728 masked
+  Test orders. Shaded R1/R2 bands are the 2.5th--97.5th seed percentiles, not
+  confidence intervals. Retained rule and connection counts are not equivalent
+  expressive capacities.}
+  \label{fig:recommendation-capacity}
+\end{figure}
+```
+
+正文通过 `Figure~\ref{fig:recommendation-capacity}` 引用。附录图同理使用 `capacity_local_max.png`，并单独说明两种评分条件各自在 Validation 调优。
+
+## 五、建议补入 §5 的英文结论与限制
 
 Supplementary recommendation-oriented tuning showed that a larger, differently scored global rule library can match Item-KNN, while EASE achieved higher category Hit@5. Expanded cluster-derived libraries yielded some control-dependent gains, but did not establish consistent superiority over global mining and both matched random controls. Fixed-list rescoring also showed that recommendation utility depends on how discovered associations are weighted, not solely on which clusters produce them. These findings remain exploratory because the same historical Test period had already been inspected; an independent evaluation window is needed to confirm model and tuning choices.
 
 将原 future-work 中 “develop selection criteria aligned with recommendation utility” 改为 “validate recommendation-oriented selection and scoring on an independent evaluation window”。其余客户路由、外部数据和线上收益限制保留。
 
-## 五、复现与引用边界
+## 六、复现与引用边界
 
 - 主实验继续使用原 requirements-final.txt 与 reproduce_final.py；不要声称该入口已经自动重跑所有新实验。
 - 新增实验分别位于 experiments/item_knn_ease、experiments/item_knn_ease_capacity、experiments/segment_rule_capacity；按各 README 复现。
