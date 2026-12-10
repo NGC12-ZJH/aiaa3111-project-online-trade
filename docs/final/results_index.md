@@ -56,3 +56,9 @@ offline recovery of a hidden category/SKU, not online conversion or causal benef
 - Three-category and four-category explorations, external replication, and broader
   recommender alternatives require their own evidence. This integration does not
   claim that an unmerged or unverified exploratory result is part of the final Test.
+
+## Added recommendation results — separate historical supplement
+
+For the final report's expanded G/L/R1/R2, Item-KNN/EASE comparison and capacity curves, use the [unified summary](recommendation_supplement_summary.md) and [report-aligned tables and Figures 8/11](../../experiments/segment_rule_capacity/report_aligned/recommendation_capacity_report.md).
+
+These use separate Validation-frozen choices and expanded budgets. They are not produced by the main P5/120 `full` command. See the [experiment status guide](experiment_status.md) for the initial baseline, global-capacity and segment-capacity version boundaries and separate reproduction entries.
